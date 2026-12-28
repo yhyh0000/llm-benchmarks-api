@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM 跑分榜 & 性价比象限大屏 · LLM Benchmarks Open API</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --hover: #f8fafc;
+      --open: #10b981;
+      --closed: #0284c7;
+      --pareto: #d97706;
+      --sweet: rgba(16, 185, 129, 0.08);
+    }
+    html[data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-subtle: #1e293b;
+      --border: #273549;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --hover: #172033;
+      --sweet: rgba(16, 185, 129, 0.11);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
+      transition: background .2s, color .2s;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 22px 20px 56px; }
+
+    header {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 14px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .brand h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
+    .header-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+    .pill-link, .theme-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      font-weight: 500; font-size: 13px; cursor: pointer;
+    }
+    .pill-link:hover, .theme-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+    .kpi-label { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    .kpi-val { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .card-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 12px; font-size: 15px; font-weight: 600; }
+    .card-title span.sub { font-size: 12px; font-weight: 400; color: var(--muted); }
+
+    /* Quadrant Scatter */
+    .quad-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; }
+    .quad-toolbar select {
+      padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13px;
+    }
+    .quad-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-left: auto; }
+    .quad-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+    .scatter-wrap { position: relative; width: 100%; height: 420px; }
+    .scatter-wrap svg { width: 100%; height: 100%; display: block; }
+    .tooltip {
+      position: absolute; pointer-events: none; display: none; z-index: 30;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; font-size: 12px; min-width: 210px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+    }
+
+    /* Pareto Chips */
+    .pareto-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-top: 12px; }
+    .p-chip {
+      background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; cursor: pointer; transition: border-color .15s;
+    }
+    .p-chip:hover { border-color: var(--pareto); }
+    .p-chip .p-head { display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 13px; }
+    .p-chip .p-meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    /* Filters & Cost Estimator */
+    .seg-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .seg-btn {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13px; cursor: pointer; font-weight: 500;
+    }
+    .seg-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .controls input, .controls select {
+      padding: 7px 11px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13px; outline: none;
+    }
+    .controls input[type="search"] { flex: 1 1 220px; min-width: 180px; }
+    .calc-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 14px; margin-bottom: 14px; font-size: 13px;
+    }
+    .calc-bar input { width: 70px; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 13px; }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 10px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th { font-size: 12px; font-weight: 600; color: var(--muted); background: var(--surface-subtle); }
+    tbody tr { cursor: pointer; transition: background .12s; }
+    tbody tr:hover { background: var(--hover); }
+    .num { text-align: right; }
+
+    .tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+    .t-open { background: rgba(16, 185, 129, 0.14); color: #059669; }
+    .t-closed { background: rgba(2, 132, 199, 0.14); color: #0284c7; }
+    html[data-theme="dark"] .t-open { color: #34d399; }
+    html[data-theme="dark"] .t-closed { color: #38bdf8; }
+    .t-pareto { background: rgba(217, 119, 6, 0.16); color: #b45309; margin-left: 4px; }
+    html[data-theme="dark"] .t-pareto { color: #fbbf24; }
+
+    .score-bar { display: inline-flex; align-items: center; gap: 6px; }
+    .score-track { width: 52px; height: 6px; border-radius: 999px; background: var(--surface-subtle); overflow: hidden; display: inline-block; }
+    .score-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+
+    .api-box { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .api-item { background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 12px; }
+    .api-item code {
+      display: block; margin-top: 6px; padding: 6px 8px; background: var(--surface);
+      border-radius: 6px; border: 1px solid var(--border); overflow-x: auto;
+      font-family: ui-monospace, Consolas, monospace; color: var(--text);
+    }
+
+    /* Modal */
+    .modal-mask { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 60; }
+    .modal-mask.open { display: flex; }
+    .modal {
+      background: var(--surface); border-radius: 14px; border: 1px solid var(--border);
+      width: 100%; max-width: 660px; max-height: 92vh; overflow-y: auto; padding: 20px 22px;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25);
+    }
+    .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .modal-head h2 { margin: 0; font-size: 20px; }
+    .btn-close { border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 4px 10px; cursor: pointer; font-size: 13px; color: var(--muted); }
+    .detail-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px; }
+    @media (max-width: 520px) { .detail-metrics { grid-template-columns: repeat(2, 1fr); } }
+    .dm { background: var(--surface-subtle); border-radius: 8px; padding: 10px; }
+    .dm .k { font-size: 11px; color: var(--muted); }
+    .dm .v { font-size: 15px; font-weight: 700; margin-top: 2px; }
+    .alias-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+    .alias-pill { font-size: 11px; font-family: ui-monospace, Consolas, monospace; padding: 2px 8px; border-radius: 6px; background: var(--surface-subtle); border: 1px solid var(--border); color: var(--muted); }
+    .copy-row { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+    .copy-row input { flex: 1; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 12px; font-family: ui-monospace, Consolas, monospace; background: var(--surface-subtle); color: var(--text); }
+    .copy-btn { padding: 7px 12px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+
+    .empty { text-align: center; padding: 30px 12px; color: var(--muted); font-size: 13px; }
+    footer { margin-top: 26px; text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>🧠 开源 & 闭源大模型跑分榜与性价比象限</h1>
+        <p>聚合 LiveBench · SWE-bench · Aider Polyglot · EvalPlus · OpenRouter 实时定价（免 Token 公共 API & MCP Ready）</p>
+      </div>
+      <div class="header-meta">
+        <span id="updateTime">加载中...</span>
+        <button class="theme-btn" id="themeToggle">🌙 暗色</button>
+        <a class="pill-link" href="./api/latest.json" target="_blank">📡 latest.json</a>
+        <a class="pill-link" href="./api/pareto.json" target="_blank">🏆 pareto.json</a>
+        <a class="pill-link" href="./llms.txt" target="_blank">🤖 llms.txt</a>
+        <a class="pill-link" id="repoLink" href="https://github.com/yhyh0000/llm-benchmarks-api" target="_blank">GitHub</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="card">
+        <div class="kpi-label">归一化入榜模型</div>
+        <div class="kpi-val" id="kpiTotal">--</div>
+        <div class="kpi-sub" id="kpiSplit">开源 -- · 闭源 --</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">综合分最高模型</div>
+        <div class="kpi-val" id="kpiBestScore" style="font-size:20px;">--</div>
+        <div class="kpi-sub" id="kpiBestSub">综合分 --</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">开源最强模型</div>
+        <div class="kpi-val" id="kpiBestOpen" style="font-size:20px;color:var(--open)">--</div>
+        <div class="kpi-sub" id="kpiBestOpenSub">综合分 --</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">帕累托性价比冠军</div>
+        <div class="kpi-val" id="kpiPareto" style="color:var(--pareto)">--</div>
+        <div class="kpi-sub" id="kpiPriced">实时定价库 -- 模型</div>
+      </div>
+    </section>
+
+    <!-- Hero Performance vs Price Quadrant -->
+    <section class="card" style="margin-bottom:18px;">
+      <div class="card-title">
+        <span>🎯 「性能 vs 价格」性价比象限图（越靠左上角越值）</span>
+        <span class="sub">横轴为综合单价（3:1 输入输出 $/1M 对数刻度），虚线为帕累托最优前沿，点击圆点查看详情</span>
+      </div>
+      <div class="quad-toolbar">
+        <label>纵轴指标：</label>
+        <select id="yAxisSelect">
+          <option value="composite_score">综合跑分 (Composite)</option>
+          <option value="livebench">LiveBench 综合</option>
+          <option value="swebench_verified">SWE-bench Verified</option>
+          <option value="aider_polyglot">Aider Polyglot 编程</option>
+          <option value="evalplus">EvalPlus 代码通过率</option>
+        </select>
+        <select id="quadTypeFilter">
+          <option value="all">显示全部模型</option>
+          <option value="open">仅显示开源模型</option>
+          <option value="closed">仅显示闭源模型</option>
+        </select>
+        <div class="quad-legend">
+          <span><i style="background:var(--open)"></i>开源模型</span>
+          <span><i style="background:var(--closed)"></i>闭源模型</span>
+          <span><i style="background:var(--pareto)"></i>🏆 帕累托最优前沿</span>
+        </div>
+      </div>
+      <div class="scatter-wrap" id="scatterWrap">
+        <div id="scatterChart" style="width:100%;height:100%;"></div>
+        <div class="tooltip" id="tooltip"></div>
+      </div>
+
+      <div class="card-title" style="margin-top:16px;margin-bottom:8px;">
+        <span>🏆 当前帕累托最优性价比冠军（同等价位下无对手）</span>
+        <span class="sub">按价格从低到高排列，点击查看明细</span>
+      </div>
+      <div class="pareto-strip" id="paretoStrip"></div>
+    </section>
+
+    <!-- Leaderboard Table + Monthly Cost Calculator -->
+    <section class="card">
+      <div class="card-title">
+        <span>📊 全量多榜统一跑分与实时价格表</span>
+        <span class="sub">点击任意模型查看各分项跑分、原始别名、实时 SVG 徽章与 API</span>
+      </div>
+
+      <div class="seg-bar" id="segBar">
+        <button class="seg-btn active" data-type="all">全部模型</button>
+        <button class="seg-btn" data-type="open">🟢 仅开源权重</button>
+        <button class="seg-btn" data-type="closed">🔵 仅闭源商业</button>
+        <button class="seg-btn" data-type="pareto">🏆 仅帕累托冠军</button>
+      </div>
+
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="搜索模型名、厂商或原始别名（如 claude / deepseek / qwen / gpt）..." />
+        <select id="providerSelect"><option value="">全部厂商</option></select>
+        <select id="priceMaxSelect">
+          <option value="">不限价格</option>
+          <option value="0.5">≤ $0.5 / 1M（超低价）</option>
+          <option value="2">≤ $2 / 1M（甜点价）</option>
+          <option value="5">≤ $5 / 1M（主力档）</option>
+          <option value="15">≤ $15 / 1M</option>
+        </select>
+        <select id="sortSelect">
+          <option value="composite_desc">按综合跑分排序</option>
+          <option value="value_desc">按性价比指数排序</option>
+          <option value="livebench_desc">按 LiveBench 排序</option>
+          <option value="swe_desc">按 SWE-bench Verified 排序</option>
+          <option value="aider_desc">按 Aider Polyglot 排序</option>
+          <option value="price_asc">按综合单价从低到高</option>
+        </select>
+      </div>
+
+      <div class="calc-bar">
+        <strong>💰 月度 Token 费用估算器：</strong>
+        <span>月输入 <input id="calcIn" type="number" min="0" step="1" value="10" /> M</span>
+        <span>月输出 <input id="calcOut" type="number" min="0" step="1" value="3" /> M</span>
+        <select id="currencySel">
+          <option value="USD">美元 (USD $)</option>
+          <option value="CNY">人民币 (CNY ¥)</option>
+        </select>
+        <span style="color:var(--muted);font-size:12px;">下方表格最后一列将实时重算每个模型的预估月费</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>模型</th>
+              <th>厂商</th>
+              <th>类型</th>
+              <th>综合分</th>
+              <th class="num">LiveBench</th>
+              <th class="num">SWE-Ver</th>
+              <th class="num">Aider</th>
+              <th class="num">EvalPlus</th>
+              <th class="num">输入/输出 ($/1M)</th>
+              <th class="num">上下文</th>
+              <th class="num" id="estColHead">预估月费</th>
+            </tr>
+          </thead>
+          <tbody id="modelTbody">
+            <tr><td colspan="12" class="empty">正在加载最新评测与定价数据...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <div class="card-title">
+        <span>🔌 开发者免 Token 公共接口 & MCP</span>
+        <span class="sub">每日自动同步 · 零 Key 直接调用 · 支持 CORS</span>
+      </div>
+      <div class="api-box" id="apiBox"></div>
+    </section>
+
+    <footer>
+      数据来源：LiveBench · SWE-bench · Aider · EvalPlus · OpenRouter · 由 GitHub Actions 每日自动聚合 · MIT License ·
+      姐妹项目：<a href="https://yhyh0000.github.io/aqi-crawler/" target="_blank">中国 72 城空气质量 Open API</a>
+    </footer>
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="modal-mask" id="modalMask">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h2 id="modalTitle">模型详情</h2>
+        <button class="btn-close" id="modalClose">关闭</button>
+      </div>
+      <div class="detail-metrics" id="modalMetrics"></div>
+      <div class="card-title" style="margin-bottom:4px;"><span>各榜单细项跑分</span></div>
+      <div class="detail-metrics" id="modalBenchmarks"></div>
+      <div class="card-title" style="margin-bottom:4px;"><span>已自动归并的各榜原始命名</span></div>
+      <div class="alias-list" id="modalAliases"></div>
+      <div class="card-title" style="margin-top:10px;margin-bottom:6px;"><span>实时 SVG 卡片 & 免 Token API</span></div>
+      <div id="badgePreview" style="margin-bottom:8px;"></div>
+      <div class="copy-row">
+        <input id="modelApiInput" readonly />
+        <button class="copy-btn" data-copy="modelApiInput">复制 JSON API</button>
+      </div>
+      <div class="copy-row" id="badgeCopyRow">
+        <input id="modelBadgeInput" readonly />
+        <button class="copy-btn" data-copy="modelBadgeInput">复制徽章 Markdown</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let payload = null;
+    let segType = "all";
+
+    function applyTheme(t) {
+      document.documentElement.setAttribute("data-theme", t);
+      localStorage.setItem("llm_bench_theme", t);
+      document.getElementById("themeToggle").textContent = t === "dark" ? "☀️ 浅色" : "🌙 暗色";
+    }
+    applyTheme(localStorage.getItem("llm_bench_theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+
+    function getMetric(m, key) {
+      if (key === "composite_score") return m.composite_score;
+      return m.benchmarks ? m.benchmarks[key] : null;
+    }
+
+    function fmtPrice(v) {
+      if (v === null || v === undefined) return "-";
+      if (v === 0) return "$0";
+      if (v < 0.1) return "$" + v.toFixed(3);
+      return "$" + v.toFixed(2);
+    }
+
+    function renderScatter() {
+      if (!payload) return;
+      const yKey = document.getElementById("yAxisSelect").value;
+      const qFilter = document.getElementById("quadTypeFilter").value;
+      const pts = payload.models.filter(m => {
+        if (qFilter === "open" && !m.open_weights) return false;
+        if (qFilter === "closed" && m.open_weights) return false;
+        const y = getMetric(m, yKey);
+        return y !== null && y !== undefined && m.blended_per_1m_usd !== null && m.blended_per_1m_usd > 0;
+      });
+
+      const container = document.getElementById("scatterChart");
+      if (!pts.length) {
+        container.innerHTML = '<div class="empty">当前筛选条件下暂无同时带跑分与实时定价的模型</div>';
+        return;
+      }
+
+      const W = 1040, H = 410, padL = 52, padR = 26, padT = 22, padB = 44;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+
+      const minLogX = Math.log10(0.04), maxLogX = Math.log10(60);
+      const yVals = pts.map(m => getMetric(m, yKey));
+      const minY = Math.max(0, Math.floor((Math.min(...yVals) - 5) / 10) * 10);
+      const maxY = Math.min(100, Math.ceil((Math.max(...yVals) + 4) / 10) * 10);
+
+      const xOf = (price) => {
+        const lx = Math.max(minLogX, Math.min(maxLogX, Math.log10(price)));
+        return padL + ((lx - minLogX) / (maxLogX - minLogX)) * plotW;
+      };
+      const yOf = (score) => padT + plotH - ((score - minY) / (maxY - minY || 1)) * plotH;
+
+      // Compute local Pareto frontier for current Y-axis & filter
+      const sorted = [...pts].sort((a, b) => a.blended_per_1m_usd - b.blended_per_1m_usd || getMetric(b, yKey) - getMetric(a, yKey));
+      const frontier = [];
+      let bestY = -1;
+      for (const m of sorted) {
+        const y = getMetric(m, yKey);
+        if (y > bestY) {
+          frontier.push(m);
+          bestY = y;
+        }
+      }
+      const frontierSet = new Set(frontier.map(m => m.key));
+
+      // Sweet spot shading: price <= $2.5 and top 35% score
+      const sweetX2 = xOf(2.5);
+      const sweetY2 = yOf(minY + (maxY - minY) * 0.62);
+      const sweetRect = `<rect x="${padL}" y="${padT}" width="${Math.max(0, sweetX2 - padL).toFixed(1)}" height="${Math.max(0, sweetY2 - padT).toFixed(1)}" fill="var(--sweet)" rx="6" />
+        <text x="${padL + 10}" y="${padT + 18}" font-size="11" font-weight="600" fill="var(--open)">★ 黄金性价比区（高分低价）</text>`;
+
+      // X ticks (log scale)
+      const xTicks = [0.05, 0.1, 0.25, 0.5, 1, 2.5, 5, 10, 25, 50];
+      const xGrid = xTicks.map(v => {
+        const x = xOf(v).toFixed(1);
+        return `<line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="var(--border)" stroke-dasharray="3,3" />
+                <text x="${x}" y="${H - 18}" text-anchor="middle" font-size="11" fill="var(--muted)">$${v}</text>`;
+      }).join("");
+
+      const ySteps = 5;
+      const yGrid = Array.from({ length: ySteps + 1 }, (_, i) => {
+        const v = Math.round(minY + ((maxY - minY) * i) / ySteps);
+        const y = yOf(v).toFixed(1);
+        return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--border)" stroke-dasharray="3,3" />
+                <text x="${padL - 8}" y="${Number(y) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${v}</text>`;
+      }).join("");
+
+      const frontierPath = frontier.length > 1
+        ? `<path d="${frontier.map((m, i) => `${i === 0 ? "M" : "L"}${xOf(m.blended_per_1m_usd).toFixed(1)},${yOf(getMetric(m, yKey)).toFixed(1)}`).join(" ")}" fill="none" stroke="var(--pareto)" stroke-width="2" stroke-dasharray="6,4" opacity="0.85" />`
+        : "";
+
+      const dots = pts.map(m => {
+        const cx = xOf(m.blended_per_1m_usd).toFixed(1);
+        const cy = yOf(getMetric(m, yKey)).toFixed(1);
+        const isF = frontierSet.has(m.key);
+        const fill = m.open_weights ? "var(--open)" : "var(--closed)";
+        const r = isF ? 6.5 : 4.8;
+        const ring = isF ? `<circle cx="${cx}" cy="${cy}" r="10" fill="none" stroke="var(--pareto)" stroke-width="1.6" opacity="0.7" />` : "";
+        const label = isF
+          ? `<text x="${Number(cx) + 9}" y="${Number(cy) - 7}" font-size="10.5" font-weight="600" fill="var(--text)">${m.name}</text>`
+          : "";
+        return `<g class="pt-node" data-key="${m.key}" style="cursor:pointer;">
+                  ${ring}
+                  <circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" stroke="var(--surface)" stroke-width="1.5" opacity="${isF ? 1 : 0.8}" />
+                  ${label}
+                </g>`;
+      }).join("");
+
+      container.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">
+          ${sweetRect}${xGrid}${yGrid}${frontierPath}${dots}
+          <text x="${padL + plotW / 2}" y="${H - 2}" text-anchor="middle" font-size="11.5" fill="var(--muted)">综合单价 Blended Price (USD / 1M Tokens，对数刻度，越左越便宜)</text>
+        </svg>`;
+
+      const tip = document.getElementById("tooltip");
+      const wrap = document.getElementById("scatterWrap");
+      const byKey = Object.fromEntries(pts.map(m => [m.key, m]));
+
+      container.querySelectorAll(".pt-node").forEach(g => {
+        g.addEventListener("mouseenter", (e) => {
+          const m = byKey[g.dataset.key];
+          if (!m) return;
+          tip.innerHTML = `
+            <div style="font-weight:700;font-size:13px;margin-bottom:4px;">${m.name} ${m.is_pareto_optimal ? "🏆" : ""}</div>
+            <div style="color:var(--muted);margin-bottom:6px;">${m.provider} · ${m.open_weights ? "🟢 开源" : "🔵 闭源"} · ${m.context_length ? (m.context_length/1000)+"K ctx" : ""}</div>
+            <div>综合分：<strong>${m.composite_score}</strong> | 性价比：<strong>${m.value_score ?? "-"}</strong></div>
+            <div>单价：<strong>${fmtPrice(m.blended_per_1m_usd)}/1M</strong> (入 ${fmtPrice(m.input_per_1m_usd)} / 出 ${fmtPrice(m.output_per_1m_usd)})</div>
+            <div style="color:var(--muted);margin-top:4px;">LB: ${m.benchmarks.livebench ?? "-"} · SWE: ${m.benchmarks.swebench_verified ?? "-"} · Aider: ${m.benchmarks.aider_polyglot ?? "-"}</div>
+          `;
+          tip.style.display = "block";
+        });
+        g.addEventListener("mousemove", (e) => {
+          const rect = wrap.getBoundingClientRect();
+          let left = e.clientX - rect.left + 14;
+          let top = e.clientY - rect.top - 10;
+          if (left + 230 > rect.width) left = e.clientX - rect.left - 235;
+          if (top + 130 > rect.height) top = rect.height - 135;
+          tip.style.left = Math.max(6, left) + "px";
+          tip.style.top = Math.max(6, top) + "px";
+        });
+        g.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+        g.addEventListener("click", () => openModal(g.dataset.key));
+      });
+    }
+
+    function renderTable() {
+      if (!payload) return;
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const prov = document.getElementById("providerSelect").value;
+      const maxPrice = document.getElementById("priceMaxSelect").value ? Number(document.getElementById("priceMaxSelect").value) : null;
+      const sort = document.getElementById("sortSelect").value;
+      const inM = Math.max(0, Number(document.getElementById("calcIn").value) || 0);
+      const outM = Math.max(0, Number(document.getElementById("calcOut").value) || 0);
+      const cur = document.getElementById("currencySel").value;
+      const fx = cur === "CNY" ? (payload.usd_to_cny || 7.25) : 1;
+      const sym = cur === "CNY" ? "¥" : "$";
+      document.getElementById("estColHead").textContent = `预估月费 (${inM}M入/${outM}M出)`;
+
+      let list = payload.models.filter(m => {
+        if (segType === "open" && !m.open_weights) return false;
+        if (segType === "closed" && m.open_weights) return false;
+        if (segType === "pareto" && !m.is_pareto_optimal && !m.is_pareto_open) return false;
+        if (prov && m.provider !== prov) return false;
+        if (maxPrice !== null && (m.blended_per_1m_usd === null || m.blended_per_1m_usd <= 0 || m.blended_per_1m_usd > maxPrice)) return false;
+        if (q) {
+          const hay = (m.name + " " + m.key + " " + m.provider + " " + (m.raw_aliases || []).join(" ")).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (sort === "composite_desc") return b.composite_score - a.composite_score;
+        if (sort === "value_desc") return (b.value_score ?? -1) - (a.value_score ?? -1);
+        if (sort === "livebench_desc") return (b.benchmarks.livebench ?? -1) - (a.benchmarks.livebench ?? -1);
+        if (sort === "swe_desc") return (b.benchmarks.swebench_verified ?? -1) - (a.benchmarks.swebench_verified ?? -1);
+        if (sort === "aider_desc") return (b.benchmarks.aider_polyglot ?? -1) - (a.benchmarks.aider_polyglot ?? -1);
+        if (sort === "price_asc") return (a.blended_per_1m_usd ?? 9999) - (b.blended_per_1m_usd ?? 9999);
+        return 0;
+      });
+
+      const tbody = document.getElementById("modelTbody");
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="12" class="empty">没有匹配的模型</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = list.map((m, idx) => {
+        const b = m.benchmarks;
+        const est = (m.input_per_1m_usd !== null && m.output_per_1m_usd !== null)
+          ? `${sym}${((m.input_per_1m_usd * inM + m.output_per_1m_usd * outM) * fx).toFixed(2)}`
+          : "-";
+        const ctx = m.context_length ? `${Math.round(m.context_length / 1000)}K` : "-";
+        const pStr = m.input_per_1m_usd !== null ? `${fmtPrice(m.input_per_1m_usd)} / ${fmtPrice(m.output_per_1m_usd)}` : "-";
+        return `
+        <tr data-key="${m.key}">
+          <td style="color:var(--muted)">${idx + 1}</td>
+          <td><strong>${m.name}</strong>${m.is_pareto_optimal ? '<span class="tag t-pareto">🏆 帕累托</span>' : ""}</td>
+          <td>${m.provider}</td>
+          <td><span class="tag ${m.open_weights ? "t-open" : "t-closed"}">${m.open_weights ? "开源" : "闭源"}</span></td>
+          <td><span class="score-bar"><strong>${m.composite_score}</strong><span class="score-track"><span class="score-fill" style="width:${Math.min(100, m.composite_score)}%"></span></span></span></td>
+          <td class="num">${b.livebench ?? "-"}</td>
+          <td class="num">${b.swebench_verified ?? "-"}</td>
+          <td class="num">${b.aider_polyglot ?? "-"}</td>
+          <td class="num">${b.evalplus ?? "-"}</td>
+          <td class="num">${pStr}</td>
+          <td class="num">${ctx}</td>
+          <td class="num"><strong>${est}</strong></td>
+        </tr>`;
+      }).join("");
+
+      tbody.querySelectorAll("tr[data-key]").forEach(tr => tr.addEventListener("click", () => openModal(tr.dataset.key)));
+    }
+
+    function openModal(key) {
+      const m = payload.models.find(x => x.key === key);
+      if (!m) return;
+      document.getElementById("modalMask").classList.add("open");
+      document.getElementById("modalTitle").textContent = `${m.name} (${m.provider})`;
+
+      const kpis = [
+        ["综合跑分", m.composite_score],
+        ["性价比指数", m.value_score ?? "-"],
+        ["综合单价", m.blended_per_1m_usd !== null ? `${fmtPrice(m.blended_per_1m_usd)}/1M` : "-"],
+        ["输入 / 输出", m.input_per_1m_usd !== null ? `${fmtPrice(m.input_per_1m_usd)} / ${fmtPrice(m.output_per_1m_usd)}` : "-"],
+      ];
+      document.getElementById("modalMetrics").innerHTML = kpis.map(([k, v]) => `<div class="dm"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+
+      const b = m.benchmarks;
+      const bItems = [
+        ["LiveBench 综合", b.livebench ?? "-"],
+        ["LiveBench 编程/数学", `${b.livebench_coding ?? "-"} / ${b.livebench_math ?? "-"}`],
+        ["SWE-bench Verified", b.swebench_verified !== null ? `${b.swebench_verified}%` : "-"],
+        ["SWE-bench Lite", b.swebench_lite !== null ? `${b.swebench_lite}%` : "-"],
+        ["Aider Polyglot", b.aider_polyglot !== null ? `${b.aider_polyglot}%` : "-"],
+        ["EvalPlus 均分", b.evalplus ?? "-"],
+        ["上下文长度", m.context_length ? `${Math.round(m.context_length/1000)}K` : "-"],
+        ["权重类型", m.open_weights ? "🟢 开源权重" : "🔵 闭源商业"],
+      ];
+      document.getElementById("modalBenchmarks").innerHTML = bItems.map(([k, v]) => `<div class="dm"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+
+      document.getElementById("modalAliases").innerHTML = (m.raw_aliases || []).map(a => `<span class="alias-pill">${a}</span>`).join("");
+
+      const apiUrl = new URL(`./api/models/${m.slug}.json`, window.location.href).href;
+      const badgeUrl = new URL(`./badges/${m.slug}.svg`, window.location.href).href;
+      document.getElementById("modelApiInput").value = apiUrl;
+      document.getElementById("modelBadgeInput").value = `![${m.name}](${badgeUrl})`;
+      const preview = document.getElementById("badgePreview");
+      preview.innerHTML = `<img src="${badgeUrl}" alt="${m.name}" onerror="this.style.display='none'" style="max-width:100%;height:auto;" />`;
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("./api/latest.json");
+        payload = await res.json();
+      } catch (e) {
+        document.getElementById("modelTbody").innerHTML = '<tr><td colspan="12" class="empty">加载 API 失败（请通过 GitHub Pages 或本地 HTTP 服务访问）</td></tr>';
+        return;
+      }
+
+      const st = payload.stats;
+      document.getElementById("repoLink").href = `https://github.com/${payload.repo || "yhyh0000/llm-benchmarks-api"}`;
+      document.getElementById("updateTime").textContent = `更新时间：${payload.update_time_bjt} (北京时间)`;
+      document.getElementById("kpiTotal").textContent = st.total_benchmarked_models;
+      document.getElementById("kpiSplit").textContent = `开源 ${st.open_weights_count} · 闭源 ${st.closed_count}`;
+      document.getElementById("kpiPareto").textContent = `${st.pareto_optimal_count} 款`;
+      document.getElementById("kpiPriced").textContent = `定价库共 ${st.pricing_catalog_count} 模型`;
+
+      const topAll = payload.models[0];
+      if (topAll) {
+        document.getElementById("kpiBestScore").textContent = topAll.name;
+        document.getElementById("kpiBestSub").textContent = `综合分 ${topAll.composite_score} · ${fmtPrice(topAll.blended_per_1m_usd)}/1M`;
+      }
+      const topOpen = payload.models.find(m => m.open_weights);
+      if (topOpen) {
+        document.getElementById("kpiBestOpen").textContent = topOpen.name;
+        document.getElementById("kpiBestOpenSub").textContent = `综合分 ${topOpen.composite_score} · ${fmtPrice(topOpen.blended_per_1m_usd)}/1M`;
+      }
+
+      // Pareto champions strip
+      const pModels = payload.models.filter(m => m.is_pareto_optimal).sort((a, b) => a.blended_per_1m_usd - b.blended_per_1m_usd);
+      document.getElementById("paretoStrip").innerHTML = pModels.map(m => `
+        <div class="p-chip" data-key="${m.key}">
+          <div class="p-head"><span>🏆 ${m.name}</span><span style="color:${m.open_weights ? "var(--open)" : "var(--closed)"}">${m.composite_score}</span></div>
+          <div class="p-meta">${fmtPrice(m.blended_per_1m_usd)}/1M · ${m.open_weights ? "开源" : "闭源"} · ${m.provider}</div>
+        </div>`).join("");
+      document.querySelectorAll(".p-chip").forEach(el => el.addEventListener("click", () => openModal(el.dataset.key)));
+
+      // Providers dropdown
+      const provs = Array.from(new Set(payload.models.map(m => m.provider))).sort();
+      const provSel = document.getElementById("providerSelect");
+      provs.forEach(p => {
+        const opt = document.createElement("option");
+        opt.value = p; opt.textContent = p;
+        provSel.appendChild(opt);
+      });
+
+      const base = window.location.href.replace(/\/[^/]*$/, "");
+      document.getElementById("apiBox").innerHTML = `
+        <div class="api-item"><strong>全量归一化跑分 + 定价 (JSON)</strong><code>${base}/api/latest.json</code></div>
+        <div class="api-item"><strong>帕累托最优性价比冠军 (JSON)</strong><code>${base}/api/pareto.json</code></div>
+        <div class="api-item"><strong>全网 ~500 模型实时定价 (JSON)</strong><code>${base}/api/pricing.json</code></div>
+        <div class="api-item"><strong>AI Agent / OpenAPI / MCP</strong><code>${base}/llms.txt</code></div>`;
+
+      document.querySelectorAll(".seg-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          segType = btn.dataset.type;
+          document.querySelectorAll(".seg-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderTable();
+        });
+      });
+      ["searchInput", "providerSelect", "priceMaxSelect", "sortSelect", "calcIn", "calcOut", "currencySel"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderTable);
+        document.getElementById(id).addEventListener("change", renderTable);
+      });
+      ["yAxisSelect", "quadTypeFilter"].forEach(id => document.getElementById(id).addEventListener("change", renderScatter));
+
+      renderScatter();
+      renderTable();
+    }
+
+    document.getElementById("modalClose").addEventListener("click", () => document.getElementById("modalMask").classList.remove("open"));
+    document.getElementById("modalMask").addEventListener("click", e => { if (e.target.id === "modalMask") e.target.classList.remove("open"); });
+    document.querySelectorAll("button[data-copy]").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const inp = document.getElementById(btn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(inp.value);
+          const old = btn.textContent;
+          btn.textContent = "已复制 ✓";
+          setTimeout(() => (btn.textContent = old), 1400);
+        } catch (_) {}
+      });
+    });
+
+    init();
+  </script>
+</body>
+</html>

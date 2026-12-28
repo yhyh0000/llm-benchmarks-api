@@ -1,0 +1,45 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "LLM Benchmarks & Pricing Unified Open API",
+    "version": "1.0.0",
+    "description": "Free token-less static JSON API aggregating LiveBench, SWE-bench, Aider Polyglot, EvalPlus, and OpenRouter real-time pricing with canonical model name normalization.",
+    "license": {
+      "name": "MIT",
+      "url": "https://github.com/yhyh0000/llm-benchmarks-api/blob/main/LICENSE"
+    }
+  },
+  "servers": [
+    { "url": "https://yhyh0000.github.io/llm-benchmarks-api/api", "description": "GitHub Pages Primary" },
+    { "url": "https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/docs/api", "description": "jsDelivr Global CDN" }
+  ],
+  "paths": {
+    "/latest.json": {
+      "get": {
+        "summary": "Get all normalized benchmarked LLMs with live pricing, value scores, and Pareto flags",
+        "responses": { "200": { "description": "Unified leaderboard payload" } }
+      }
+    },
+    "/pareto.json": {
+      "get": {
+        "summary": "Get Pareto-optimal value champion models (overall & open-weights)",
+        "responses": { "200": { "description": "Pareto frontier models" } }
+      }
+    },
+    "/pricing.json": {
+      "get": {
+        "summary": "Get live pricing catalog (~500 models) in USD and CNY per 1M tokens",
+        "responses": { "200": { "description": "Pricing catalog payload" } }
+      }
+    },
+    "/models/{slug}.json": {
+      "get": {
+        "summary": "Get single model benchmark breakdown & pricing",
+        "parameters": [
+          { "name": "slug", "in": "path", "required": true, "schema": { "type": "string", "example": "claude-opus-4-6" } }
+        ],
+        "responses": { "200": { "description": "Model detail payload" } }
+      }
+    }
+  }
+}

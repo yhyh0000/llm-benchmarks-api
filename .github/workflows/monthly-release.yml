@@ -1,0 +1,48 @@
+name: Monthly LLM Dataset Release
+
+on:
+  schedule:
+    - cron: '0 2 1 * *'
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Target month YYYY-MM (leave empty for previous month)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bundle monthly snapshots
+        id: pkg
+        env:
+          INPUT_MONTH: ${{ github.event.inputs.month }}
+        run: |
+          TARGET_YM="${INPUT_MONTH:-$(date -u -d "$(date -u +%Y-%m-01) -1 day" +%Y-%m)}"
+          echo "ym=$TARGET_YM" >> "$GITHUB_OUTPUT"
+          mkdir -p bundle
+          cp data/snapshots/${TARGET_YM}-*.csv bundle/ 2>/dev/null || true
+          cp docs/api/latest.json docs/api/pareto.json docs/api/pricing.json bundle/ 2>/dev/null || true
+          COUNT=$(ls -1 bundle | wc -l)
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          if [ "$COUNT" -gt 0 ]; then
+            (cd bundle && zip -r "../llm-benchmarks-${TARGET_YM}.zip" .)
+          fi
+      - name: Publish Release
+        if: steps.pkg.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YM: ${{ steps.pkg.outputs.ym }}
+        run: |
+          TAG="dataset-${YM}"
+          NOTES="Monthly LLM Benchmarks & Pricing Open Dataset for **${YM}** (Unified CSV snapshots + latest/pareto/pricing JSON, MIT License)."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "llm-benchmarks-${YM}.zip" --clobber
+          else
+            gh release create "$TAG" "llm-benchmarks-${YM}.zip" --title "LLM Benchmarks Dataset ${YM}" --notes "$NOTES"
+          fi

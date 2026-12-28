@@ -1,0 +1,17 @@
+# LLM Benchmarks & Pricing Unified Open API
+
+> Free, token-less unified JSON & CSV API combining LiveBench, SWE-bench (Verified/Lite/Multilingual), Aider Polyglot, EvalPlus, and OpenRouter real-time pricing — with canonical model normalization and Pareto frontier computation.
+
+## Live Endpoints (Zero API Key)
+- Interactive Performance vs. Price Quadrant Dashboard: https://yhyh0000.github.io/llm-benchmarks-api/
+- Full Unified Leaderboard + Pricing + Pareto Flags: https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json
+- Pareto-Optimal Value Champions (Overall & Open Weights): https://yhyh0000.github.io/llm-benchmarks-api/api/pareto.json
+- Full Live Pricing Catalog (~500 models, USD & CNY): https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json
+- Single Model Detail: https://yhyh0000.github.io/llm-benchmarks-api/api/models/{slug}.json
+- Embeddable SVG Badge Card: https://yhyh0000.github.io/llm-benchmarks-api/badges/{slug}.svg
+- OpenAPI 3.0 Spec: https://yhyh0000.github.io/llm-benchmarks-api/openapi.json
+
+## Open Datasets & MCP
+- Latest Unified CSV (UTF-8 BOM): https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/data/latest.csv
+- Daily Snapshots: https://github.com/yhyh0000/llm-benchmarks-api/tree/main/data/snapshots
+- Zero-dependency MCP Server: https://github.com/yhyh0000/llm-benchmarks-api/blob/main/mcp_server.py
