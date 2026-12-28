@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-opus-4.6",
+  "slug": "claude-opus-4-6",
+  "name": "Claude Opus 4.6",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-opus-4.6",
+  "context_length": 1000000,
+  "input_per_1m_usd": 5.0,
+  "output_per_1m_usd": 25.0,
+  "blended_per_1m_usd": 10.0,
+  "blended_per_1m_cny": 72.5,
+  "cache_read_per_1m_usd": 0.5,
+  "composite_score": 75.35,
+  "value_score": 37.51,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 75.13,
+    "livebench_coding": 60.67,
+    "livebench_math": 89.32,
+    "livebench_reasoning": 86.96,
+    "swebench_verified": 75.6,
+    "swebench_lite": null,
+    "swebench_multilingual": 72.0,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Claude 4.6 Opus",
+    "anthropic/claude-opus-4.6",
+    "claude-opus-4-6-thinking-auto-high-effort"
+  ]
+}

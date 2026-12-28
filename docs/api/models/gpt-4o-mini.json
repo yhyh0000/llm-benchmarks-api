@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-4o-mini",
+  "slug": "gpt-4o-mini",
+  "name": "GPT 4o Mini",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": "openai/gpt-4o-mini",
+  "context_length": 128000,
+  "input_per_1m_usd": 0.15,
+  "output_per_1m_usd": 0.6,
+  "blended_per_1m_usd": 0.2625,
+  "blended_per_1m_cny": 1.903,
+  "cache_read_per_1m_usd": 0.075,
+  "composite_score": 17.44,
+  "value_score": 26.22,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 3.6,
+    "evalplus": 77.85,
+    "humaneval_plus": 83.5,
+    "mbpp_plus": 72.2
+  },
+  "raw_aliases": [
+    "GPT 4o Mini (July 2024)",
+    "gpt-4o-mini-2024-07-18",
+    "openai/gpt-4o-mini"
+  ]
+}

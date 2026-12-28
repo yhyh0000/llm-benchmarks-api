@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "kimi-k2.6",
+  "slug": "kimi-k2-6",
+  "name": "Kimi K2.6",
+  "provider": "moonshot",
+  "open_weights": true,
+  "openrouter_id": "moonshotai/kimi-k2.6",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.65,
+  "output_per_1m_usd": 3.41,
+  "blended_per_1m_usd": 1.34,
+  "blended_per_1m_cny": 9.715,
+  "cache_read_per_1m_usd": 0.15,
+  "composite_score": 70.9,
+  "value_score": 59.7,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 70.9,
+    "livebench_coding": 59.58,
+    "livebench_math": 84.28,
+    "livebench_reasoning": 76.62,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "kimi-k2.6-thinking",
+    "moonshotai/kimi-k2.6"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "llama-4-maverick",
+  "slug": "llama-4-maverick",
+  "name": "Llama 4 Maverick",
+  "provider": "meta",
+  "open_weights": true,
+  "openrouter_id": "meta-llama/llama-4-maverick",
+  "context_length": 524288,
+  "input_per_1m_usd": 0.35,
+  "output_per_1m_usd": 1.0,
+  "blended_per_1m_usd": 0.5125,
+  "blended_per_1m_cny": 3.716,
+  "cache_read_per_1m_usd": 0.17,
+  "composite_score": 18.12,
+  "value_score": 21.25,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 21.04,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 15.6,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Llama 4 Maverick",
+    "Llama 4 Maverick Instruct",
+    "meta-llama/llama-4-maverick"
+  ]
+}

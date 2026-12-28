@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "deepseek-v4-pro",
+  "slug": "deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "provider": "deepseek",
+  "open_weights": true,
+  "openrouter_id": "deepseek/deepseek-v4-pro",
+  "context_length": 1048576,
+  "input_per_1m_usd": 0.89,
+  "output_per_1m_usd": 1.5069,
+  "blended_per_1m_usd": 1.0442,
+  "blended_per_1m_cny": 7.57,
+  "cache_read_per_1m_usd": 0.2,
+  "composite_score": 72.55,
+  "value_score": 66.26,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": true,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": 72.55,
+    "livebench_coding": 53.57,
+    "livebench_math": 90.68,
+    "livebench_reasoning": 84.68,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "deepseek-v4-pro",
+    "deepseek/deepseek-v4-pro"
+  ]
+}

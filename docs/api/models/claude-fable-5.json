@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-fable-5",
+  "slug": "claude-fable-5",
+  "name": "Claude Fable 5",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-fable-5",
+  "context_length": 1000000,
+  "input_per_1m_usd": 10.0,
+  "output_per_1m_usd": 50.0,
+  "blended_per_1m_usd": 20.0,
+  "blended_per_1m_cny": 145.0,
+  "cache_read_per_1m_usd": 1.0,
+  "composite_score": 80.13,
+  "value_score": 34.76,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 80.13,
+    "livebench_coding": 63.41,
+    "livebench_math": 95.69,
+    "livebench_reasoning": 91.05,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "anthropic/claude-fable-5",
+    "claude-fable-5-xhigh-effort"
+  ]
+}

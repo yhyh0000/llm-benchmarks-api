@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "nemotron-3-super-120b-a12b",
+  "slug": "nemotron-3-super-120b-a12b",
+  "name": "Nemotron 3 Super 120B A12b",
+  "provider": "nvidia",
+  "open_weights": true,
+  "openrouter_id": "nvidia/nemotron-3-super-120b-a12b",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.075,
+  "output_per_1m_usd": 0.4,
+  "blended_per_1m_usd": 0.1562,
+  "blended_per_1m_cny": 1.132,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 32.02,
+  "value_score": 58.04,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 32.02,
+    "livebench_coding": 38.54,
+    "livebench_math": 36.43,
+    "livebench_reasoning": 31.73,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "nemotron-3-super-120b-a12b",
+    "nvidia/nemotron-3-super-120b-a12b"
+  ]
+}

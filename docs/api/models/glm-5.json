@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "glm-5",
+  "slug": "glm-5",
+  "name": "GLM 5",
+  "provider": "zhipu",
+  "open_weights": true,
+  "openrouter_id": "z-ai/glm-5",
+  "context_length": 204800,
+  "input_per_1m_usd": 0.6,
+  "output_per_1m_usd": 1.92,
+  "blended_per_1m_usd": 0.93,
+  "blended_per_1m_cny": 6.743,
+  "cache_read_per_1m_usd": 0.12,
+  "composite_score": 70.61,
+  "value_score": 67.05,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": 68.7,
+    "livebench_coding": 62.45,
+    "livebench_math": 83.46,
+    "livebench_reasoning": 68.94,
+    "swebench_verified": 72.8,
+    "swebench_lite": null,
+    "swebench_multilingual": 69.7,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "GLM 5",
+    "glm-5",
+    "z-ai/glm-5"
+  ]
+}

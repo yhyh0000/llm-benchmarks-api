@@ -1,0 +1,37 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "code-33b",
+  "slug": "code-33b",
+  "name": "Code 33B",
+  "provider": "other",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 33.59,
+  "value_score": null,
+  "benchmark_count": 1,
+  "has_modern_benchmark": false,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": 49.4,
+    "humaneval_plus": 49.4,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Code-33B"
+  ]
+}

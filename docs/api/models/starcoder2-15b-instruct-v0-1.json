@@ -1,0 +1,37 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "starcoder2-15b-instruct-v0.1",
+  "slug": "starcoder2-15b-instruct-v0-1",
+  "name": "Starcoder2 15B Instruct V0.1",
+  "provider": "other",
+  "open_weights": true,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 42.67,
+  "value_score": null,
+  "benchmark_count": 1,
+  "has_modern_benchmark": false,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": 62.75,
+    "humaneval_plus": 60.4,
+    "mbpp_plus": 65.1
+  },
+  "raw_aliases": [
+    "starcoder2-15b-instruct-v0.1"
+  ]
+}

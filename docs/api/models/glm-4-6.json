@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "glm-4.6",
+  "slug": "glm-4-6",
+  "name": "GLM 4.6",
+  "provider": "zhipu",
+  "open_weights": true,
+  "openrouter_id": "z-ai/glm-4.6",
+  "context_length": 202752,
+  "input_per_1m_usd": 0.5,
+  "output_per_1m_usd": 2.0,
+  "blended_per_1m_usd": 0.875,
+  "blended_per_1m_cny": 6.344,
+  "cache_read_per_1m_usd": 0.1,
+  "composite_score": 60.98,
+  "value_score": 59.12,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 54.67,
+    "livebench_coding": 49.41,
+    "livebench_math": 81.13,
+    "livebench_reasoning": 56.32,
+    "swebench_verified": 68.2,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "GLM-4.6",
+    "glm-4.6",
+    "z-ai/glm-4.6"
+  ]
+}

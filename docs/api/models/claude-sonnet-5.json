@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-sonnet-5",
+  "slug": "claude-sonnet-5",
+  "name": "Claude Sonnet 5",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-sonnet-5",
+  "context_length": 1000000,
+  "input_per_1m_usd": 2.0,
+  "output_per_1m_usd": 10.0,
+  "blended_per_1m_usd": 4.0,
+  "blended_per_1m_cny": 29.0,
+  "cache_read_per_1m_usd": 0.2,
+  "composite_score": 75.51,
+  "value_score": 46.52,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 75.51,
+    "livebench_coding": 62.91,
+    "livebench_math": 92.94,
+    "livebench_reasoning": 88.85,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "anthropic/claude-sonnet-5",
+    "claude-sonnet-5-xhigh-effort"
+  ]
+}

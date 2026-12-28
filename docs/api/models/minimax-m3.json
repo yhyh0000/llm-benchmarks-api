@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "minimax-m3",
+  "slug": "minimax-m3",
+  "name": "MiniMax M3",
+  "provider": "minimax",
+  "open_weights": true,
+  "openrouter_id": "minimax/minimax-m3",
+  "context_length": 1048576,
+  "input_per_1m_usd": 0.3,
+  "output_per_1m_usd": 1.2,
+  "blended_per_1m_usd": 0.525,
+  "blended_per_1m_cny": 3.806,
+  "cache_read_per_1m_usd": 0.06,
+  "composite_score": 67.53,
+  "value_score": 78.49,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": 67.53,
+    "livebench_coding": 51.67,
+    "livebench_math": 76.95,
+    "livebench_reasoning": 80.39,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "minimax-m3",
+    "minimax/minimax-m3"
+  ]
+}

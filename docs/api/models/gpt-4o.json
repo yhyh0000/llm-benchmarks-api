@@ -1,0 +1,40 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-4o",
+  "slug": "gpt-4o",
+  "name": "GPT 4o",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": "openai/gpt-4o-2024-11-20",
+  "context_length": 128000,
+  "input_per_1m_usd": 2.5,
+  "output_per_1m_usd": 10.0,
+  "blended_per_1m_usd": 4.375,
+  "blended_per_1m_cny": 31.719,
+  "cache_read_per_1m_usd": 1.25,
+  "composite_score": 34.57,
+  "value_score": 20.82,
+  "benchmark_count": 3,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 38.8,
+    "swebench_lite": 38.0,
+    "swebench_multilingual": null,
+    "aider_polyglot": 23.1,
+    "evalplus": 79.7,
+    "humaneval_plus": 87.2,
+    "mbpp_plus": 72.2
+  },
+  "raw_aliases": [
+    "GPT 4o (Aug 2024)",
+    "GPT-4o",
+    "gpt-4o-2024-08-06",
+    "openai/gpt-4o-2024-11-20"
+  ]
+}

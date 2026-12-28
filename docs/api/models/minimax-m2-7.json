@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "minimax-m2.7",
+  "slug": "minimax-m2-7",
+  "name": "MiniMax M2.7",
+  "provider": "minimax",
+  "open_weights": true,
+  "openrouter_id": "minimax/minimax-m2.7",
+  "context_length": 196608,
+  "input_per_1m_usd": 0.6,
+  "output_per_1m_usd": 1.8,
+  "blended_per_1m_usd": 0.9,
+  "blended_per_1m_cny": 6.525,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 65.0,
+  "value_score": 62.42,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 65.0,
+    "livebench_coding": 51.96,
+    "livebench_math": 80.54,
+    "livebench_reasoning": 67.83,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "minimax-m2.7",
+    "minimax/minimax-m2.7"
+  ]
+}

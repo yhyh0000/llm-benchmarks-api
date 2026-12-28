@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3-coder-30b-a3b",
+  "slug": "qwen3-coder-30b-a3b",
+  "name": "Qwen3 Coder 30B A3b",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3-coder-30b-a3b-instruct",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.15,
+  "output_per_1m_usd": 0.6,
+  "blended_per_1m_usd": 0.2625,
+  "blended_per_1m_cny": 1.903,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 60.4,
+  "value_score": 90.81,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 60.4,
+    "swebench_lite": 49.67,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Qwen3-Coder-30B-A3B-Instruct",
+    "qwen/qwen3-coder-30b-a3b-instruct"
+  ]
+}

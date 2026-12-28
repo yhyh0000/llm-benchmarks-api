@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gemini-3-flash",
+  "slug": "gemini-3-flash",
+  "name": "Gemini 3 Flash",
+  "provider": "google",
+  "open_weights": false,
+  "openrouter_id": "google/gemini-3-flash-preview",
+  "context_length": 1048576,
+  "input_per_1m_usd": 0.5,
+  "output_per_1m_usd": 3.0,
+  "blended_per_1m_usd": 1.125,
+  "blended_per_1m_cny": 8.156,
+  "cache_read_per_1m_usd": 0.05,
+  "composite_score": 74.33,
+  "value_score": 66.24,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": true,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 73.05,
+    "livebench_coding": 53.56,
+    "livebench_math": 84.17,
+    "livebench_reasoning": 78.07,
+    "swebench_verified": 75.8,
+    "swebench_lite": null,
+    "swebench_multilingual": 72.7,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Gemini 3 Flash",
+    "gemini-3-flash-preview-high",
+    "google/gemini-3-flash-preview"
+  ]
+}

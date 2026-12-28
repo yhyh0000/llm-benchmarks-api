@@ -1,0 +1,37 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gemini-pro-1.0",
+  "slug": "gemini-pro-1-0",
+  "name": "Gemini Pro 1.0",
+  "provider": "google",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 39.75,
+  "value_score": null,
+  "benchmark_count": 1,
+  "has_modern_benchmark": false,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": 58.45,
+    "humaneval_plus": 55.5,
+    "mbpp_plus": 61.4
+  },
+  "raw_aliases": [
+    "Gemini Pro 1.0"
+  ]
+}

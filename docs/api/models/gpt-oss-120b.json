@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-oss-120b",
+  "slug": "gpt-oss-120b",
+  "name": "GPT OSS 120B",
+  "provider": "openai",
+  "open_weights": true,
+  "openrouter_id": "openai/gpt-oss-120b",
+  "context_length": 131072,
+  "input_per_1m_usd": 0.09,
+  "output_per_1m_usd": 0.36,
+  "blended_per_1m_usd": 0.1575,
+  "blended_per_1m_cny": 1.142,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 37.05,
+  "value_score": 66.96,
+  "benchmark_count": 3,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 46.35,
+    "livebench_coding": 34.08,
+    "livebench_math": 68.87,
+    "livebench_reasoning": 38.16,
+    "swebench_verified": 26.0,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 41.8,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "gpt-oss-120b",
+    "gpt-oss-120b (high)",
+    "openai/gpt-oss-120b"
+  ]
+}

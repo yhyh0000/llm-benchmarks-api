@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3-30b-a3b",
+  "slug": "qwen3-30b-a3b",
+  "name": "Qwen3 30B A3b",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3-30b-a3b",
+  "context_length": 40960,
+  "input_per_1m_usd": 0.12,
+  "output_per_1m_usd": 0.5,
+  "blended_per_1m_usd": 0.215,
+  "blended_per_1m_cny": 1.559,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 38.85,
+  "value_score": 62.86,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 38.85,
+    "livebench_coding": 20.55,
+    "livebench_math": 65.35,
+    "livebench_reasoning": 35.6,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3-30b-a3b",
+    "qwen3-30b-a3b-thinking"
+  ]
+}

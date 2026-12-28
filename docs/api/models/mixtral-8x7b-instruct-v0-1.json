@@ -1,0 +1,37 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "mixtral-8x7b-instruct-v0.1",
+  "slug": "mixtral-8x7b-instruct-v0-1",
+  "name": "Mixtral 8x7b Instruct V0.1",
+  "provider": "mistral",
+  "open_weights": true,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 30.36,
+  "value_score": null,
+  "benchmark_count": 1,
+  "has_modern_benchmark": false,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": 44.65,
+    "humaneval_plus": 39.6,
+    "mbpp_plus": 49.7
+  },
+  "raw_aliases": [
+    "Mixtral-8x7B-Instruct-v0.1"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3.6-flash",
+  "slug": "qwen3-6-flash",
+  "name": "Qwen3.6 Flash",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3.6-flash",
+  "context_length": 1000000,
+  "input_per_1m_usd": 0.1875,
+  "output_per_1m_usd": 1.125,
+  "blended_per_1m_usd": 0.4219,
+  "blended_per_1m_cny": 3.059,
+  "cache_read_per_1m_usd": 0.0187,
+  "composite_score": 60.52,
+  "value_score": 76.25,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 60.52,
+    "livebench_coding": 53.98,
+    "livebench_math": 78.88,
+    "livebench_reasoning": 63.47,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3.6-flash",
+    "qwen3.6-flash"
+  ]
+}

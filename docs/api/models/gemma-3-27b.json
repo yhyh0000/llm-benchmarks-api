@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gemma-3-27b",
+  "slug": "gemma-3-27b",
+  "name": "Gemma 3 27B",
+  "provider": "google",
+  "open_weights": true,
+  "openrouter_id": "google/gemma-3-27b-it",
+  "context_length": 131072,
+  "input_per_1m_usd": 0.08,
+  "output_per_1m_usd": 0.45,
+  "blended_per_1m_usd": 0.1725,
+  "blended_per_1m_cny": 1.251,
+  "cache_read_per_1m_usd": 0.04,
+  "composite_score": 4.41,
+  "value_score": 7.72,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 4.9,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "gemma-3-27b-it",
+    "google/gemma-3-27b-it"
+  ]
+}

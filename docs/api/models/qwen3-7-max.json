@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3.7-max",
+  "slug": "qwen3-7-max",
+  "name": "Qwen3.7 Max",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3.7-max",
+  "context_length": 1000000,
+  "input_per_1m_usd": 1.475,
+  "output_per_1m_usd": 4.425,
+  "blended_per_1m_usd": 2.2125,
+  "blended_per_1m_cny": 16.041,
+  "cache_read_per_1m_usd": 0.295,
+  "composite_score": 74.1,
+  "value_score": 53.6,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": 74.1,
+    "livebench_coding": 55.84,
+    "livebench_math": 85.25,
+    "livebench_reasoning": 84.56,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3.7-max",
+    "qwen3.7-max"
+  ]
+}

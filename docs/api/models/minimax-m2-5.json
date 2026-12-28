@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "minimax-m2.5",
+  "slug": "minimax-m2-5",
+  "name": "MiniMax M2.5",
+  "provider": "minimax",
+  "open_weights": true,
+  "openrouter_id": "minimax/minimax-m2.5",
+  "context_length": 65536,
+  "input_per_1m_usd": 0.3,
+  "output_per_1m_usd": 1.2,
+  "blended_per_1m_usd": 0.525,
+  "blended_per_1m_cny": 3.806,
+  "cache_read_per_1m_usd": 0.06,
+  "composite_score": 67.52,
+  "value_score": 78.48,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 60.27,
+    "livebench_coding": 59.28,
+    "livebench_math": 77.41,
+    "livebench_reasoning": 50.39,
+    "swebench_verified": 75.8,
+    "swebench_lite": null,
+    "swebench_multilingual": 68.3,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "MiniMax M2.5",
+    "minimax-m2.5",
+    "minimax/minimax-m2.5"
+  ]
+}

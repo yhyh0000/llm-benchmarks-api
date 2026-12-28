@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "kimi-k2.7-code",
+  "slug": "kimi-k2-7-code",
+  "name": "Kimi K2.7 Code",
+  "provider": "moonshot",
+  "open_weights": true,
+  "openrouter_id": "moonshotai/kimi-k2.7-code",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.63,
+  "output_per_1m_usd": 3.5,
+  "blended_per_1m_usd": 1.3475,
+  "blended_per_1m_cny": 9.769,
+  "cache_read_per_1m_usd": 0.15,
+  "composite_score": 68.76,
+  "value_score": 57.8,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 68.76,
+    "livebench_coding": 56.98,
+    "livebench_math": 79.6,
+    "livebench_reasoning": 81.66,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "kimi-k2.7-code",
+    "moonshotai/kimi-k2.7-code"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-opus-4.5",
+  "slug": "claude-opus-4-5",
+  "name": "Claude Opus 4.5",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-opus-4.5",
+  "context_length": 200000,
+  "input_per_1m_usd": 5.0,
+  "output_per_1m_usd": 25.0,
+  "blended_per_1m_usd": 10.0,
+  "blended_per_1m_cny": 72.5,
+  "cache_read_per_1m_usd": 0.5,
+  "composite_score": 75.86,
+  "value_score": 37.77,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 72.94,
+    "livebench_coding": 55.68,
+    "livebench_math": 90.39,
+    "livebench_reasoning": 84.04,
+    "swebench_verified": 79.2,
+    "swebench_lite": null,
+    "swebench_multilingual": 70.7,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Claude 4.5 Opus",
+    "anthropic/claude-opus-4.5",
+    "claude-opus-4-5-20251101-thinking-64k-high-effort"
+  ]
+}

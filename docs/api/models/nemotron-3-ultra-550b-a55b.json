@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "nemotron-3-ultra-550b-a55b",
+  "slug": "nemotron-3-ultra-550b-a55b",
+  "name": "Nemotron 3 Ultra 550B A55b",
+  "provider": "nvidia",
+  "open_weights": true,
+  "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.3,
+  "output_per_1m_usd": 1.2,
+  "blended_per_1m_usd": 0.525,
+  "blended_per_1m_cny": 3.806,
+  "cache_read_per_1m_usd": 0.06,
+  "composite_score": 50.71,
+  "value_score": 58.94,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 50.71,
+    "livebench_coding": 56.54,
+    "livebench_math": 54.52,
+    "livebench_reasoning": 29.33,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3-ultra-550b-a55b"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gemini-2.5-flash",
+  "slug": "gemini-2-5-flash",
+  "name": "Gemini 2.5 Flash",
+  "provider": "google",
+  "open_weights": false,
+  "openrouter_id": "google/gemini-2.5-flash-lite",
+  "context_length": 1048576,
+  "input_per_1m_usd": 0.1,
+  "output_per_1m_usd": 0.4,
+  "blended_per_1m_usd": 0.175,
+  "blended_per_1m_cny": 1.269,
+  "cache_read_per_1m_usd": 0.01,
+  "composite_score": 37.42,
+  "value_score": 65.19,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 28.73,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 55.1,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Gemini 2.5 Flash",
+    "gemini-2.5-flash-preview-05-20 (24k think)",
+    "google/gemini-2.5-flash-lite"
+  ]
+}

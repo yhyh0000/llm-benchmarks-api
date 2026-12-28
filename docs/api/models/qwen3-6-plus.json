@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3.6-plus",
+  "slug": "qwen3-6-plus",
+  "name": "Qwen3.6 Plus",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3.6-plus",
+  "context_length": 1000000,
+  "input_per_1m_usd": 0.325,
+  "output_per_1m_usd": 1.95,
+  "blended_per_1m_usd": 0.7312,
+  "blended_per_1m_cny": 5.301,
+  "cache_read_per_1m_usd": 0.0325,
+  "composite_score": 68.99,
+  "value_score": 71.19,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": 68.99,
+    "livebench_coding": 56.09,
+    "livebench_math": 83.72,
+    "livebench_reasoning": 78.71,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3.6-plus",
+    "qwen3.6-plus"
+  ]
+}

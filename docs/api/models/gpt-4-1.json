@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-4.1",
+  "slug": "gpt-4-1",
+  "name": "GPT 4.1",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": "openai/gpt-4.1",
+  "context_length": 1047576,
+  "input_per_1m_usd": 2.0,
+  "output_per_1m_usd": 8.0,
+  "blended_per_1m_usd": 3.5,
+  "blended_per_1m_cny": 25.375,
+  "cache_read_per_1m_usd": 0.5,
+  "composite_score": 52.41,
+  "value_score": 33.42,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 39.58,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 78.2,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "GPT 4.1",
+    "o3 (high) + gpt-4.1",
+    "openai/gpt-4.1"
+  ]
+}

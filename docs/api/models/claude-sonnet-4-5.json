@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-sonnet-4.5",
+  "slug": "claude-sonnet-4-5",
+  "name": "Claude Sonnet 4.5",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-sonnet-4.5",
+  "context_length": 1000000,
+  "input_per_1m_usd": 3.0,
+  "output_per_1m_usd": 15.0,
+  "blended_per_1m_usd": 6.0,
+  "blended_per_1m_cny": 43.5,
+  "cache_read_per_1m_usd": 0.3,
+  "composite_score": 71.13,
+  "value_score": 39.68,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 67.91,
+    "livebench_coding": 64.14,
+    "livebench_math": 79.31,
+    "livebench_reasoning": 70.04,
+    "swebench_verified": 74.8,
+    "swebench_lite": null,
+    "swebench_multilingual": 67.0,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Claude 4.5 Sonnet",
+    "anthropic/claude-sonnet-4.5",
+    "claude-sonnet-4-5-20250929-thinking-64k"
+  ]
+}

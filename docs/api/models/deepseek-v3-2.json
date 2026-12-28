@@ -1,0 +1,40 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "deepseek-v3.2",
+  "slug": "deepseek-v3-2",
+  "name": "DeepSeek V3.2",
+  "provider": "deepseek",
+  "open_weights": true,
+  "openrouter_id": "deepseek/deepseek-v3.2",
+  "context_length": 163840,
+  "input_per_1m_usd": 0.26,
+  "output_per_1m_usd": 0.38,
+  "blended_per_1m_usd": 0.29,
+  "blended_per_1m_cny": 2.103,
+  "cache_read_per_1m_usd": 0.13,
+  "composite_score": 66.45,
+  "value_score": 96.28,
+  "benchmark_count": 3,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": true,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": 63.13,
+    "livebench_coding": 49.85,
+    "livebench_math": 85.03,
+    "livebench_reasoning": 66.73,
+    "swebench_verified": 70.0,
+    "swebench_lite": null,
+    "swebench_multilingual": 59.0,
+    "aider_polyglot": 74.2,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "DeepSeek V3.2",
+    "DeepSeek-V3.2-Exp (Reasoner)",
+    "deepseek-v3.2-thinking",
+    "deepseek/deepseek-v3.2"
+  ]
+}

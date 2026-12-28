@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "glm-5v-turbo",
+  "slug": "glm-5v-turbo",
+  "name": "GLM 5v Turbo",
+  "provider": "zhipu",
+  "open_weights": true,
+  "openrouter_id": "z-ai/glm-5v-turbo",
+  "context_length": 202752,
+  "input_per_1m_usd": 1.2,
+  "output_per_1m_usd": 4.0,
+  "blended_per_1m_usd": 1.9,
+  "blended_per_1m_cny": 13.775,
+  "cache_read_per_1m_usd": 0.24,
+  "composite_score": 48.78,
+  "value_score": 36.89,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 48.78,
+    "livebench_coding": 31.56,
+    "livebench_math": 70.41,
+    "livebench_reasoning": 55.87,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "glm-5v-turbo",
+    "z-ai/glm-5v-turbo"
+  ]
+}

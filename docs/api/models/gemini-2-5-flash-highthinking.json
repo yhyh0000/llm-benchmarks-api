@@ -1,0 +1,37 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gemini-2.5-flash-highthinking",
+  "slug": "gemini-2-5-flash-highthinking",
+  "name": "Gemini 2.5 Flash Highthinking",
+  "provider": "google",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 46.89,
+  "value_score": null,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 46.89,
+    "livebench_coding": 36.41,
+    "livebench_math": 68.75,
+    "livebench_reasoning": 41.8,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "gemini-2.5-flash-06-05-highthinking"
+  ]
+}

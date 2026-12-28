@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3.6-27b",
+  "slug": "qwen3-6-27b",
+  "name": "Qwen3.6 27B",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3.6-27b",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.45,
+  "output_per_1m_usd": 3.2,
+  "blended_per_1m_usd": 1.1375,
+  "blended_per_1m_cny": 8.247,
+  "cache_read_per_1m_usd": 0.1,
+  "composite_score": 64.18,
+  "value_score": 56.98,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 64.18,
+    "livebench_coding": 52.29,
+    "livebench_math": 79.87,
+    "livebench_reasoning": 72.66,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3.6-27b",
+    "qwen3.6-27b"
+  ]
+}

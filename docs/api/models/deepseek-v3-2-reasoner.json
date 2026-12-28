@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "deepseek-v3.2-reasoner",
+  "slug": "deepseek-v3-2-reasoner",
+  "name": "DeepSeek V3.2 Reasoner",
+  "provider": "deepseek",
+  "open_weights": true,
+  "openrouter_id": "deepseek/deepseek-v3.2",
+  "context_length": 163840,
+  "input_per_1m_usd": 0.26,
+  "output_per_1m_usd": 0.38,
+  "blended_per_1m_usd": 0.29,
+  "blended_per_1m_cny": 2.103,
+  "cache_read_per_1m_usd": 0.13,
+  "composite_score": 60.0,
+  "value_score": 86.93,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 60.0,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "DeepSeek V3.2 Reasoner",
+    "deepseek/deepseek-v3.2"
+  ]
+}

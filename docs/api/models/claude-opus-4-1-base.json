@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-opus-4.1-base",
+  "slug": "claude-opus-4-1-base",
+  "name": "Claude Opus 4.1 Base",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-opus-4.1",
+  "context_length": 200000,
+  "input_per_1m_usd": 15.0,
+  "output_per_1m_usd": 75.0,
+  "blended_per_1m_usd": 30.0,
+  "blended_per_1m_cny": 217.5,
+  "cache_read_per_1m_usd": 1.5,
+  "composite_score": 52.05,
+  "value_score": 20.99,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 52.05,
+    "livebench_coding": 62.43,
+    "livebench_math": 62.83,
+    "livebench_reasoning": 40.74,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "anthropic/claude-opus-4.1",
+    "claude-4-1-opus-20250805-base"
+  ]
+}

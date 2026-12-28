@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-5.1-codex-mini",
+  "slug": "gpt-5-1-codex-mini",
+  "name": "GPT 5.1 Codex Mini",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": "openai/gpt-5.1-codex-mini",
+  "context_length": 400000,
+  "input_per_1m_usd": 0.25,
+  "output_per_1m_usd": 2.0,
+  "blended_per_1m_usd": 0.6875,
+  "blended_per_1m_cny": 4.984,
+  "cache_read_per_1m_usd": 0.03,
+  "composite_score": 60.78,
+  "value_score": 64.1,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 60.78,
+    "livebench_coding": 51.97,
+    "livebench_math": 76.26,
+    "livebench_reasoning": 62.11,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "gpt-5.1-codex-mini",
+    "openai/gpt-5.1-codex-mini"
+  ]
+}

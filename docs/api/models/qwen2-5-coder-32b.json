@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen2.5-coder-32b",
+  "slug": "qwen2-5-coder-32b",
+  "name": "Qwen2.5 Coder 32B",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen-2.5-coder-32b-instruct",
+  "context_length": 32768,
+  "input_per_1m_usd": 0.66,
+  "output_per_1m_usd": 1.0,
+  "blended_per_1m_usd": 0.745,
+  "blended_per_1m_cny": 5.401,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 32.25,
+  "value_score": 33.06,
+  "benchmark_count": 3,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 38.0,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 16.4,
+    "evalplus": 82.1,
+    "humaneval_plus": 87.2,
+    "mbpp_plus": 77.0
+  },
+  "raw_aliases": [
+    "Qwen2.5 Coder 32B Instruct",
+    "Qwen2.5-Coder-32B-Instruct",
+    "qwen/qwen-2.5-coder-32b-instruct"
+  ]
+}

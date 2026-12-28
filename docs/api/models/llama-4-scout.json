@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "llama-4-scout",
+  "slug": "llama-4-scout",
+  "name": "Llama 4 Scout",
+  "provider": "meta",
+  "open_weights": true,
+  "openrouter_id": "meta-llama/llama-4-scout",
+  "context_length": 1310720,
+  "input_per_1m_usd": 0.1,
+  "output_per_1m_usd": 0.3,
+  "blended_per_1m_usd": 0.15,
+  "blended_per_1m_cny": 1.087,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 9.06,
+  "value_score": 16.65,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 9.06,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Llama 4 Scout Instruct",
+    "meta-llama/llama-4-scout"
+  ]
+}

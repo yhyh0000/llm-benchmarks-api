@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-4.1-nano",
+  "slug": "gpt-4-1-nano",
+  "name": "GPT 4.1 Nano",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": "openai/gpt-4.1-nano",
+  "context_length": 1047576,
+  "input_per_1m_usd": 0.1,
+  "output_per_1m_usd": 0.4,
+  "blended_per_1m_usd": 0.175,
+  "blended_per_1m_cny": 1.269,
+  "cache_read_per_1m_usd": 0.03,
+  "composite_score": 8.01,
+  "value_score": 13.95,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 8.9,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "gpt-4.1-nano",
+    "openai/gpt-4.1-nano"
+  ]
+}

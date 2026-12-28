@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-haiku-4.5",
+  "slug": "claude-haiku-4-5",
+  "name": "Claude Haiku 4.5",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": "anthropic/claude-haiku-4.5",
+  "context_length": 200000,
+  "input_per_1m_usd": 1.0,
+  "output_per_1m_usd": 5.0,
+  "blended_per_1m_usd": 2.0,
+  "blended_per_1m_cny": 14.5,
+  "cache_read_per_1m_usd": 0.1,
+  "composite_score": 63.63,
+  "value_score": 47.4,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 61.04,
+    "livebench_coding": 54.12,
+    "livebench_math": 77.53,
+    "livebench_reasoning": 65.31,
+    "swebench_verified": 66.6,
+    "swebench_lite": null,
+    "swebench_multilingual": 64.7,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Claude 4.5 Haiku",
+    "anthropic/claude-haiku-4.5",
+    "claude-haiku-4-5-20251001-thinking-64k"
+  ]
+}

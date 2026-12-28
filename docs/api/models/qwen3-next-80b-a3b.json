@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3-next-80b-a3b",
+  "slug": "qwen3-next-80b-a3b",
+  "name": "Qwen3 Next 80B A3b",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3-next-80b-a3b-instruct",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.09,
+  "output_per_1m_usd": 1.1,
+  "blended_per_1m_usd": 0.3425,
+  "blended_per_1m_cny": 2.483,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 50.95,
+  "value_score": 69.38,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 50.95,
+    "livebench_coding": 29.26,
+    "livebench_math": 74.26,
+    "livebench_reasoning": 54.22,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3-next-80b-a3b-instruct",
+    "qwen3-next-80b-a3b-thinking"
+  ]
+}

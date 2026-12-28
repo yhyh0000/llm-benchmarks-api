@@ -1,0 +1,37 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "speechless-coder-ds-6.7b",
+  "slug": "speechless-coder-ds-6-7b",
+  "name": "Speechless Coder Ds 6.7b",
+  "provider": "other",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 44.3,
+  "value_score": null,
+  "benchmark_count": 1,
+  "has_modern_benchmark": false,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": 65.15,
+    "humaneval_plus": 65.9,
+    "mbpp_plus": 64.4
+  },
+  "raw_aliases": [
+    "speechless-coder-ds-6.7B"
+  ]
+}

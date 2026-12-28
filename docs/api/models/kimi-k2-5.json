@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "kimi-k2.5",
+  "slug": "kimi-k2-5",
+  "name": "Kimi K2.5",
+  "provider": "moonshot",
+  "open_weights": true,
+  "openrouter_id": "moonshotai/kimi-k2.5",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.6,
+  "output_per_1m_usd": 3.0,
+  "blended_per_1m_usd": 1.2,
+  "blended_per_1m_cny": 8.7,
+  "cache_read_per_1m_usd": 0.1,
+  "composite_score": 69.93,
+  "value_score": 61.01,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 69.16,
+    "livebench_coding": 60.15,
+    "livebench_math": 84.87,
+    "livebench_reasoning": 74.19,
+    "swebench_verified": 70.8,
+    "swebench_lite": null,
+    "swebench_multilingual": 67.3,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Kimi K2.5",
+    "kimi-k2.5-thinking",
+    "moonshotai/kimi-k2.5"
+  ]
+}

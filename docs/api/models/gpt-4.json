@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "gpt-4",
+  "slug": "gpt-4",
+  "name": "GPT 4",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 29.41,
+  "value_score": null,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 22.4,
+    "swebench_lite": 39.67,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": 79.3,
+    "humaneval_plus": 79.3,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "GPT-4 (1106)",
+    "GPT-4 (May 2023)"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3-235b-a22b-2507",
+  "slug": "qwen3-235b-a22b-2507",
+  "name": "Qwen3 235B A22b 2507",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3-235b-a22b-2507",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.14,
+  "output_per_1m_usd": 0.8,
+  "blended_per_1m_usd": 0.305,
+  "blended_per_1m_cny": 2.211,
+  "cache_read_per_1m_usd": 0.05,
+  "composite_score": 52.9,
+  "value_score": 75.22,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 52.9,
+    "livebench_coding": 31.59,
+    "livebench_math": 73.39,
+    "livebench_reasoning": 54.8,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "qwen/qwen3-235b-a22b-2507",
+    "qwen3-235b-a22b-thinking-2507"
+  ]
+}

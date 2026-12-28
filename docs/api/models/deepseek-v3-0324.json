@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "deepseek-v3-0324",
+  "slug": "deepseek-v3-0324",
+  "name": "DeepSeek V3 0324",
+  "provider": "deepseek",
+  "open_weights": true,
+  "openrouter_id": "deepseek/deepseek-chat-v3-0324",
+  "context_length": 163840,
+  "input_per_1m_usd": 0.25,
+  "output_per_1m_usd": 1.0,
+  "blended_per_1m_usd": 0.4375,
+  "blended_per_1m_cny": 3.172,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 42.0,
+  "value_score": 52.21,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 42.0,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "DeepSeek V3 0324",
+    "deepseek/deepseek-chat-v3-0324"
+  ]
+}

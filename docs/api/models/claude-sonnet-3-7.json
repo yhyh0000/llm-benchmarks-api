@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-sonnet-3.7",
+  "slug": "claude-sonnet-3-7",
+  "name": "Claude Sonnet 3.7",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 63.07,
+  "value_score": null,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 66.4,
+    "swebench_lite": 48.0,
+    "swebench_multilingual": null,
+    "aider_polyglot": 64.9,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Claude 3.7 Sonnet",
+    "claude-3-7-sonnet-20250219 (32k thinking tokens)"
+  ]
+}

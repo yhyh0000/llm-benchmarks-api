@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "o1",
+  "slug": "o1",
+  "name": "o1",
+  "provider": "openai",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 60.35,
+  "value_score": null,
+  "benchmark_count": 3,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 64.6,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 61.7,
+    "evalplus": 84.6,
+    "humaneval_plus": 89.0,
+    "mbpp_plus": 80.2
+  },
+  "raw_aliases": [
+    "O1 Preview (Sept 2024)",
+    "o1-2024-12-17 (high)",
+    "o1-preview"
+  ]
+}

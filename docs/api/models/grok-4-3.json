@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "grok-4.3",
+  "slug": "grok-4-3",
+  "name": "Grok 4.3",
+  "provider": "x-ai",
+  "open_weights": false,
+  "openrouter_id": "x-ai/grok-4.3",
+  "context_length": 1000000,
+  "input_per_1m_usd": 1.25,
+  "output_per_1m_usd": 2.5,
+  "blended_per_1m_usd": 1.5625,
+  "blended_per_1m_cny": 11.328,
+  "cache_read_per_1m_usd": 0.2,
+  "composite_score": 63.27,
+  "value_score": 50.77,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 63.27,
+    "livebench_coding": 39.09,
+    "livebench_math": 84.34,
+    "livebench_reasoning": 68.76,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "grok-4.3",
+    "x-ai/grok-4.3"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "claude-sonnet-3.5",
+  "slug": "claude-sonnet-3-5",
+  "name": "Claude Sonnet 3.5",
+  "provider": "anthropic",
+  "open_weights": false,
+  "openrouter_id": null,
+  "context_length": 0,
+  "input_per_1m_usd": null,
+  "output_per_1m_usd": null,
+  "blended_per_1m_usd": null,
+  "blended_per_1m_cny": null,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 59.85,
+  "value_score": null,
+  "benchmark_count": 3,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 63.4,
+    "swebench_lite": 51.33,
+    "swebench_multilingual": null,
+    "aider_polyglot": 64.0,
+    "evalplus": 78.0,
+    "humaneval_plus": 81.7,
+    "mbpp_plus": 74.3
+  },
+  "raw_aliases": [
+    "Claude 3.5 Sonnet",
+    "Claude Sonnet 3.5 (June 2024)",
+    "DeepSeek R1 + claude-3-5-sonnet-20241022"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "update_time_bjt": "2026-12-28 17:10",
+  "key": "qwen3-32b",
+  "slug": "qwen3-32b",
+  "name": "Qwen3 32B",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3-32b",
+  "context_length": 131072,
+  "input_per_1m_usd": 0.08,
+  "output_per_1m_usd": 0.28,
+  "blended_per_1m_usd": 0.13,
+  "blended_per_1m_cny": 0.943,
+  "cache_read_per_1m_usd": null,
+  "composite_score": 40.12,
+  "value_score": 77.37,
+  "benchmark_count": 2,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": 42.7,
+    "livebench_coding": 28.41,
+    "livebench_math": 67.44,
+    "livebench_reasoning": 40.26,
+    "swebench_verified": null,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": 40.0,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Qwen3 32B",
+    "qwen/qwen3-32b",
+    "qwen3-32b-thinking"
+  ]
+}
