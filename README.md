@@ -1,42 +1,47 @@
 # 🧠 LLM Benchmarks & Pricing Unified Open API
 
 [![Auto Sync](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sync.yml/badge.svg)](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sync.yml)
+[![SLA Monitor](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sla.yml/badge.svg)](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sla.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Models](https://img.shields.io/badge/Benchmarked-273%20Models-0284c7.svg)](#top-35-综合跑分与性价比总榜)
 [![Pricing Catalog](https://img.shields.io/badge/Live%20Pricing-330%20Models-10b981.svg)](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-6366f1.svg)](#-ai-agent--mcp-server免-api-key)
 
-> **开源 & 闭源大模型跑分榜统一 API · 性能 vs 价格性价比象限图大屏 · 帕累托最优模型推荐 · 零依赖 MCP Server**
+> **开源 & 闭源大模型跑分榜 + 实时定价 + 11 大 AI 平台实时可用率 & 永久宕机档案（性能 · 价格 · 稳定性三位一体）**
 >
-> Free, token-less unified JSON/CSV API aggregating **LiveBench**, **SWE-bench (Verified/Lite/Multilingual)**, **Aider Polyglot**, **EvalPlus**, and **OpenRouter live pricing** — with canonical model name normalization and an interactive **Performance vs. Price** quadrant dashboard.
+> Free, token-less unified JSON/CSV API aggregating **LiveBench**, **SWE-bench**, **Aider Polyglot**, **EvalPlus**, **OpenRouter live pricing**, and **30-min AI platform SLA & permanent outage history** — with an interactive **Performance vs. Price** quadrant dashboard and zero-dependency MCP Server.
 
-- 🌐 **交互式「性能 vs 价格」性价比象限大屏**：[`https://yhyh0000.github.io/llm-benchmarks-api/`](https://yhyh0000.github.io/llm-benchmarks-api/)
+- 🌐 **交互式「性能 vs 价格」象限 & AI 平台 SLA 大屏**：[`https://yhyh0000.github.io/llm-benchmarks-api/`](https://yhyh0000.github.io/llm-benchmarks-api/)
 - 📡 **全量统一跑分 + 定价 JSON API（免 Token）**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json)
 - 🏆 **帕累托最优性价比模型 API**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/pareto.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/pareto.json)
+- ⚡ **11 大 AI 平台实时状态 & 30/90 天 SLA API**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/sla.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/sla.json) · [`incidents.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/incidents.json)
 - 💰 **全网 330 模型实时定价 JSON**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
-- 📂 **CSV 开源数据集 & 数据字典**：[`data/latest.csv`](https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/data/latest.csv) · [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
+- 📂 **CSV 开源数据集（跑分 + 永久宕机档案 + 每 30 分钟巡检日志）**：[`data/latest.csv`](https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/data/latest.csv) · [`data/sla/incidents.csv`](https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/data/sla/incidents.csv) · [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
 - 🤖 **AI / LLM 友好接口**：[`llms.txt`](https://yhyh0000.github.io/llm-benchmarks-api/llms.txt) · [`openapi.json`](https://yhyh0000.github.io/llm-benchmarks-api/openapi.json) · [`mcp_server.py`](mcp_server.py)
 
 ---
 
-## 📊 数据概览（更新时间：2026-12-28 17:10 北京时间）
+## 📊 数据概览（更新时间：2026-12-28 17:26 北京时间）
 
 | 指标 | 数值 |
 |---|---|
 | 已归一化入榜模型数（开源 / 闭源） | **273**（🟢 113 / 🔵 160） |
 | 成功匹配实时定价的模型数 | **75** |
-| 帕累托最优性价比冠军数（🏆） | **12**（综合最优）/ **8**（开源最优） |
+| 帕累托最优性价比冠军数（🏆） | **13**（综合最优）/ **9**（开源最优） |
 | 实时定价库总模型数（OpenRouter） | **330** |
 | 数据源 | LiveBench (`table_2026_06_25.csv`) · SWE-bench · Aider Polyglot · EvalPlus · OpenRouter |
 
 ---
 
-## 🏷️ 可嵌入实时 SVG 跑分与定价卡片
+## 🏷️ 可嵌入实时 SVG 跑分 & AI 平台 SLA 徽章卡片
 
 <p>
   <img src="https://yhyh0000.github.io/llm-benchmarks-api/badges/gpt-5-5.svg" alt="GPT 5.5" />
   <img src="https://yhyh0000.github.io/llm-benchmarks-api/badges/claude-fable-5.svg" alt="Claude Fable 5" />
   <img src="https://yhyh0000.github.io/llm-benchmarks-api/badges/claude-opus-4-8.svg" alt="Claude Opus 4.8" />
+  <img src="https://yhyh0000.github.io/llm-benchmarks-api/badges/sla-openai.svg" alt="OpenAI SLA" />
+  <img src="https://yhyh0000.github.io/llm-benchmarks-api/badges/sla-anthropic.svg" alt="Anthropic SLA" />
+  <img src="https://yhyh0000.github.io/llm-benchmarks-api/badges/sla-cursor.svg" alt="Cursor SLA" />
 </p>
 
 ---

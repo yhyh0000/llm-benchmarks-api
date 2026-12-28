@@ -59,7 +59,7 @@
 2026-12-28,claude-sonnet-3.7,Claude Sonnet 3.7,anthropic,False,63.07,,False,False,2,,66.4,48.0,64.9,,,,,,,
 2026-12-28,gemini-2.5-pro,Gemini 2.5 Pro,google,False,62.43,40.0,False,False,2,,53.6,,83.1,,1.25,10.0,3.4375,24.922,1048576,google/gemini-2.5-pro-preview
 2026-12-28,review-heavy,Review Heavy,anthropic,False,62.4,,False,False,1,,62.4,,,,,,,,,
-2026-12-28,gemma-4-31b,Gemma 4 31B,google,True,62.38,95.5,False,False,1,62.38,,,,,0.2,0.4,0.25,1.812,262144,google/gemma-4-31b-it
+2026-12-28,gemma-4-31b,Gemma 4 31B,google,True,62.38,139.12,True,True,1,62.38,,,,,0.069,0.116,0.0808,0.586,262144,google/gemma-4-31b-it
 2026-12-28,swe-search,Swe Search,anthropic,False,62.2,,False,False,1,,62.2,,,,,,,,,
 2026-12-28,gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,google,False,62.11,70.4,False,False,1,62.11,,,,,0.25,1.5,0.5625,4.078,1048576,google/gemini-3.1-flash-lite
 2026-12-28,grok-4-0709,Grok 4 0709,x-ai,False,61.76,,False,False,1,61.76,,,,,,,,,,

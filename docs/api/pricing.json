@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-28 17:10",
+  "update_time_bjt": "2026-12-28 17:26",
   "usd_to_cny": 7.25,
   "count": 330,
   "models": [
@@ -301,6 +301,19 @@
       "blended_per_1m_usd": 0.0775,
       "cache_read_per_1m_usd": 0.01,
       "blended_per_1m_cny": 0.562
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "key": "gemma-4-31b",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "open_weights": true,
+      "context_length": 262144,
+      "input_per_1m_usd": 0.069,
+      "output_per_1m_usd": 0.116,
+      "blended_per_1m_usd": 0.0808,
+      "cache_read_per_1m_usd": 0.035,
+      "blended_per_1m_cny": 0.586
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -1081,19 +1094,6 @@
       "blended_per_1m_usd": 0.2375,
       "cache_read_per_1m_usd": 0.03,
       "blended_per_1m_cny": 1.722
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "key": "gemma-4-31b",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "open_weights": true,
-      "context_length": 262144,
-      "input_per_1m_usd": 0.2,
-      "output_per_1m_usd": 0.4,
-      "blended_per_1m_usd": 0.25,
-      "cache_read_per_1m_usd": null,
-      "blended_per_1m_cny": 1.812
     },
     {
       "id": "cohere/command-r-08-2024",
