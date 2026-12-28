@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: llm-benchmarks-sync
+  group: llm-repo-main
   cancel-in-progress: false
 
 jobs:
@@ -44,5 +44,6 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "chore(data): sync LLM benchmarks $(TZ='Asia/Shanghai' date +%Y-%m-%d)"
+            git pull --rebase "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" main
             git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
           fi

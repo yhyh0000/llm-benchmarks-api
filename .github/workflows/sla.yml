@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: llm-sla-sync
+  group: llm-repo-main
   cancel-in-progress: false
 
 jobs:
@@ -48,5 +48,6 @@ jobs:
             echo "No SLA changes"
           else
             git commit -m "chore(sla): update AI SLA & incidents $(TZ='Asia/Shanghai' date +%Y-%m-%d_%H:%M)"
+            git pull --rebase "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" main
             git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
           fi
