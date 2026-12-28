@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-28 17:24",
+  "update_time_bjt": "2026-12-28 17:25",
   "count": 408,
   "incidents": [
     {
@@ -335,7 +335,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 14518.7,
+      "duration_minutes": 14519.3,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
