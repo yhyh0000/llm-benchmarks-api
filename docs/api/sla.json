@@ -1,0 +1,3280 @@
+{
+  "schema_version": "1.0",
+  "update_time_bjt": "2026-12-28 17:24",
+  "summary": {
+    "total_providers": 11,
+    "operational_count": 10,
+    "degraded_count": 1,
+    "avg_sla_30d_pct": 96.836,
+    "total_archived_incidents": 408
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "LLM Provider",
+      "status_url": "https://status.openai.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 36,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 1690,
+      "badge_svg": "badges/sla-openai.svg",
+      "incidents_30d": 25,
+      "incidents_90d": 25,
+      "downtime_min_30d": 4035.9,
+      "downtime_min_90d": 4035.9,
+      "sla_30d_pct": 90.658,
+      "sla_90d_pct": 96.886,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 135.8
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 75.7
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "major",
+          "incidents": 2,
+          "downtime_min": 2674.1
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 200.4
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 84.1
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 874.9
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 4.2
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 68.6
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 158.1
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 1184.5
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 1470.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 928.9
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 77.5
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "minor",
+          "incidents": 4,
+          "downtime_min": 854.2
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 162.6
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic (Claude)",
+      "category": "LLM Provider",
+      "status_url": "https://status.anthropic.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 10,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 2380,
+      "badge_svg": "badges/sla-anthropic.svg",
+      "incidents_30d": 7,
+      "incidents_90d": 42,
+      "downtime_min_30d": 951.5,
+      "downtime_min_90d": 9243.6,
+      "sla_30d_pct": 97.797,
+      "sla_90d_pct": 92.868,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 73.4
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "incidents": 1,
+          "downtime_min": 51.3
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 55.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 28.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 31.6
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 1440.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 112.8
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud / Gemini",
+      "category": "LLM Provider",
+      "status_url": "https://status.cloud.google.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 0,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 2531,
+      "badge_svg": "badges/sla-google.svg",
+      "incidents_30d": 0,
+      "incidents_90d": 2,
+      "downtime_min_30d": 0.0,
+      "downtime_min_90d": 1808.0,
+      "sla_30d_pct": 100.0,
+      "sla_90d_pct": 98.605,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "category": "LLM Provider",
+      "status_url": "https://status.mistral.ai",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 16,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 1942,
+      "badge_svg": "badges/sla-mistral.svg",
+      "incidents_30d": 8,
+      "incidents_90d": 23,
+      "downtime_min_30d": 2664.5,
+      "downtime_min_90d": 5098.2,
+      "sla_30d_pct": 93.832,
+      "sla_90d_pct": 96.066,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 15.3
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 1358.5
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "critical",
+          "incidents": 2,
+          "downtime_min": 129.6
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 191.8
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "critical",
+          "incidents": 2,
+          "downtime_min": 1872.3
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "category": "Inference",
+      "status_url": "https://groqstatus.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 15,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 1759,
+      "badge_svg": "badges/sla-groq.svg",
+      "incidents_30d": 0,
+      "incidents_90d": 3,
+      "downtime_min_30d": 0.0,
+      "downtime_min_90d": 212.8,
+      "sla_30d_pct": 100.0,
+      "sla_90d_pct": 99.836,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "category": "LLM Provider",
+      "status_url": "https://status.cohere.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 32,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 1657,
+      "badge_svg": "badges/sla-cohere.svg",
+      "incidents_30d": 0,
+      "incidents_90d": 0,
+      "downtime_min_30d": 0.0,
+      "downtime_min_90d": 0.0,
+      "sla_30d_pct": 100.0,
+      "sla_90d_pct": 100.0,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "AI Search",
+      "status_url": "https://status.perplexity.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 4,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 1714,
+      "badge_svg": "badges/sla-perplexity.svg",
+      "incidents_30d": 2,
+      "incidents_90d": 3,
+      "downtime_min_30d": 0.0,
+      "downtime_min_90d": 18.4,
+      "sla_30d_pct": 100.0,
+      "sla_90d_pct": 99.986,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "none",
+          "incidents": 2,
+          "downtime_min": 2880.0
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "AI Coding",
+      "status_url": "https://status.cursor.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 11,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 2255,
+      "badge_svg": "badges/sla-cursor.svg",
+      "incidents_30d": 13,
+      "incidents_90d": 50,
+      "downtime_min_30d": 1080.1,
+      "downtime_min_90d": 3160.2,
+      "sla_30d_pct": 97.5,
+      "sla_90d_pct": 97.562,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 1440.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "critical",
+          "incidents": 2,
+          "downtime_min": 159.2
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 24.2
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "major",
+          "incidents": 3,
+          "downtime_min": 414.8
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 102.4
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 87.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "critical",
+          "incidents": 2,
+          "downtime_min": 37.9
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 1,
+          "downtime_min": 103.7
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub (Copilot)",
+      "category": "AI Coding / Infra",
+      "status_url": "https://www.githubstatus.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 12,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 511,
+      "badge_svg": "badges/sla-github.svg",
+      "incidents_30d": 18,
+      "incidents_90d": 50,
+      "downtime_min_30d": 729.2,
+      "downtime_min_90d": 2465.9,
+      "sla_30d_pct": 98.312,
+      "sla_90d_pct": 98.097,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 26.1
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "major",
+          "incidents": 3,
+          "downtime_min": 246.9
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "critical",
+          "incidents": 3,
+          "downtime_min": 323.3
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "critical",
+          "incidents": 1,
+          "downtime_min": 28.3
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 89.7
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "incidents": 1,
+          "downtime_min": 40.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "critical",
+          "incidents": 3,
+          "downtime_min": 74.2
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 107.1
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 42.8
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 1,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 1,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "critical",
+          "incidents": 1,
+          "downtime_min": 12.7
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "AI Infra",
+      "status_url": "https://www.cloudflarestatus.com",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "total_components": 489,
+      "degraded_components": [
+        {
+          "name": "Cloudflare Sites and Services",
+          "status": "degraded_performance"
+        },
+        {
+          "name": "Albuquerque, United States - (ABQ)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Arica, Chile - (ARI)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Annaba, Algeria - (AAE)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Belo Horizonte, Brazil - (CNF)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Hagatna, Guam - (GUM)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Sydney, Australia - (SYD)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Gaborone, Botswana - (GBE)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Tahiti, French Polynesia - (PPT)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Lagos, Nigeria - (LOS)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Fortaleza, Brazil - (FOR)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "North America",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Fuzhou, China - (FOC)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Europe",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Istanbul, Turkey - (IST)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Latin America & the Caribbean",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Asia",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Kyiv, Ukraine - (KBP)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Africa",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Hengshui, China - (SJW)",
+          "status": "under_maintenance"
+        }
+      ],
+      "active_incidents": [
+        {
+          "id": "cloudflare-qknwl1v68721",
+          "provider_id": "cloudflare",
+          "provider_name": "Cloudflare",
+          "title": "Incorrect geo location for some Cloudflare WARP users",
+          "impact": "minor",
+          "status": "investigating",
+          "created_at": "2026-12-18T07:25:49.797Z",
+          "resolved_at": "",
+          "duration_minutes": 14518.7,
+          "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
+        }
+      ],
+      "probe_ms": 1916,
+      "badge_svg": "badges/sla-cloudflare.svg",
+      "incidents_30d": 50,
+      "incidents_90d": 50,
+      "downtime_min_30d": 5244.4,
+      "downtime_min_90d": 5244.4,
+      "sla_30d_pct": 87.86,
+      "sla_90d_pct": 95.953,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 1678.5
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 228.2
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 16.1
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 181.5
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 419.5
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "minor",
+          "incidents": 8,
+          "downtime_min": 245.5
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "minor",
+          "incidents": 4,
+          "downtime_min": 1006.5
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 15.2
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 30.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 34.6
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 432.3
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 287.0
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 2454.3
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 1460.2
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 1280.3
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 264.8
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 65.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 328.3
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "minor",
+          "incidents": 3,
+          "downtime_min": 87.5
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 33.6
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 1,
+          "downtime_min": 73.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "AI Infra",
+      "status_url": "https://www.vercel-status.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "total_components": 67,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 740,
+      "badge_svg": "badges/sla-vercel.svg",
+      "incidents_30d": 5,
+      "incidents_90d": 14,
+      "downtime_min_30d": 327.5,
+      "downtime_min_90d": 1065.8,
+      "sla_30d_pct": 99.242,
+      "sla_90d_pct": 99.178,
+      "daily_30d": [
+        {
+          "date": "2026-11-29",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "impact": "none",
+          "incidents": 1,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 130.2
+        },
+        {
+          "date": "2026-12-16",
+          "impact": "none",
+          "incidents": 1,
+          "downtime_min": 37.9
+        },
+        {
+          "date": "2026-12-17",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 190.2
+        },
+        {
+          "date": "2026-12-21",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 14.2
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2026-12-28",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        }
+      ]
+    }
+  ],
+  "recent_incidents": [
+    {
+      "id": "cloudflare-v17wnpxzsg3p",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Dashboard unavailable for some users",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-27T21:22:27.387Z",
+      "resolved_at": "2026-12-27T22:35:28.424Z",
+      "duration_minutes": 73.0,
+      "url": "https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p"
+    },
+    {
+      "id": "anthropic-vvbkfxvwkx5m",
+      "provider_id": "anthropic",
+      "provider_name": "Anthropic (Claude)",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-27T11:21:30.516Z",
+      "resolved_at": "2026-12-27T13:14:16.690Z",
+      "duration_minutes": 112.8,
+      "url": "https://stspg.io/228ghwd6fym2"
+    },
+    {
+      "id": "cloudflare-51k7cxbjprwx",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Dashboard unavailable for some users",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-26T21:54:56.310Z",
+      "resolved_at": "2026-12-26T22:28:34.359Z",
+      "duration_minutes": 33.6,
+      "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx"
+    },
+    {
+      "id": "mistral-36fc1095-8a41-451f-8c84-c7712612414f",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "Investigating issue with Workflows Managed Deployments",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-26T12:49:02-08:00",
+      "resolved_at": "2026-12-26T20:01:20-08:00",
+      "duration_minutes": 432.3,
+      "url": "https://status.mistral.ai/incidents/36fc1095-8a41-451f-8c84-c7712612414f"
+    },
+    {
+      "id": "mistral-2ec0fb3d-a4ea-4184-9d28-85d82cf1f413",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "Mistral Services Impacted",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-25T16:57:06-08:00",
+      "resolved_at": "2026-12-26T17:41:16-08:00",
+      "duration_minutes": 1484.2,
+      "url": "https://status.mistral.ai/incidents/2ec0fb3d-a4ea-4184-9d28-85d82cf1f413"
+    },
+    {
+      "id": "cloudflare-dhbos9v47xo3",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-24T09:28:05.979Z",
+      "resolved_at": "2026-12-24T10:04:55.274Z",
+      "duration_minutes": 36.8,
+      "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3"
+    },
+    {
+      "id": "cloudflare-pjzreomy4hq0",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Performance Issues in Queretaro, Mexico",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-24T06:56:02.436Z",
+      "resolved_at": "2026-12-23T21:18:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/pjzreomy4hq0"
+    },
+    {
+      "id": "cloudflare-hv3mif375if3",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Elevated errors when creating Workers with static assets",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-24T02:15:52.838Z",
+      "resolved_at": "2026-12-24T02:36:33.449Z",
+      "duration_minutes": 20.7,
+      "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3"
+    },
+    {
+      "id": "cloudflare-k05f87xs977v",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "AI Gateway TypeSafe Jev models returning 503 errors",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-23T18:45:59.547Z",
+      "resolved_at": "2026-12-23T18:08:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/k05f87xs977v"
+    },
+    {
+      "id": "cloudflare-hbkppuwxmyjw",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased latency and cache purge delays in London, UK",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-23T03:12:47.401Z",
+      "resolved_at": "2026-12-23T07:30:10.589Z",
+      "duration_minutes": 257.4,
+      "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw"
+    },
+    {
+      "id": "cloudflare-h3h17rt2ph5g",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-23T02:02:42.333Z",
+      "resolved_at": "2026-12-23T02:43:37.768Z",
+      "duration_minutes": 40.9,
+      "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g"
+    },
+    {
+      "id": "cloudflare-ajr2y78eq34b",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Cloudflare Email Sending Setup Issues",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-22T21:01:56.301Z",
+      "resolved_at": "2026-12-22T22:06:56.586Z",
+      "duration_minutes": 65.0,
+      "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b"
+    },
+    {
+      "id": "github-m2td10j57zfm",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Missing Code Scanning/Quality runs on some PRs",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-22T16:30:56.522Z",
+      "resolved_at": "2026-12-22T16:43:37.452Z",
+      "duration_minutes": 12.7,
+      "url": "https://stspg.io/zcn5640kpqlf"
+    },
+    {
+      "id": "mistral-99b360a5-ef77-443e-87cf-8fa240fcda5e",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "API Service Degradation",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-22T07:04:04-08:00",
+      "resolved_at": "2026-12-22T10:15:55-08:00",
+      "duration_minutes": 191.8,
+      "url": "https://status.mistral.ai/incidents/99b360a5-ef77-443e-87cf-8fa240fcda5e"
+    },
+    {
+      "id": "cloudflare-l5wiasj8yc5m",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Elevated R2 error rates in Europe",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-21T18:12:24.758Z",
+      "resolved_at": "2026-12-19T19:01:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m"
+    },
+    {
+      "id": "cloudflare-afbqfnpw4xve",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP Errors in Amsterdam",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-21T14:27:17.124Z",
+      "resolved_at": "2026-12-21T18:22:07.795Z",
+      "duration_minutes": 234.8,
+      "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
+    },
+    {
+      "id": "vercel-zg1kbyd1497s",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-21T13:38:05.466Z",
+      "resolved_at": "2026-12-21T13:52:16.683Z",
+      "duration_minutes": 14.2,
+      "url": "https://stspg.io/dgfx36qnw3x5"
+    },
+    {
+      "id": "cursor-ps_50d85c976539a3d4",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Degraded performance on Grok 4.7 Coding",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-21T06:42:03.000Z",
+      "resolved_at": "2026-12-21T08:25:42.000Z",
+      "duration_minutes": 103.7,
+      "url": "https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4"
+    },
+    {
+      "id": "vercel-lvsvjh9pl9wm",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "title": "Elevated CDN request and function errors",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-20T20:19:12.000Z",
+      "resolved_at": "2026-12-20T23:29:23.724Z",
+      "duration_minutes": 190.2,
+      "url": "https://stspg.io/hpyv3rdptmv5"
+    },
+    {
+      "id": "openai-01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors and latency across several APIs",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-20T01:03:17Z",
+      "resolved_at": "2026-12-20T03:45:50Z",
+      "duration_minutes": 162.6,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cloudflare-1se6byabmz0c",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-19T19:35:20.034Z",
+      "resolved_at": "2026-12-20T15:53:47.100Z",
+      "duration_minutes": 1218.5,
+      "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
+    },
+    {
+      "id": "anthropic-km1ylh66ddcx",
+      "provider_id": "anthropic",
+      "provider_name": "Anthropic (Claude)",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-19T17:55:43.013Z",
+      "resolved_at": "2026-12-21T16:37:47.783Z",
+      "duration_minutes": 2802.1,
+      "url": "https://stspg.io/l42xrw8rf59h"
+    },
+    {
+      "id": "cloudflare-t5adk43k0vij",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "PagerDuty Alert Delivery Delays",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-19T14:46:32.464Z",
+      "resolved_at": "2026-12-19T15:48:18.459Z",
+      "duration_minutes": 61.8,
+      "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij"
+    },
+    {
+      "id": "github-clgx3d626whl",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Incident with GitHub services",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-18T20:30:00.000Z",
+      "resolved_at": "2026-12-18T20:30:00.000Z",
+      "duration_minutes": 0.0,
+      "url": "https://stspg.io/jt93n27lr5hb"
+    },
+    {
+      "id": "openai-01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-18T19:57:15Z",
+      "resolved_at": "2026-12-18T20:47:26Z",
+      "duration_minutes": 50.2,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "openai-01MA4ZBEKATQ731FN6HPE08YQ9",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-18T16:21:52Z",
+      "resolved_at": "2026-12-18T18:29:14Z",
+      "duration_minutes": 127.4,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "anthropic-2bh29nlrjdcv",
+      "provider_id": "anthropic",
+      "provider_name": "Anthropic (Claude)",
+      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-18T15:27:46.148Z",
+      "resolved_at": "2026-12-18T15:59:24.811Z",
+      "duration_minutes": 31.6,
+      "url": "https://stspg.io/k6r9sjm5jcsg"
+    },
+    {
+      "id": "cloudflare-qknwl1v68721",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-18T07:25:49.797Z",
+      "resolved_at": "",
+      "duration_minutes": 14518.7,
+      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
+    },
+    {
+      "id": "cloudflare-2m7q8p369qhi",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased latency and packet loss in Mumbai and New Delhi.",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-18T06:34:29.813Z",
+      "resolved_at": "2026-12-18T06:54:39.336Z",
+      "duration_minutes": 20.2,
+      "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi"
+    },
+    {
+      "id": "openai-01MA3JF2R6SXKN7GE5E1319J6Q",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with ChatGPT Work conversations",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-18T03:17:25Z",
+      "resolved_at": "2026-12-18T03:28:23Z",
+      "duration_minutes": 11.0,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "openai-01MA37A2APHTRAC9CNQQN6MNJP",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Issue creating new support requests",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-18T00:02:26Z",
+      "resolved_at": "2026-12-18T11:08:05Z",
+      "duration_minutes": 665.6,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cursor-ps_38cb27a78a1c1d57",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Some Grok Bot messages failing or slow",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-17T22:30:09.000Z",
+      "resolved_at": "2026-12-17T22:47:02.000Z",
+      "duration_minutes": 16.9,
+      "url": "https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57"
+    },
+    {
+      "id": "cloudflare-kd9clyqk8rp5",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP Response Times",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-17T17:15:05.364Z",
+      "resolved_at": "2026-12-18T17:12:41.781Z",
+      "duration_minutes": 1437.6,
+      "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5"
+    },
+    {
+      "id": "openai-01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-17T17:08:10Z",
+      "resolved_at": "2026-12-17T18:25:41Z",
+      "duration_minutes": 77.5,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cursor-ps_fa55151fa9a8ac4f",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Bot not loading",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-17T16:21:00.000Z",
+      "resolved_at": "2026-12-17T16:42:00.000Z",
+      "duration_minutes": 21.0,
+      "url": "https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f"
+    },
+    {
+      "id": "github-0vblkkm11jp4",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Incident with GitHub Services",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-17T16:00:00.000Z",
+      "resolved_at": "2026-12-17T16:00:00.000Z",
+      "duration_minutes": 0.0,
+      "url": "https://stspg.io/bnq8nqh1cvg9"
+    },
+    {
+      "id": "cloudflare-yjleq6nkou95",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Performance Issues in Asia Pacific",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-17T12:29:27.673Z",
+      "resolved_at": "2026-12-18T05:26:09.582Z",
+      "duration_minutes": 1016.7,
+      "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
+    },
+    {
+      "id": "github-d3qyz0m9fr1n",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Disruption with some GitHub services due to Docker outage",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T21:05:45.256Z",
+      "resolved_at": "2026-12-16T21:48:33.892Z",
+      "duration_minutes": 42.8,
+      "url": "https://stspg.io/hg6l0hwynzn8"
+    },
+    {
+      "id": "cloudflare-p99730j8ttvg",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Elevated write errors for R2 Object Storage",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T18:10:34.483Z",
+      "resolved_at": "2026-12-16T19:45:38.782Z",
+      "duration_minutes": 95.1,
+      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg"
+    },
+    {
+      "id": "cloudflare-228mnyxy3xlo",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Magic Transit packet loss in São Paulo",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T16:20:39.338Z",
+      "resolved_at": "2026-12-16T18:12:19.119Z",
+      "duration_minutes": 111.7,
+      "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo"
+    },
+    {
+      "id": "vercel-wgsf23nz6xl1",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "title": "Increased Latency and Errors In Singapore (sin1) Region",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-16T11:29:38.096Z",
+      "resolved_at": "2026-12-16T12:07:30.649Z",
+      "duration_minutes": 37.9,
+      "url": "https://stspg.io/7qcrmfv2ctk3"
+    },
+    {
+      "id": "cloudflare-6owxhywx68cl",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "R2 performance issues in Chicago, Illinois",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T08:09:20.991Z",
+      "resolved_at": "2026-12-16T09:29:30.092Z",
+      "duration_minutes": 80.2,
+      "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
+    },
+    {
+      "id": "openai-01M9XP3AVEKE64AMNNWTR9T4TC",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Some private plugin skills may not load in ChatGPT",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T20:25:28Z",
+      "resolved_at": "2026-12-16T06:57:32Z",
+      "duration_minutes": 632.1,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cloudflare-opouehn312z5",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Cloudflare Workers API Error",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T18:34:23.270Z",
+      "resolved_at": "2026-12-15T18:47:31.880Z",
+      "duration_minutes": 13.1,
+      "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5"
+    },
+    {
+      "id": "vercel-k7gbhq72cbbr",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "title": "Errors sending notifications",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-15T17:20:04.326Z",
+      "resolved_at": "2026-12-15T19:30:15.557Z",
+      "duration_minutes": 130.2,
+      "url": "https://stspg.io/zmk08z76blrl"
+    },
+    {
+      "id": "cloudflare-v7x1svm4k0n6",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "AI Gateway Meta models returning 503 errors",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T16:23:22.216Z",
+      "resolved_at": "2026-12-15T23:22:36.414Z",
+      "duration_minutes": 419.2,
+      "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6"
+    },
+    {
+      "id": "openai-01M9WHGEF3X6GW7EP189WBZ7A3",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with Responses API background mode",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T09:46:00Z",
+      "resolved_at": "2026-12-15T13:48:25Z",
+      "duration_minutes": 242.4,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "openai-01M9VJT5YX934SDTK57YZT3N62",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated error rates across ChatGPT, Codex",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T00:49:33Z",
+      "resolved_at": "2026-12-15T01:43:59Z",
+      "duration_minutes": 54.4,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "openai-01M9VE1PE09RNXST33PT0ZTXPT",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Delays opening and sharing files in ChatGPT",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-14T23:26:17Z",
+      "resolved_at": "2026-12-16T05:50:02Z",
+      "duration_minutes": 1823.8,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cursor-ps_c6afe82ed042fc17",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Some Grok Bot messages not getting a reply",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-14T23:03:56.000Z",
+      "resolved_at": "2026-12-14T23:36:04.000Z",
+      "duration_minutes": 32.1,
+      "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c6afe82ed042fc17"
+    },
+    {
+      "id": "openai-01M9VARJQ2DT0ARA9MM5PCSP4H",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-14T22:28:52Z",
+      "resolved_at": "2026-12-14T22:09:51Z",
+      "duration_minutes": null,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cursor-ps_4ef1c61bf31169f0",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Elevated errors on GPT models",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-14T17:31:57.000Z",
+      "resolved_at": "2026-12-14T18:26:51.000Z",
+      "duration_minutes": 54.9,
+      "url": "https://status.x.ai/history?incident=third-party-models%2Fps_4ef1c61bf31169f0"
+    },
+    {
+      "id": "mistral-75c1fa86-4ae2-41f6-9f69-8b4e3a5520fd",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "Vibe Work & Vibe Code Experiencing Service Degradation",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-14T11:56:30-08:00",
+      "resolved_at": "2026-12-14T13:33:13-08:00",
+      "duration_minutes": 96.7,
+      "url": "https://status.mistral.ai/incidents/75c1fa86-4ae2-41f6-9f69-8b4e3a5520fd"
+    },
+    {
+      "id": "cloudflare-7ylz2503s1lg",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Performance Issues in Luoyang Beijiao, China",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-14T08:15:41.577Z",
+      "resolved_at": "2026-12-14T08:50:14.794Z",
+      "duration_minutes": 34.6,
+      "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
+    },
+    {
+      "id": "mistral-1b9de1a8-6911-4d0c-87ec-f4793b04ce9a",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "Vibe web is degraded",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-14T06:01:55-08:00",
+      "resolved_at": "2026-12-14T06:34:48-08:00",
+      "duration_minutes": 32.9,
+      "url": "https://status.mistral.ai/incidents/1b9de1a8-6911-4d0c-87ec-f4793b04ce9a"
+    },
+    {
+      "id": "openai-01M9RNR3B60NGC52DM88NQ673R",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated error rates in ChatGPT, Codex",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-13T21:43:07Z",
+      "resolved_at": "2026-12-14T17:27:34Z",
+      "duration_minutes": 1184.5,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "github-3frb6d8ttxj6",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Incident with Webhooks",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-13T19:13:26.121Z",
+      "resolved_at": "2026-12-13T21:00:32.457Z",
+      "duration_minutes": 107.1,
+      "url": "https://stspg.io/33nzwkgs8tkx"
+    },
+    {
+      "id": "cloudflare-21nr44vfl9we",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Performance Issues in Paris, France",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-13T11:16:20.391Z",
+      "resolved_at": "2026-12-13T11:00:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we"
+    },
+    {
+      "id": "cloudflare-j1mkfnyzehvm",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Elevated R2 error rates in Eastern North America region",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-11T16:15:03.308Z",
+      "resolved_at": "2026-12-11T16:30:12.366Z",
+      "duration_minutes": 15.2,
+      "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm"
+    },
+    {
+      "id": "openai-01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-11T12:19:44Z",
+      "resolved_at": "2026-12-11T13:01:59Z",
+      "duration_minutes": 42.2,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "openai-01M9HNXJMJS7GX6CTBV93TCCWH",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with Codex and ChatGPT conversations",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-11T04:31:26Z",
+      "resolved_at": "2026-12-11T06:27:21Z",
+      "duration_minutes": 115.9,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "anthropic-ny2cxjf1b0hr",
+      "provider_id": "anthropic",
+      "provider_name": "Anthropic (Claude)",
+      "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-11T00:49:32.191Z",
+      "resolved_at": "2026-12-11T01:17:31.795Z",
+      "duration_minutes": 28.0,
+      "url": "https://stspg.io/pdz23zjf7lbg"
+    },
+    {
+      "id": "cloudflare-elh0a0nqx1s3",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Delayed Domain Registration",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T19:39:36.127Z",
+      "resolved_at": "2026-12-10T21:06:30.450Z",
+      "duration_minutes": 86.9,
+      "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3"
+    },
+    {
+      "id": "github-t1q0vzcsl87y",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Incident with Copilot",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T18:01:50.840Z",
+      "resolved_at": "2026-12-10T19:00:35.538Z",
+      "duration_minutes": 58.7,
+      "url": "https://stspg.io/1c77lncpsvrs"
+    },
+    {
+      "id": "cloudflare-q0xt1rlnok88",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Temporary disruption in logpush delivery",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T17:22:31.139Z",
+      "resolved_at": "2026-12-09T21:20:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88"
+    },
+    {
+      "id": "github-07jlls0lbzmr",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Disruption with some GitHub services",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-10T17:16:56.537Z",
+      "resolved_at": "2026-12-10T17:32:26.784Z",
+      "duration_minutes": 15.5,
+      "url": "https://stspg.io/63dlnl09zxzw"
+    },
+    {
+      "id": "github-b88q5hs9vljn",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Incident with Multiple GitHub Services",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-10T16:00:00.000Z",
+      "resolved_at": "2026-12-10T16:00:00.000Z",
+      "duration_minutes": 0.0,
+      "url": "https://stspg.io/hq5y3z9g58bs"
+    },
+    {
+      "id": "cloudflare-fcxza02y1yhq",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T14:57:27.599Z",
+      "resolved_at": "2026-12-11T01:06:19.875Z",
+      "duration_minutes": 608.9,
+      "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
+    },
+    {
+      "id": "cursor-ps_ff669d22e205588a",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Elevated error rates affecting Grok Bot",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T12:54:30.000Z",
+      "resolved_at": "2026-12-10T14:36:53.000Z",
+      "duration_minutes": 102.4,
+      "url": "https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a"
+    },
+    {
+      "id": "cloudflare-xgmf2gi54roi",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "SSL Certificate Provisioning Delays",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T11:53:04.238Z",
+      "resolved_at": "2026-12-10T16:33:45.421Z",
+      "duration_minutes": 280.7,
+      "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi"
+    },
+    {
+      "id": "openai-01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with ChatGPT web and Codex Web",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-10T09:32:04Z",
+      "resolved_at": "2026-12-10T10:40:41Z",
+      "duration_minutes": 68.6,
+      "url": "https://status.openai.com"
+    },
+    {
+      "id": "cloudflare-1nr1elmmgf2x",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Temporary Audit logs ingestion issues",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T21:58:34.416Z",
+      "resolved_at": "2026-12-09T18:45:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x"
+    },
+    {
+      "id": "cloudflare-snoxwzsrkfqo",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased errors with Cloudflare Workers and Pages Uploads",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T21:13:19.268Z",
+      "resolved_at": "2026-12-09T21:29:43.041Z",
+      "duration_minutes": 16.4,
+      "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
+    },
+    {
+      "id": "cloudflare-rrefzjyk20ah",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Consumer WARP Errors",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T21:06:25.570Z",
+      "resolved_at": "2026-12-09T21:15:39.245Z",
+      "duration_minutes": 9.2,
+      "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
+    },
+    {
+      "id": "cloudflare-g80h2zlfznd0",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Cloudflare Dashboard issues in EU region",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T19:24:26.729Z",
+      "resolved_at": "2026-12-09T20:43:01.787Z",
+      "duration_minutes": 78.6,
+      "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
+    },
+    {
+      "id": "cloudflare-4x5x2l0xduu8",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP Errors in Oran, Algeria",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T18:25:09.989Z",
+      "resolved_at": "2026-12-09T18:12:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8"
+    },
+    {
+      "id": "cloudflare-t434k4xonhkg",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP Errors from Los Angeles, USA",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T14:44:29.210Z",
+      "resolved_at": "2026-12-09T14:12:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg"
+    },
+    {
+      "id": "cloudflare-b5j7tkb3urz5",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Increased HTTP Errors from Karachi, Pakistan",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T14:03:26.250Z",
+      "resolved_at": "2026-12-09T13:51:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5"
+    },
+    {
+      "id": "mistral-c98f0978-bea6-4f0a-8916-d98c859c0d77",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "Latency regression resolved",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T11:45:15-08:00",
+      "resolved_at": "2026-12-10T08:54:17-08:00",
+      "duration_minutes": 1269.0,
+      "url": "https://status.mistral.ai/incidents/c98f0978-bea6-4f0a-8916-d98c859c0d77"
+    },
+    {
+      "id": "mistral-2e92be1b-4f29-4c2c-a21b-b8a33871006e",
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "title": "ML4 occasional unexpected output in Vibe Work",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-09T07:44:04-08:00",
+      "resolved_at": "2026-12-09T09:13:34-08:00",
+      "duration_minutes": 89.5,
+      "url": "https://status.mistral.ai/incidents/2e92be1b-4f29-4c2c-a21b-b8a33871006e"
+    }
+  ]
+}

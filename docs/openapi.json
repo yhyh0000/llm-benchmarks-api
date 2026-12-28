@@ -32,6 +32,18 @@
         "responses": { "200": { "description": "Pricing catalog payload" } }
       }
     },
+    "/sla.json": {
+      "get": {
+        "summary": "Get real-time operational status, 30d/90d SLA uptime %, and 30-day uptime bars for 11 AI & infra platforms",
+        "responses": { "200": { "description": "AI platform SLA & live status payload" } }
+      }
+    },
+    "/incidents.json": {
+      "get": {
+        "summary": "Get permanent historical outage & incident archive across 11 AI platforms",
+        "responses": { "200": { "description": "Archived outage timeline payload" } }
+      }
+    },
     "/models/{slug}.json": {
       "get": {
         "summary": "Get single model benchmark breakdown & pricing",

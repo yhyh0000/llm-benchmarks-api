@@ -503,20 +503,22 @@ def render_readme(payload: dict):
     readme = f"""# 🧠 LLM Benchmarks & Pricing Unified Open API
 
 [![Auto Sync](https://github.com/{REPO_SLUG}/actions/workflows/sync.yml/badge.svg)](https://github.com/{REPO_SLUG}/actions/workflows/sync.yml)
+[![SLA Monitor](https://github.com/{REPO_SLUG}/actions/workflows/sla.yml/badge.svg)](https://github.com/{REPO_SLUG}/actions/workflows/sla.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Models](https://img.shields.io/badge/Benchmarked-{st['total_benchmarked_models']}%20Models-0284c7.svg)](#top-35-综合跑分与性价比总榜)
 [![Pricing Catalog](https://img.shields.io/badge/Live%20Pricing-{st['pricing_catalog_count']}%20Models-10b981.svg)]({PAGES_BASE}/api/pricing.json)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-6366f1.svg)](#-ai-agent--mcp-server免-api-key)
 
-> **开源 & 闭源大模型跑分榜统一 API · 性能 vs 价格性价比象限图大屏 · 帕累托最优模型推荐 · 零依赖 MCP Server**
+> **开源 & 闭源大模型跑分榜 + 实时定价 + 11 大 AI 平台实时可用率 & 永久宕机档案（性能 · 价格 · 稳定性三位一体）**
 >
-> Free, token-less unified JSON/CSV API aggregating **LiveBench**, **SWE-bench (Verified/Lite/Multilingual)**, **Aider Polyglot**, **EvalPlus**, and **OpenRouter live pricing** — with canonical model name normalization and an interactive **Performance vs. Price** quadrant dashboard.
+> Free, token-less unified JSON/CSV API aggregating **LiveBench**, **SWE-bench**, **Aider Polyglot**, **EvalPlus**, **OpenRouter live pricing**, and **30-min AI platform SLA & permanent outage history** — with an interactive **Performance vs. Price** quadrant dashboard and zero-dependency MCP Server.
 
-- 🌐 **交互式「性能 vs 价格」性价比象限大屏**：[`{PAGES_BASE}/`]({PAGES_BASE}/)
+- 🌐 **交互式「性能 vs 价格」象限 & AI 平台 SLA 大屏**：[`{PAGES_BASE}/`]({PAGES_BASE}/)
 - 📡 **全量统一跑分 + 定价 JSON API（免 Token）**：[`{PAGES_BASE}/api/latest.json`]({PAGES_BASE}/api/latest.json)
 - 🏆 **帕累托最优性价比模型 API**：[`{PAGES_BASE}/api/pareto.json`]({PAGES_BASE}/api/pareto.json)
+- ⚡ **11 大 AI 平台实时状态 & 30/90 天 SLA API**：[`{PAGES_BASE}/api/sla.json`]({PAGES_BASE}/api/sla.json) · [`incidents.json`]({PAGES_BASE}/api/incidents.json)
 - 💰 **全网 {st['pricing_catalog_count']} 模型实时定价 JSON**：[`{PAGES_BASE}/api/pricing.json`]({PAGES_BASE}/api/pricing.json)
-- 📂 **CSV 开源数据集 & 数据字典**：[`data/latest.csv`]({cdn_base}/data/latest.csv) · [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
+- 📂 **CSV 开源数据集（跑分 + 永久宕机档案 + 每 30 分钟巡检日志）**：[`data/latest.csv`]({cdn_base}/data/latest.csv) · [`data/sla/incidents.csv`]({cdn_base}/data/sla/incidents.csv) · [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
 - 🤖 **AI / LLM 友好接口**：[`llms.txt`]({PAGES_BASE}/llms.txt) · [`openapi.json`]({PAGES_BASE}/openapi.json) · [`mcp_server.py`](mcp_server.py)
 
 ---
@@ -533,10 +535,13 @@ def render_readme(payload: dict):
 
 ---
 
-## 🏷️ 可嵌入实时 SVG 跑分与定价卡片
+## 🏷️ 可嵌入实时 SVG 跑分 & AI 平台 SLA 徽章卡片
 
 <p>
-{sample_badges}</p>
+{sample_badges}  <img src="{PAGES_BASE}/badges/sla-openai.svg" alt="OpenAI SLA" />
+  <img src="{PAGES_BASE}/badges/sla-anthropic.svg" alt="Anthropic SLA" />
+  <img src="{PAGES_BASE}/badges/sla-cursor.svg" alt="Cursor SLA" />
+</p>
 
 ---
 

@@ -7,8 +7,10 @@
 - Full Unified Leaderboard + Pricing + Pareto Flags: https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json
 - Pareto-Optimal Value Champions (Overall & Open Weights): https://yhyh0000.github.io/llm-benchmarks-api/api/pareto.json
 - Full Live Pricing Catalog (~500 models, USD & CNY): https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json
+- Live AI Platform Status & 30d/90d SLA (11 providers): https://yhyh0000.github.io/llm-benchmarks-api/api/sla.json
+- Permanent Archived Outage & Incident History: https://yhyh0000.github.io/llm-benchmarks-api/api/incidents.json
 - Single Model Detail: https://yhyh0000.github.io/llm-benchmarks-api/api/models/{slug}.json
-- Embeddable SVG Badge Card: https://yhyh0000.github.io/llm-benchmarks-api/badges/{slug}.svg
+- Embeddable SVG Badge Card (Models & SLA): https://yhyh0000.github.io/llm-benchmarks-api/badges/{slug}.svg / https://yhyh0000.github.io/llm-benchmarks-api/badges/sla-{provider}.svg
 - OpenAPI 3.0 Spec: https://yhyh0000.github.io/llm-benchmarks-api/openapi.json
 
 ## Open Datasets & MCP

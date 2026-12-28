@@ -80,6 +80,27 @@ TOOLS = [
             "required": ["models"],
         },
     },
+    {
+        "name": "get_ai_platform_status",
+        "description": "Check real-time operational status and 30d/90d SLA uptime for 11 major AI & infra platforms (OpenAI, Anthropic, Google Gemini, Mistral, Groq, Cohere, Perplexity, Cursor, GitHub, Cloudflare, Vercel).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "provider": {"type": "string", "description": "Optional provider id (e.g. 'openai', 'anthropic', 'cursor'). Omit for all 11 platforms."}
+            },
+        },
+    },
+    {
+        "name": "get_recent_outages",
+        "description": "Query the permanent historical outage/incident archive for AI platforms (including incidents older than vendors' 90-day Statuspage window).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "provider": {"type": "string", "description": "Optional provider id filter (e.g. 'openai', 'anthropic')."},
+                "limit": {"type": "integer", "default": 15}
+            },
+        },
+    },
 ]
 
 
@@ -146,6 +167,23 @@ def handle_tool(name: str, args: dict):
             m = find_model(q, models)
             out.append(m if m else {"query": q, "error": "not_found"})
         return {"update_time_bjt": latest.get("update_time_bjt"), "comparison": out}
+
+    if name == "get_ai_platform_status":
+        sla = fetch_json(f"{API_BASE}/sla.json")
+        prov = (args.get("provider") or "").strip().lower()
+        provs = sla.get("providers", [])
+        if prov:
+            provs = [p for p in provs if prov in p["id"] or prov in p["name"].lower()]
+        return {"update_time_bjt": sla.get("update_time_bjt"), "summary": sla.get("summary"), "providers": provs}
+
+    if name == "get_recent_outages":
+        sla = fetch_json(f"{API_BASE}/sla.json")
+        prov = (args.get("provider") or "").strip().lower()
+        limit = max(1, min(50, int(args.get("limit") or 15)))
+        incs = sla.get("recent_incidents", [])
+        if prov:
+            incs = [i for i in incs if prov in i["provider_id"] or prov in i["provider_name"].lower()]
+        return {"update_time_bjt": sla.get("update_time_bjt"), "incidents": incs[:limit]}
 
     raise ValueError(f"Unknown tool: {name}")
 

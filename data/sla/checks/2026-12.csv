@@ -1,0 +1,12 @@
+﻿timestamp_bjt,provider_id,indicator,description,degraded_components,active_incidents,probe_ms
+2026-12-28 17:24,openai,none,All Systems Operational,0,0,1690
+2026-12-28 17:24,anthropic,none,All Systems Operational,0,0,2380
+2026-12-28 17:24,google,none,All Systems Operational,0,0,2531
+2026-12-28 17:24,mistral,none,All Systems Operational,0,0,1942
+2026-12-28 17:24,groq,none,All Systems Operational,0,0,1759
+2026-12-28 17:24,cohere,none,All Systems Operational,0,0,1657
+2026-12-28 17:24,perplexity,none,All Systems Operational,0,0,1714
+2026-12-28 17:24,cursor,none,All Systems Operational,0,0,2255
+2026-12-28 17:24,github,none,All Systems Operational,0,0,511
+2026-12-28 17:24,cloudflare,minor,Partially Degraded Service,20,1,1916
+2026-12-28 17:24,vercel,none,All Systems Operational,0,0,740

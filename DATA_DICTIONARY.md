@@ -8,6 +8,7 @@
 - **Aider Polyglot**（`Aider-AI/aider`）：225 题多语言真实代码编辑评测（`pass_rate_2`）。
 - **EvalPlus**（`evalplus/evalplus.github.io`）：HumanEval+ 与 MBPP+ 强化单元测试通过率均值。
 - **OpenRouter Public API**（`openrouter.ai/api/v1/models`）：实时输入/输出/缓存单价与上下文窗口长度。
+- **11 大 AI 与基础设施官方状态源**（OpenAI、Anthropic、Google Cloud/Gemini、Mistral、Groq、Cohere、Perplexity、Cursor、GitHub、Cloudflare、Vercel）：每 30 分钟自动巡检并将全部历史故障永久归档到 `data/sla/incidents.csv` 与 `data/sla/checks/YYYY-MM.csv`，突破官方 90 天过期清除限制。
 
 ## 2. 核心计算指标
 - **综合分 (`composite_score`, 0–100)**：按已覆盖评测榜加权平均（LiveBench 0.35 / SWE-bench Verified 0.35 / Aider Polyglot 0.25 / EvalPlus 0.15，缺失项自动按现有权重归一化）。

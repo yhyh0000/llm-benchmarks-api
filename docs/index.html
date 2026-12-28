@@ -169,6 +169,41 @@
 
     .empty { text-align: center; padding: 30px 12px; color: var(--muted); font-size: 13px; }
     footer { margin-top: 26px; text-align: center; font-size: 12px; color: var(--muted); }
+
+    /* SLA Live Strip & Section */
+    .sla-ribbon {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+      margin-bottom: 16px; padding: 10px 14px; border-radius: 12px;
+      background: var(--surface); border: 1px solid var(--border); font-size: 12px;
+    }
+    .sla-pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px;
+      border-radius: 999px; background: var(--surface-subtle); border: 1px solid var(--border);
+      color: var(--text); font-weight: 500; cursor: pointer; text-decoration: none;
+    }
+    .sla-pill:hover { border-color: var(--accent); text-decoration: none; }
+    .sla-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .dot-none { background: #10b981; }
+    .dot-maintenance { background: #0284c7; }
+    .dot-minor { background: #d97706; }
+    .dot-major { background: #ea580c; }
+    .dot-critical { background: #dc2626; }
+    .dot-unknown { background: #94a3b8; }
+
+    .sla-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .sla-card { background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sla-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .sla-name { font-weight: 700; font-size: 14px; }
+    .sla-bars { display: flex; gap: 3px; height: 22px; margin: 8px 0 6px; }
+    .sla-bar { flex: 1; border-radius: 2px; cursor: default; }
+    .sla-foot { display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); gap: 8px; }
+    .sla-copy { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 6px; padding: 2px 7px; font-size: 11px; cursor: pointer; }
+    .sla-copy:hover { border-color: var(--accent); color: var(--accent); }
+    .imp-badge { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; color: #fff; }
+    .imp-minor { background: #d97706; }
+    .imp-major { background: #ea580c; }
+    .imp-critical { background: #dc2626; }
+    .imp-none, .imp-maintenance { background: #64748b; }
   </style>
 </head>
 <body>
@@ -181,12 +216,15 @@
       <div class="header-meta">
         <span id="updateTime">加载中...</span>
         <button class="theme-btn" id="themeToggle">🌙 暗色</button>
+        <a class="pill-link" href="#slaSection">⚡ AI 平台 SLA</a>
         <a class="pill-link" href="./api/latest.json" target="_blank">📡 latest.json</a>
         <a class="pill-link" href="./api/pareto.json" target="_blank">🏆 pareto.json</a>
         <a class="pill-link" href="./llms.txt" target="_blank">🤖 llms.txt</a>
         <a class="pill-link" id="repoLink" href="https://github.com/yhyh0000/llm-benchmarks-api" target="_blank">GitHub</a>
       </div>
     </header>
+
+    <div class="sla-ribbon" id="slaRibbon" style="display:none;"></div>
 
     <section class="kpi-grid">
       <div class="card">
@@ -314,6 +352,46 @@
           </thead>
           <tbody id="modelTbody">
             <tr><td colspan="12" class="empty">正在加载最新评测与定价数据...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="slaSection" style="margin-top:18px;">
+      <div class="card-title">
+        <span>⚡ 全球 AI 平台实时状态、30/90 天可用率与永久宕机档案 (SLA)</span>
+        <span class="sub" id="slaMeta">每 30 分钟自动巡检 · 永久保留历史故障（突破官方 90 天清除限制）</span>
+      </div>
+      <div class="sla-grid" id="slaGrid"><div class="empty">正在加载 AI 平台 SLA 数据...</div></div>
+      <div class="card-title" style="margin-top:8px;">
+        <span>📜 永久归档历史故障时间线</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <select id="slaProvFilter" style="padding:5px 9px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:12px;">
+            <option value="">全部平台</option>
+          </select>
+          <select id="slaImpactFilter" style="padding:5px 9px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:12px;">
+            <option value="">全部严重级别</option>
+            <option value="severe">仅 Major / Critical</option>
+            <option value="minor">仅 Minor</option>
+          </select>
+          <a class="pill-link" href="./api/sla.json" target="_blank" style="padding:4px 10px;font-size:12px;">📡 sla.json</a>
+          <a class="pill-link" href="./api/incidents.json" target="_blank" style="padding:4px 10px;font-size:12px;">📜 incidents.json</a>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>时间 (UTC)</th>
+              <th>平台</th>
+              <th>级别</th>
+              <th>故障标题（点击查看官方公告）</th>
+              <th>状态</th>
+              <th class="num">持续时长</th>
+            </tr>
+          </thead>
+          <tbody id="incidentTbody">
+            <tr><td colspan="6" class="empty">加载中...</td></tr>
           </tbody>
         </table>
       </div>
@@ -664,7 +742,7 @@
       document.getElementById("apiBox").innerHTML = `
         <div class="api-item"><strong>全量归一化跑分 + 定价 (JSON)</strong><code>${base}/api/latest.json</code></div>
         <div class="api-item"><strong>帕累托最优性价比冠军 (JSON)</strong><code>${base}/api/pareto.json</code></div>
-        <div class="api-item"><strong>全网 ~500 模型实时定价 (JSON)</strong><code>${base}/api/pricing.json</code></div>
+        <div class="api-item"><strong>11 大 AI 平台实时状态与 SLA (JSON)</strong><code>${base}/api/sla.json</code></div>
         <div class="api-item"><strong>AI Agent / OpenAPI / MCP</strong><code>${base}/llms.txt</code></div>`;
 
       document.querySelectorAll(".seg-btn").forEach(btn => {
@@ -682,6 +760,99 @@
 
       renderScatter();
       renderTable();
+      loadSla();
+    }
+
+    let slaPayload = null;
+    function renderIncidents() {
+      if (!slaPayload) return;
+      const pf = document.getElementById("slaProvFilter").value;
+      const imf = document.getElementById("slaImpactFilter").value;
+      const list = (slaPayload.recent_incidents || []).filter(i => {
+        if (pf && i.provider_id !== pf) return false;
+        if (imf === "severe" && !["major", "critical"].includes(i.impact)) return false;
+        if (imf === "minor" && i.impact !== "minor") return false;
+        return true;
+      }).slice(0, 35);
+
+      const tb = document.getElementById("incidentTbody");
+      if (!list.length) {
+        tb.innerHTML = '<tr><td colspan="6" class="empty">当前筛选条件下无故障记录</td></tr>';
+        return;
+      }
+      tb.innerHTML = list.map(i => {
+        const dur = i.duration_minutes != null ? (i.duration_minutes >= 60 ? `${(i.duration_minutes/60).toFixed(1)}h` : `${Math.round(i.duration_minutes)}m`) : "-";
+        return `<tr>
+          <td style="color:var(--muted)">${(i.created_at || "").slice(0, 16).replace("T", " ")}</td>
+          <td><strong>${i.provider_name}</strong></td>
+          <td><span class="imp-badge imp-${i.impact || "none"}">${i.impact || "info"}</span></td>
+          <td style="white-space:normal;max-width:460px;"><a href="${i.url}" target="_blank">${i.title}</a></td>
+          <td style="color:var(--muted)">${i.status || "-"}</td>
+          <td class="num">${dur}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    async function loadSla() {
+      try {
+        const res = await fetch("./api/sla.json");
+        if (!res.ok) return;
+        slaPayload = await res.json();
+      } catch (_) { return; }
+
+      const sum = slaPayload.summary || {};
+      const provs = slaPayload.providers || [];
+      const base = window.location.href.replace(/\/[^/]*$/, "");
+
+      const ribbon = document.getElementById("slaRibbon");
+      ribbon.style.display = "flex";
+      ribbon.innerHTML = `<strong style="margin-right:4px;">⚡ 实时状态 (${sum.operational_count}/${sum.total_providers} 正常)：</strong>` +
+        provs.map(p => `<a class="sla-pill" href="#slaSection"><i class="sla-dot dot-${p.indicator}"></i>${p.name.replace(" (Claude)","").replace(" Cloud / Gemini","")}</a>`).join("");
+
+      document.getElementById("slaMeta").textContent =
+        `巡检时间：${slaPayload.update_time_bjt} · 30天均 SLA ${sum.avg_sla_30d_pct}% · 永久归档 ${sum.total_archived_incidents} 条历史故障`;
+
+      const pfSel = document.getElementById("slaProvFilter");
+      provs.forEach(p => {
+        const o = document.createElement("option");
+        o.value = p.id; o.textContent = p.name;
+        pfSel.appendChild(o);
+      });
+      pfSel.addEventListener("change", renderIncidents);
+      document.getElementById("slaImpactFilter").addEventListener("change", renderIncidents);
+
+      document.getElementById("slaGrid").innerHTML = provs.map(p => {
+        const bars = (p.daily_30d || []).map(d => {
+          const c = d.impact === "none" ? "#10b981" : (d.impact === "minor" ? "#d97706" : "#dc2626");
+          return `<div class="sla-bar" style="background:${c}" title="${d.date} · ${d.incidents} 起故障 · ${d.downtime_min} 分钟"></div>`;
+        }).join("");
+        const md = `![${p.name} SLA](${base}/badges/sla-${p.id}.svg)`;
+        return `
+        <div class="sla-card">
+          <div class="sla-head">
+            <a class="sla-name" href="${p.status_url}" target="_blank" style="color:var(--text)"><i class="sla-dot dot-${p.indicator}" style="margin-right:6px;"></i>${p.name}</a>
+            <span style="font-size:11px;color:var(--muted)">${p.category}</span>
+          </div>
+          <div style="font-size:12px;color:var(--muted)">${p.description}</div>
+          <div class="sla-bars">${bars}</div>
+          <div class="sla-foot">
+            <span>30d <strong>${p.sla_30d_pct.toFixed(2)}%</strong> · 90d ${p.sla_90d_pct.toFixed(2)}% · ${p.incidents_30d}次</span>
+            <button class="sla-copy" data-md='${md.replace(/'/g, "&apos;")}'>复制徽章</button>
+          </div>
+        </div>`;
+      }).join("");
+
+      document.querySelectorAll(".sla-copy").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.md);
+            btn.textContent = "已复制 ✓";
+            setTimeout(() => (btn.textContent = "复制徽章"), 1300);
+          } catch (_) {}
+        });
+      });
+
+      renderIncidents();
     }
 
     document.getElementById("modalClose").addEventListener("click", () => document.getElementById("modalMask").classList.remove("open"));
