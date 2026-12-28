@@ -1,7 +1,43 @@
 {
-  "update_time_bjt": "2026-12-28 17:25",
-  "count": 408,
+  "update_time_bjt": "2026-12-29 04:14",
+  "count": 411,
   "incidents": [
+    {
+      "id": "cloudflare-kxgowb1vekx6",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Route Leak",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-28T18:25:50.192Z",
+      "resolved_at": "2026-12-28T18:10:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6"
+    },
+    {
+      "id": "cloudflare-4m4ump8uy66q",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "AI Search Billing",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-28T15:27:09.890Z",
+      "resolved_at": "2026-12-28T15:35:37.116Z",
+      "duration_minutes": 8.5,
+      "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q"
+    },
+    {
+      "id": "cursor-ps_c494e673ba959963",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Degraded agent performance requests on Default and Grok models",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-28T13:53:01.000Z",
+      "resolved_at": "2026-12-28T19:05:56.000Z",
+      "duration_minutes": 312.9,
+      "url": "https://status.x.ai/history?incident=automations%2Fps_c494e673ba959963"
+    },
     {
       "id": "cloudflare-v17wnpxzsg3p",
       "provider_id": "cloudflare",
@@ -335,7 +371,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 14519.3,
+      "duration_minutes": 15169.0,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {

@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2026-12-28 17:25",
+  "update_time_bjt": "2026-12-29 04:14",
   "summary": {
     "total_providers": 11,
     "operational_count": 10,
     "degraded_count": 1,
-    "avg_sla_30d_pct": 96.836,
-    "total_archived_incidents": 408
+    "avg_sla_30d_pct": 96.767,
+    "total_archived_incidents": 411
   },
   "providers": [
     {
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 297,
+      "probe_ms": 181,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 25,
       "incidents_90d": 25,
@@ -220,14 +220,14 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 152,
+      "probe_ms": 74,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
-      "incidents_90d": 42,
+      "incidents_90d": 41,
       "downtime_min_30d": 951.5,
-      "downtime_min_90d": 9243.6,
+      "downtime_min_90d": 9117.9,
       "sla_30d_pct": 97.797,
-      "sla_90d_pct": 92.868,
+      "sla_90d_pct": 92.965,
       "daily_30d": [
         {
           "date": "2026-11-29",
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 133,
+      "probe_ms": 67,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -622,14 +622,14 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 586,
+      "probe_ms": 416,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
-      "incidents_90d": 23,
+      "incidents_90d": 22,
       "downtime_min_30d": 2664.5,
-      "downtime_min_90d": 5098.2,
+      "downtime_min_90d": 4931.8,
       "sla_30d_pct": 93.832,
-      "sla_90d_pct": 96.066,
+      "sla_90d_pct": 96.195,
       "daily_30d": [
         {
           "date": "2026-11-29",
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 336,
+      "probe_ms": 202,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 385,
+      "probe_ms": 200,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 339,
+      "probe_ms": 190,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1426,14 +1426,14 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 209,
+      "probe_ms": 102,
       "badge_svg": "badges/sla-cursor.svg",
-      "incidents_30d": 13,
-      "incidents_90d": 50,
-      "downtime_min_30d": 1080.1,
-      "downtime_min_90d": 3160.2,
-      "sla_30d_pct": 97.5,
-      "sla_90d_pct": 97.562,
+      "incidents_30d": 14,
+      "incidents_90d": 51,
+      "downtime_min_30d": 1393.0,
+      "downtime_min_90d": 3473.1,
+      "sla_30d_pct": 96.775,
+      "sla_90d_pct": 97.32,
       "daily_30d": [
         {
           "date": "2026-11-29",
@@ -1611,9 +1611,9 @@
         },
         {
           "date": "2026-12-28",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
+          "impact": "critical",
+          "incidents": 1,
+          "downtime_min": 312.9
         }
       ]
     },
@@ -1627,7 +1627,7 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 53,
+      "probe_ms": 20,
       "badge_svg": "badges/sla-github.svg",
       "incidents_30d": 18,
       "incidents_90d": 50,
@@ -1844,12 +1844,24 @@
           "status": "partial_outage"
         },
         {
+          "name": "Bangkok, Thailand - (BKK)",
+          "status": "under_maintenance"
+        },
+        {
           "name": "Belo Horizonte, Brazil - (CNF)",
           "status": "under_maintenance"
         },
         {
           "name": "Hagatna, Guam - (GUM)",
           "status": "partial_outage"
+        },
+        {
+          "name": "Bogotá, Colombia - (BOG)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Brasilia, Brazil - (BSB)",
+          "status": "under_maintenance"
         },
         {
           "name": "Sydney, Australia - (SYD)",
@@ -1862,6 +1874,10 @@
         {
           "name": "Tahiti, French Polynesia - (PPT)",
           "status": "partial_outage"
+        },
+        {
+          "name": "Muscat, Oman - (MCT)",
+          "status": "under_maintenance"
         },
         {
           "name": "Lagos, Nigeria - (LOS)",
@@ -1890,22 +1906,6 @@
         {
           "name": "Latin America & the Caribbean",
           "status": "partial_outage"
-        },
-        {
-          "name": "Asia",
-          "status": "partial_outage"
-        },
-        {
-          "name": "Kyiv, Ukraine - (KBP)",
-          "status": "under_maintenance"
-        },
-        {
-          "name": "Africa",
-          "status": "partial_outage"
-        },
-        {
-          "name": "Hengshui, China - (SJW)",
-          "status": "under_maintenance"
         }
       ],
       "active_incidents": [
@@ -1918,18 +1918,18 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 14519.3,
+          "duration_minutes": 15169.0,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 212,
+      "probe_ms": 70,
       "badge_svg": "badges/sla-cloudflare.svg",
-      "incidents_30d": 50,
-      "incidents_90d": 50,
-      "downtime_min_30d": 5244.4,
-      "downtime_min_90d": 5244.4,
-      "sla_30d_pct": 87.86,
-      "sla_90d_pct": 95.953,
+      "incidents_30d": 52,
+      "incidents_90d": 52,
+      "downtime_min_30d": 5263.7,
+      "downtime_min_90d": 5263.7,
+      "sla_30d_pct": 87.816,
+      "sla_90d_pct": 95.939,
       "daily_30d": [
         {
           "date": "2026-11-29",
@@ -2107,9 +2107,9 @@
         },
         {
           "date": "2026-12-28",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
+          "impact": "minor",
+          "incidents": 2,
+          "downtime_min": 38.5
         }
       ]
     },
@@ -2123,7 +2123,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 77,
+      "probe_ms": 20,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 5,
       "incidents_90d": 14,
@@ -2316,6 +2316,42 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "cloudflare-kxgowb1vekx6",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Route Leak",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-28T18:25:50.192Z",
+      "resolved_at": "2026-12-28T18:10:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6"
+    },
+    {
+      "id": "cloudflare-4m4ump8uy66q",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "AI Search Billing",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-28T15:27:09.890Z",
+      "resolved_at": "2026-12-28T15:35:37.116Z",
+      "duration_minutes": 8.5,
+      "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q"
+    },
+    {
+      "id": "cursor-ps_c494e673ba959963",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Degraded agent performance requests on Default and Grok models",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-28T13:53:01.000Z",
+      "resolved_at": "2026-12-28T19:05:56.000Z",
+      "duration_minutes": 312.9,
+      "url": "https://status.x.ai/history?incident=automations%2Fps_c494e673ba959963"
+    },
     {
       "id": "cloudflare-v17wnpxzsg3p",
       "provider_id": "cloudflare",
@@ -2649,7 +2685,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 14519.3,
+      "duration_minutes": 15169.0,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
@@ -3239,42 +3275,6 @@
       "resolved_at": "2026-12-09T14:12:00.000Z",
       "duration_minutes": null,
       "url": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg"
-    },
-    {
-      "id": "cloudflare-b5j7tkb3urz5",
-      "provider_id": "cloudflare",
-      "provider_name": "Cloudflare",
-      "title": "Increased HTTP Errors from Karachi, Pakistan",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T14:03:26.250Z",
-      "resolved_at": "2026-12-09T13:51:00.000Z",
-      "duration_minutes": null,
-      "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5"
-    },
-    {
-      "id": "mistral-c98f0978-bea6-4f0a-8916-d98c859c0d77",
-      "provider_id": "mistral",
-      "provider_name": "Mistral AI",
-      "title": "Latency regression resolved",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T11:45:15-08:00",
-      "resolved_at": "2026-12-10T08:54:17-08:00",
-      "duration_minutes": 1269.0,
-      "url": "https://status.mistral.ai/incidents/c98f0978-bea6-4f0a-8916-d98c859c0d77"
-    },
-    {
-      "id": "mistral-2e92be1b-4f29-4c2c-a21b-b8a33871006e",
-      "provider_id": "mistral",
-      "provider_name": "Mistral AI",
-      "title": "ML4 occasional unexpected output in Vibe Work",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T07:44:04-08:00",
-      "resolved_at": "2026-12-09T09:13:34-08:00",
-      "duration_minutes": 89.5,
-      "url": "https://status.mistral.ai/incidents/2e92be1b-4f29-4c2c-a21b-b8a33871006e"
     }
   ]
 }
