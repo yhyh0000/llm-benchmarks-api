@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2026-12-29 11:06",
+  "update_time_bjt": "2026-12-29 19:26",
   "summary": {
     "total_providers": 11,
     "operational_count": 10,
     "degraded_count": 1,
-    "avg_sla_30d_pct": 96.767,
+    "avg_sla_30d_pct": 96.769,
     "total_archived_incidents": 411
   },
   "providers": [
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 233,
+      "probe_ms": 174,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 25,
       "incidents_90d": 25,
@@ -220,7 +220,7 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 167,
+      "probe_ms": 146,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
       "incidents_90d": 41,
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 64,
+      "probe_ms": 68,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -622,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 618,
+      "probe_ms": 424,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 251,
+      "probe_ms": 212,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 278,
+      "probe_ms": 176,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 282,
+      "probe_ms": 374,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1426,7 +1426,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 194,
+      "probe_ms": 283,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 14,
       "incidents_90d": 51,
@@ -1627,13 +1627,13 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 156,
+      "probe_ms": 81,
       "badge_svg": "badges/sla-github.svg",
-      "incidents_30d": 18,
+      "incidents_30d": 17,
       "incidents_90d": 50,
-      "downtime_min_30d": 729.2,
+      "downtime_min_30d": 716.2,
       "downtime_min_90d": 2465.9,
-      "sla_30d_pct": 98.312,
+      "sla_30d_pct": 98.342,
       "sla_90d_pct": 98.097,
       "daily_30d": [
         {
@@ -1852,6 +1852,10 @@
           "status": "under_maintenance"
         },
         {
+          "name": "Beirut, Lebanon - (BEY)",
+          "status": "under_maintenance"
+        },
+        {
           "name": "Hagatna, Guam - (GUM)",
           "status": "partial_outage"
         },
@@ -1893,7 +1897,7 @@
         },
         {
           "name": "Europe",
-          "status": "under_maintenance"
+          "status": "partial_outage"
         },
         {
           "name": "Istanbul, Turkey - (IST)",
@@ -1901,10 +1905,6 @@
         },
         {
           "name": "Latin America & the Caribbean",
-          "status": "partial_outage"
-        },
-        {
-          "name": "Asia",
           "status": "partial_outage"
         }
       ],
@@ -1918,11 +1918,11 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 15580.7,
+          "duration_minutes": 16080.4,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 128,
+      "probe_ms": 66,
       "badge_svg": "badges/sla-cloudflare.svg",
       "incidents_30d": 52,
       "incidents_90d": 52,
@@ -2123,7 +2123,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 127,
+      "probe_ms": 90,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 5,
       "incidents_90d": 14,
@@ -2685,7 +2685,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 15580.7,
+      "duration_minutes": 16080.4,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
