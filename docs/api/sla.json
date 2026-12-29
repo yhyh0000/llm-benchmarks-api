@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2026-12-29 19:26",
+  "update_time_bjt": "2026-12-30 02:59",
   "summary": {
     "total_providers": 11,
     "operational_count": 10,
     "degraded_count": 1,
     "avg_sla_30d_pct": 96.769,
-    "total_archived_incidents": 411
+    "total_archived_incidents": 412
   },
   "providers": [
     {
@@ -220,7 +220,7 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 146,
+      "probe_ms": 60,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
       "incidents_90d": 41,
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 68,
+      "probe_ms": 42,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -622,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 424,
+      "probe_ms": 471,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 212,
+      "probe_ms": 202,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 176,
+      "probe_ms": 151,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 374,
+      "probe_ms": 152,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1426,7 +1426,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 283,
+      "probe_ms": 98,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 14,
       "incidents_90d": 51,
@@ -1627,7 +1627,7 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 81,
+      "probe_ms": 19,
       "badge_svg": "badges/sla-github.svg",
       "incidents_30d": 17,
       "incidents_90d": 50,
@@ -1852,10 +1852,6 @@
           "status": "under_maintenance"
         },
         {
-          "name": "Beirut, Lebanon - (BEY)",
-          "status": "under_maintenance"
-        },
-        {
           "name": "Hagatna, Guam - (GUM)",
           "status": "partial_outage"
         },
@@ -1906,6 +1902,10 @@
         {
           "name": "Latin America & the Caribbean",
           "status": "partial_outage"
+        },
+        {
+          "name": "Asia",
+          "status": "partial_outage"
         }
       ],
       "active_incidents": [
@@ -1918,11 +1918,11 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 16080.4,
+          "duration_minutes": 16533.4,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 66,
+      "probe_ms": 34,
       "badge_svg": "badges/sla-cloudflare.svg",
       "incidents_30d": 52,
       "incidents_90d": 52,
@@ -2123,10 +2123,10 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 90,
+      "probe_ms": 15,
       "badge_svg": "badges/sla-vercel.svg",
-      "incidents_30d": 5,
-      "incidents_90d": 14,
+      "incidents_30d": 6,
+      "incidents_90d": 15,
       "downtime_min_30d": 327.5,
       "downtime_min_90d": 1065.8,
       "sla_30d_pct": 99.242,
@@ -2309,13 +2309,25 @@
         {
           "date": "2026-12-29",
           "impact": "none",
-          "incidents": 0,
+          "incidents": 1,
           "downtime_min": 0.0
         }
       ]
     }
   ],
   "recent_incidents": [
+    {
+      "id": "vercel-h6hy3ccgzzr8",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "title": "Partial delivery failures for external drains",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-29T17:49:21.000Z",
+      "resolved_at": "2026-12-29T17:49:21.000Z",
+      "duration_minutes": 0.0,
+      "url": "https://stspg.io/9ks1lyfkjtk8"
+    },
     {
       "id": "cloudflare-kxgowb1vekx6",
       "provider_id": "cloudflare",
@@ -2685,7 +2697,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 16080.4,
+      "duration_minutes": 16533.4,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
@@ -3263,18 +3275,6 @@
       "resolved_at": "2026-12-09T18:12:00.000Z",
       "duration_minutes": null,
       "url": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8"
-    },
-    {
-      "id": "cloudflare-t434k4xonhkg",
-      "provider_id": "cloudflare",
-      "provider_name": "Cloudflare",
-      "title": "Increased HTTP Errors from Los Angeles, USA",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T14:44:29.210Z",
-      "resolved_at": "2026-12-09T14:12:00.000Z",
-      "duration_minutes": null,
-      "url": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg"
     }
   ]
 }
