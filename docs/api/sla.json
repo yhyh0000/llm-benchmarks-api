@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2026-12-30 14:57",
+  "update_time_bjt": "2026-12-30 22:52",
   "summary": {
     "total_providers": 11,
-    "operational_count": 10,
-    "degraded_count": 1,
-    "avg_sla_30d_pct": 96.761,
-    "total_archived_incidents": 413
+    "operational_count": 9,
+    "degraded_count": 2,
+    "avg_sla_30d_pct": 96.711,
+    "total_archived_incidents": 415
   },
   "providers": [
     {
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 295,
+      "probe_ms": 234,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 25,
       "incidents_90d": 25,
@@ -220,7 +220,7 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 222,
+      "probe_ms": 85,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
       "incidents_90d": 41,
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 140,
+      "probe_ms": 162,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -622,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 677,
+      "probe_ms": 541,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 348,
+      "probe_ms": 273,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 637,
+      "probe_ms": 251,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 362,
+      "probe_ms": 305,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1426,7 +1426,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 246,
+      "probe_ms": 152,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 14,
       "incidents_90d": 51,
@@ -1622,19 +1622,37 @@
       "name": "GitHub (Copilot)",
       "category": "AI Coding / Infra",
       "status_url": "https://www.githubstatus.com",
-      "indicator": "none",
-      "description": "All Systems Operational",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
       "total_components": 12,
-      "degraded_components": [],
-      "active_incidents": [],
-      "probe_ms": 241,
+      "degraded_components": [
+        {
+          "name": "Actions",
+          "status": "degraded_performance"
+        }
+      ],
+      "active_incidents": [
+        {
+          "id": "github-2cybvqg9d47d",
+          "provider_id": "github",
+          "provider_name": "GitHub (Copilot)",
+          "title": "Delays in Actions runner group updates",
+          "impact": "minor",
+          "status": "investigating",
+          "created_at": "2026-12-30T12:13:09.578Z",
+          "resolved_at": "",
+          "duration_minutes": 159.2,
+          "url": "https://stspg.io/hzv1n1cjyqfg"
+        }
+      ],
+      "probe_ms": 25,
       "badge_svg": "badges/sla-github.svg",
-      "incidents_30d": 17,
-      "incidents_90d": 50,
-      "downtime_min_30d": 716.2,
-      "downtime_min_90d": 2465.9,
-      "sla_30d_pct": 98.342,
-      "sla_90d_pct": 98.097,
+      "incidents_30d": 18,
+      "incidents_90d": 51,
+      "downtime_min_30d": 795.8,
+      "downtime_min_90d": 2545.5,
+      "sla_30d_pct": 98.158,
+      "sla_90d_pct": 98.036,
       "daily_30d": [
         {
           "date": "2026-12-01",
@@ -1812,9 +1830,9 @@
         },
         {
           "date": "2026-12-30",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 159.2
         }
       ]
     },
@@ -1872,6 +1890,10 @@
           "status": "partial_outage"
         },
         {
+          "name": "Manama, Bahrain - (BAH)",
+          "status": "under_maintenance"
+        },
+        {
           "name": "Muscat, Oman - (MCT)",
           "status": "under_maintenance"
         },
@@ -1902,10 +1924,6 @@
         {
           "name": "Latin America & the Caribbean",
           "status": "partial_outage"
-        },
-        {
-          "name": "Asia",
-          "status": "partial_outage"
         }
       ],
       "active_incidents": [
@@ -1918,18 +1936,18 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 17251.2,
+          "duration_minutes": 17726.5,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 392,
+      "probe_ms": 478,
       "badge_svg": "badges/sla-cloudflare.svg",
-      "incidents_30d": 53,
-      "incidents_90d": 53,
-      "downtime_min_30d": 5304.5,
-      "downtime_min_90d": 5304.5,
-      "sla_30d_pct": 87.721,
-      "sla_90d_pct": 95.907,
+      "incidents_30d": 54,
+      "incidents_90d": 54,
+      "downtime_min_30d": 5463.1,
+      "downtime_min_90d": 5463.1,
+      "sla_30d_pct": 87.354,
+      "sla_90d_pct": 95.785,
       "daily_30d": [
         {
           "date": "2026-12-01",
@@ -2108,8 +2126,8 @@
         {
           "date": "2026-12-30",
           "impact": "minor",
-          "incidents": 1,
-          "downtime_min": 81.6
+          "incidents": 2,
+          "downtime_min": 398.9
         }
       ]
     },
@@ -2123,7 +2141,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 193,
+      "probe_ms": 177,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 6,
       "incidents_90d": 15,
@@ -2316,6 +2334,30 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "github-2cybvqg9d47d",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Delays in Actions runner group updates",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-30T12:13:09.578Z",
+      "resolved_at": "",
+      "duration_minutes": 159.2,
+      "url": "https://stspg.io/hzv1n1cjyqfg"
+    },
+    {
+      "id": "cloudflare-0cff0oosv7m5",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Interconnect issues in Phoenix",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-30T08:49:56.447Z",
+      "resolved_at": "2026-12-30T14:07:14.988Z",
+      "duration_minutes": 317.3,
+      "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5"
+    },
     {
       "id": "cloudflare-0f4y1p51axmn",
       "provider_id": "cloudflare",
@@ -2709,7 +2751,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 17251.2,
+      "duration_minutes": 17726.5,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
@@ -3251,30 +3293,6 @@
       "resolved_at": "2026-12-09T21:29:43.041Z",
       "duration_minutes": 16.4,
       "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
-    },
-    {
-      "id": "cloudflare-rrefzjyk20ah",
-      "provider_id": "cloudflare",
-      "provider_name": "Cloudflare",
-      "title": "Consumer WARP Errors",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T21:06:25.570Z",
-      "resolved_at": "2026-12-09T21:15:39.245Z",
-      "duration_minutes": 9.2,
-      "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
-    },
-    {
-      "id": "cloudflare-g80h2zlfznd0",
-      "provider_id": "cloudflare",
-      "provider_name": "Cloudflare",
-      "title": "Cloudflare Dashboard issues in EU region",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T19:24:26.729Z",
-      "resolved_at": "2026-12-09T20:43:01.787Z",
-      "duration_minutes": 78.6,
-      "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
     }
   ]
 }
