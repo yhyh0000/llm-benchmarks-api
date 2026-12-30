@@ -1,17 +1,41 @@
 {
-  "update_time_bjt": "2026-12-30 22:52",
-  "count": 415,
+  "update_time_bjt": "2026-12-31 07:53",
+  "count": 417,
   "incidents": [
+    {
+      "id": "github-7tc25rmr251l",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Run start delays for Actions runners",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-30T20:05:27.813Z",
+      "resolved_at": "",
+      "duration_minutes": 227.8,
+      "url": "https://stspg.io/8nth7qgx66br"
+    },
+    {
+      "id": "cursor-ps_200b237c69c32d0c",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Elevated errors for Voice and Grok Build",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-30T17:53:21.000Z",
+      "resolved_at": "2026-12-30T19:19:02.000Z",
+      "duration_minutes": 85.7,
+      "url": "https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c"
+    },
     {
       "id": "github-2cybvqg9d47d",
       "provider_id": "github",
       "provider_name": "GitHub (Copilot)",
       "title": "Delays in Actions runner group updates",
       "impact": "minor",
-      "status": "investigating",
+      "status": "resolved",
       "created_at": "2026-12-30T12:13:09.578Z",
-      "resolved_at": "",
-      "duration_minutes": 159.2,
+      "resolved_at": "2026-12-30T16:21:37.389Z",
+      "duration_minutes": 248.5,
       "url": "https://stspg.io/hzv1n1cjyqfg"
     },
     {
@@ -419,7 +443,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 17726.5,
+      "duration_minutes": 18267.5,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {

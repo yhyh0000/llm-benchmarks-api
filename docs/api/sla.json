@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2026-12-30 22:52",
+  "update_time_bjt": "2026-12-31 07:53",
   "summary": {
     "total_providers": 11,
     "operational_count": 9,
     "degraded_count": 2,
-    "avg_sla_30d_pct": 96.711,
-    "total_archived_incidents": 415
+    "avg_sla_30d_pct": 96.811,
+    "total_archived_incidents": 417
   },
   "providers": [
     {
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 234,
+      "probe_ms": 238,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 25,
       "incidents_90d": 25,
@@ -220,14 +220,14 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 85,
+      "probe_ms": 230,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
-      "incidents_90d": 41,
+      "incidents_90d": 40,
       "downtime_min_30d": 951.5,
-      "downtime_min_90d": 9117.9,
+      "downtime_min_90d": 8930.1,
       "sla_30d_pct": 97.797,
-      "sla_90d_pct": 92.965,
+      "sla_90d_pct": 93.11,
       "daily_30d": [
         {
           "date": "2026-12-01",
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 162,
+      "probe_ms": 239,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -622,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 541,
+      "probe_ms": 590,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 273,
+      "probe_ms": 337,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 251,
+      "probe_ms": 256,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 305,
+      "probe_ms": 372,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1426,14 +1426,14 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 152,
+      "probe_ms": 259,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 14,
-      "incidents_90d": 51,
-      "downtime_min_30d": 1393.0,
-      "downtime_min_90d": 3473.1,
-      "sla_30d_pct": 96.775,
-      "sla_90d_pct": 97.32,
+      "incidents_90d": 52,
+      "downtime_min_30d": 758.7,
+      "downtime_min_90d": 3558.8,
+      "sla_30d_pct": 98.244,
+      "sla_90d_pct": 97.254,
       "daily_30d": [
         {
           "date": "2026-12-01",
@@ -1611,9 +1611,9 @@
         },
         {
           "date": "2026-12-30",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
+          "impact": "major",
+          "incidents": 1,
+          "downtime_min": 85.7
         }
       ]
     },
@@ -1633,26 +1633,26 @@
       ],
       "active_incidents": [
         {
-          "id": "github-2cybvqg9d47d",
+          "id": "github-7tc25rmr251l",
           "provider_id": "github",
           "provider_name": "GitHub (Copilot)",
-          "title": "Delays in Actions runner group updates",
+          "title": "Run start delays for Actions runners",
           "impact": "minor",
           "status": "investigating",
-          "created_at": "2026-12-30T12:13:09.578Z",
+          "created_at": "2026-12-30T20:05:27.813Z",
           "resolved_at": "",
-          "duration_minutes": 159.2,
-          "url": "https://stspg.io/hzv1n1cjyqfg"
+          "duration_minutes": 227.8,
+          "url": "https://stspg.io/8nth7qgx66br"
         }
       ],
-      "probe_ms": 25,
+      "probe_ms": 146,
       "badge_svg": "badges/sla-github.svg",
-      "incidents_30d": 18,
-      "incidents_90d": 51,
-      "downtime_min_30d": 795.8,
-      "downtime_min_90d": 2545.5,
-      "sla_30d_pct": 98.158,
-      "sla_90d_pct": 98.036,
+      "incidents_30d": 19,
+      "incidents_90d": 52,
+      "downtime_min_30d": 954.4,
+      "downtime_min_90d": 2704.0,
+      "sla_30d_pct": 97.791,
+      "sla_90d_pct": 97.914,
       "daily_30d": [
         {
           "date": "2026-12-01",
@@ -1831,8 +1831,8 @@
         {
           "date": "2026-12-30",
           "impact": "minor",
-          "incidents": 1,
-          "downtime_min": 159.2
+          "incidents": 2,
+          "downtime_min": 476.3
         }
       ]
     },
@@ -1936,11 +1936,11 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 17726.5,
+          "duration_minutes": 18267.5,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 478,
+      "probe_ms": 200,
       "badge_svg": "badges/sla-cloudflare.svg",
       "incidents_30d": 54,
       "incidents_90d": 54,
@@ -2141,7 +2141,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 177,
+      "probe_ms": 174,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 6,
       "incidents_90d": 15,
@@ -2335,15 +2335,39 @@
   ],
   "recent_incidents": [
     {
+      "id": "github-7tc25rmr251l",
+      "provider_id": "github",
+      "provider_name": "GitHub (Copilot)",
+      "title": "Run start delays for Actions runners",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-30T20:05:27.813Z",
+      "resolved_at": "",
+      "duration_minutes": 227.8,
+      "url": "https://stspg.io/8nth7qgx66br"
+    },
+    {
+      "id": "cursor-ps_200b237c69c32d0c",
+      "provider_id": "cursor",
+      "provider_name": "Cursor",
+      "title": "Elevated errors for Voice and Grok Build",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-30T17:53:21.000Z",
+      "resolved_at": "2026-12-30T19:19:02.000Z",
+      "duration_minutes": 85.7,
+      "url": "https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c"
+    },
+    {
       "id": "github-2cybvqg9d47d",
       "provider_id": "github",
       "provider_name": "GitHub (Copilot)",
       "title": "Delays in Actions runner group updates",
       "impact": "minor",
-      "status": "investigating",
+      "status": "resolved",
       "created_at": "2026-12-30T12:13:09.578Z",
-      "resolved_at": "",
-      "duration_minutes": 159.2,
+      "resolved_at": "2026-12-30T16:21:37.389Z",
+      "duration_minutes": 248.5,
       "url": "https://stspg.io/hzv1n1cjyqfg"
     },
     {
@@ -2751,7 +2775,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 17726.5,
+      "duration_minutes": 18267.5,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
@@ -3269,30 +3293,6 @@
       "resolved_at": "2026-12-10T10:40:41Z",
       "duration_minutes": 68.6,
       "url": "https://status.openai.com"
-    },
-    {
-      "id": "cloudflare-1nr1elmmgf2x",
-      "provider_id": "cloudflare",
-      "provider_name": "Cloudflare",
-      "title": "Temporary Audit logs ingestion issues",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T21:58:34.416Z",
-      "resolved_at": "2026-12-09T18:45:00.000Z",
-      "duration_minutes": null,
-      "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x"
-    },
-    {
-      "id": "cloudflare-snoxwzsrkfqo",
-      "provider_id": "cloudflare",
-      "provider_name": "Cloudflare",
-      "title": "Increased errors with Cloudflare Workers and Pages Uploads",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-09T21:13:19.268Z",
-      "resolved_at": "2026-12-09T21:29:43.041Z",
-      "duration_minutes": 16.4,
-      "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
     }
   ]
 }
