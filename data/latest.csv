@@ -1,274 +1,274 @@
 ﻿date,key,name,provider,open_weights,composite_score,value_score,is_pareto_optimal,is_pareto_open,benchmark_count,livebench,swebench_verified,swebench_lite,aider_polyglot,evalplus,input_per_1m_usd,output_per_1m_usd,blended_per_1m_usd,blended_per_1m_cny,context_length,openrouter_id
-2026-12-29,gpt-5.5,GPT 5.5,openai,False,80.53,39.11,True,False,1,80.53,,,,,5.0,30.0,11.25,81.562,1050000,openai/gpt-5.5
-2026-12-29,claude-fable-5,Claude Fable 5,anthropic,False,80.13,34.76,False,False,1,80.13,,,,,10.0,50.0,20.0,145.0,1000000,anthropic/claude-fable-5
-2026-12-29,claude-opus-4.8,Claude Opus 4.8,anthropic,False,79.81,39.73,True,False,1,79.81,,,,,5.0,25.0,10.0,72.5,1000000,anthropic/claude-opus-4.8
-2026-12-29,gpt-5.4,GPT 5.4,openai,False,78.8,44.64,True,False,1,78.8,,,,,2.5,15.0,5.625,40.781,1050000,openai/gpt-5.4
-2026-12-29,doubao-seed-code,Doubao Seed Code,bytedance,False,78.8,,False,False,1,,78.8,,,,,,,,,
-2026-12-29,gemini-3.1-pro,Gemini 3.1 Pro,google,False,78.15,46.74,True,False,1,78.15,,,,,2.0,12.0,4.5,32.625,1048576,google/gemini-3.1-pro-preview
-2026-12-29,gemini-3-pro,Gemini 3 Pro,google,False,77.4,46.29,False,False,1,,77.4,,,,2.0,12.0,4.5,32.625,131072,google/gemini-3-pro-image
-2026-12-29,claude-opus-4.7,Claude Opus 4.7,anthropic,False,77.04,38.36,False,False,1,77.04,,,,,5.0,25.0,10.0,72.5,1000000,anthropic/claude-opus-4.7
-2026-12-29,o3-pro,o3 Pro,openai,False,76.41,,False,False,1,,,,84.9,,,,,,,
-2026-12-29,gpt-5,GPT 5,openai,False,76.4,48.95,True,False,2,,74.4,,88.0,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5
-2026-12-29,claude-opus-4.5,Claude Opus 4.5,anthropic,False,75.86,37.77,False,False,2,72.94,79.2,,,,5.0,25.0,10.0,72.5,200000,anthropic/claude-opus-4.5
-2026-12-29,claude-sonnet-5,Claude Sonnet 5,anthropic,False,75.51,46.52,False,False,1,75.51,,,,,2.0,10.0,4.0,29.0,1000000,anthropic/claude-sonnet-5
-2026-12-29,gemini-3.5-flash,Gemini 3.5 Flash,google,False,75.44,48.57,True,False,1,75.44,,,,,1.5,9.0,3.375,24.469,1048576,google/gemini-3.5-flash
-2026-12-29,claude-opus-4.6,Claude Opus 4.6,anthropic,False,75.35,37.51,False,False,2,75.13,75.6,,,,5.0,25.0,10.0,72.5,1000000,anthropic/claude-opus-4.6
-2026-12-29,gpt-5.1-codex-max,GPT 5.1 Codex Max,openai,False,74.36,47.64,False,False,1,74.36,,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5.1-codex-max
-2026-12-29,gemini-3-flash,Gemini 3 Flash,google,False,74.33,66.24,True,False,2,73.05,75.8,,,,0.5,3.0,1.125,8.156,1048576,google/gemini-3-flash-preview
-2026-12-29,qwen3.7-max,Qwen3.7 Max,qwen,True,74.1,53.6,False,True,1,74.1,,,,,1.475,4.425,2.2125,16.041,1000000,qwen/qwen3.7-max
-2026-12-29,gpt-5.2,GPT 5.2,openai,False,74.07,43.57,False,False,2,75.19,72.8,,,,1.75,14.0,4.8125,34.891,128000,openai/gpt-5.2-chat
-2026-12-29,gemini-3-pro-preview-11-2025,Gemini 3 Pro Preview 11 2025,google,False,73.55,,False,False,1,73.55,,,,,,,,,,
-2026-12-29,gpt-5.2-codex,GPT 5.2 Codex,openai,False,73.46,43.21,False,False,2,74.03,72.8,,,,1.75,14.0,4.8125,34.891,400000,openai/gpt-5.2-codex
-2026-12-29,claude-sonnet-4.6,Claude Sonnet 4.6,anthropic,False,73.41,40.96,False,False,1,73.41,,,,,3.0,15.0,6.0,43.5,1000000,anthropic/claude-sonnet-4.6
-2026-12-29,glm-5.2,GLM 5.2,zhipu,True,73.38,66.48,True,True,1,73.38,,,,,0.62,2.42,1.07,7.758,1048576,z-ai/glm-5.2
-2026-12-29,gpt-5.3-codex,GPT 5.3 Codex,openai,False,73.18,43.05,False,False,1,73.18,,,,,1.75,14.0,4.8125,34.891,400000,openai/gpt-5.3-codex
-2026-12-29,deepseek-v4-pro,DeepSeek V4 Pro,deepseek,True,72.55,66.26,True,True,1,72.55,,,,,0.89,1.5069,1.0442,7.57,1048576,deepseek/deepseek-v4-pro
-2026-12-29,grok-4,Grok 4,x-ai,False,71.64,,False,False,1,,,,79.6,,,,,,,
-2026-12-29,gpt-5-pro,GPT 5 Pro,openai,False,71.29,45.68,False,False,1,71.29,,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5
-2026-12-29,claude-sonnet-4.5,Claude Sonnet 4.5,anthropic,False,71.13,39.68,False,False,2,67.91,74.8,,,,3.0,15.0,6.0,43.5,1000000,anthropic/claude-sonnet-4.5
-2026-12-29,kimi-k2.6,Kimi K2.6,moonshot,True,70.9,59.7,False,False,1,70.9,,,,,0.65,3.41,1.34,9.715,262144,moonshotai/kimi-k2.6
-2026-12-29,gpt-5.4-nano,GPT 5.4 Nano,openai,False,70.85,86.28,True,False,1,70.85,,,,,0.2,1.25,0.4625,3.353,400000,openai/gpt-5.4-nano
-2026-12-29,glm-5.1,GLM 5.1,zhipu,True,70.62,46.87,False,False,1,70.62,,,,,1.95,6.2,3.0125,21.841,204800,z-ai/glm-5.1
-2026-12-29,glm-5,GLM 5,zhipu,True,70.61,67.05,False,True,2,68.7,72.8,,,,0.6,1.92,0.93,6.743,204800,z-ai/glm-5
-2026-12-29,undisclosed,Undisclosed,other,False,70.6,,False,False,1,,70.6,55.0,,,,,,,,
-2026-12-29,kimi-k2.5,Kimi K2.5,moonshot,True,69.93,61.01,False,False,2,69.16,70.8,,,,0.6,3.0,1.2,8.7,262144,moonshotai/kimi-k2.5
-2026-12-29,claude-opus-4,Claude Opus 4,anthropic,False,69.7,,False,False,2,,73.2,,72.0,,,,,,,
-2026-12-29,qwen3-coder-480b-a35b,Qwen3 Coder 480B A35b,qwen,True,69.6,,False,False,1,,69.6,,,,,,,,,
-2026-12-29,gpt-5.1,GPT 5.1,openai,False,69.53,44.55,False,False,2,72.61,66.0,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5.1
-2026-12-29,qwen3.6-plus,Qwen3.6 Plus,qwen,True,68.99,71.19,False,True,1,68.99,,,,,0.325,1.95,0.7312,5.301,1000000,qwen/qwen3.6-plus
-2026-12-29,grok-4.20-beta-0309-reasoning,Grok 4.20 Beta 0309 Reasoning,x-ai,False,68.99,,False,False,1,68.99,,,,,,,,,,
-2026-12-29,kimi-k2.7-code,Kimi K2.7 Code,moonshot,True,68.76,57.8,False,False,1,68.76,,,,,0.63,3.5,1.3475,9.769,262144,moonshotai/kimi-k2.7-code
-2026-12-29,grok-build-0.1,Grok Build 0.1,x-ai,False,68.61,,False,False,1,68.61,,,,,,,,,,
-2026-12-29,gpt-5.1-codex,GPT 5.1 Codex,openai,False,67.77,43.42,False,False,2,69.31,66.0,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5.1-codex
-2026-12-29,minimax-m3,MiniMax M3,minimax,True,67.53,78.49,False,True,1,67.53,,,,,0.3,1.2,0.525,3.806,1048576,minimax/minimax-m3
-2026-12-29,minimax-m2.5,MiniMax M2.5,minimax,True,67.52,78.48,False,False,2,60.27,75.8,,,,0.3,1.2,0.525,3.806,65536,minimax/minimax-m2.5
-2026-12-29,gpt-5.4-mini,GPT 5.4 Mini,openai,False,66.6,52.2,False,False,1,66.6,,,,,0.75,4.5,1.6875,12.234,400000,openai/gpt-5.4-mini
-2026-12-29,deepseek-v3.2,DeepSeek V3.2,deepseek,True,66.45,96.28,True,True,3,63.13,70.0,,74.2,,0.26,0.38,0.29,2.103,163840,deepseek/deepseek-v3.2
-2026-12-29,deepseek-v4-flash,DeepSeek V4 Flash,deepseek,True,66.05,133.47,True,True,1,66.05,,,,,0.09,0.18,0.1125,0.816,1048576,deepseek/deepseek-v4-flash
-2026-12-29,minimax-m2.7,MiniMax M2.7,minimax,True,65.0,62.42,False,False,1,65.0,,,,,0.6,1.8,0.9,6.525,196608,minimax/minimax-m2.7
-2026-12-29,claude-sonnet-4,Claude Sonnet 4,anthropic,False,64.9,,False,False,3,60.56,76.8,60.33,61.3,,,,,,,
-2026-12-29,o4-mini,o4 Mini,openai,False,64.68,,False,False,2,,64.6,,72.0,,,,,,,
-2026-12-29,o3,o3,openai,False,64.55,,False,False,2,,58.4,,81.3,,,,,,,
-2026-12-29,deepseek-r1,DeepSeek R1,deepseek,True,64.26,,False,False,1,,,,71.4,,,,,,,
-2026-12-29,glm-4.5,GLM 4.5,zhipu,True,64.2,80.67,False,False,1,,64.2,,,,0.2,1.1,0.425,3.081,131072,z-ai/glm-4.5-air
-2026-12-29,qwen3.6-27b,Qwen3.6 27B,qwen,True,64.18,56.98,False,False,1,64.18,,,,,0.45,3.2,1.1375,8.247,262144,qwen/qwen3.6-27b
-2026-12-29,claude-haiku-4.5,Claude Haiku 4.5,anthropic,False,63.63,47.4,False,False,2,61.04,66.6,,,,1.0,5.0,2.0,14.5,200000,anthropic/claude-haiku-4.5
-2026-12-29,gpt-5-mini,GPT 5 Mini,openai,False,63.43,66.9,False,False,2,66.6,59.8,,,,0.25,2.0,0.6875,4.984,400000,openai/gpt-5-mini
-2026-12-29,grok-4.3,Grok 4.3,x-ai,False,63.27,50.77,False,False,1,63.27,,,,,1.25,2.5,1.5625,11.328,1000000,x-ai/grok-4.3
-2026-12-29,kimi-k2,Kimi K2,moonshot,True,63.13,,False,False,3,62.28,71.2,,59.1,,,,,,,
-2026-12-29,claude-sonnet-3.7,Claude Sonnet 3.7,anthropic,False,63.07,,False,False,2,,66.4,48.0,64.9,,,,,,,
-2026-12-29,gemini-2.5-pro,Gemini 2.5 Pro,google,False,62.43,,False,False,2,,53.6,,83.1,,,,,,,
-2026-12-29,review-heavy,Review Heavy,anthropic,False,62.4,,False,False,1,,62.4,,,,,,,,,
-2026-12-29,gemma-4-31b,Gemma 4 31B,google,True,62.38,142.66,True,True,1,62.38,,,,,0.063,0.106,0.0737,0.534,262144,google/gemma-4-31b-it
-2026-12-29,swe-search,Swe Search,anthropic,False,62.2,,False,False,1,,62.2,,,,,,,,,
-2026-12-29,gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,google,False,62.11,70.4,False,False,1,62.11,,,,,0.25,1.5,0.5625,4.078,1048576,google/gemini-3.1-flash-lite
-2026-12-29,grok-4-0709,Grok 4 0709,x-ai,False,61.76,,False,False,1,61.76,,,,,,,,,,
-2026-12-29,claude-opus-4.1,Claude Opus 4.1,anthropic,False,61.36,24.74,False,False,1,61.36,,,,,15.0,75.0,30.0,217.5,200000,anthropic/claude-opus-4.1
-2026-12-29,minimax-m2,MiniMax M2,minimax,True,61.0,,False,False,1,,61.0,,,,,,,,,
-2026-12-29,glm-4.6,GLM 4.6,zhipu,True,60.98,59.12,False,False,2,54.67,68.2,,,,0.5,2.0,0.875,6.344,202752,z-ai/glm-4.6
-2026-12-29,4x-scaled,4x Scaled,other,False,60.8,,False,False,1,,60.8,,,,,,,,,
-2026-12-29,gpt-5.1-codex-mini,GPT 5.1 Codex Mini,openai,False,60.78,64.1,False,False,1,60.78,,,,,0.25,2.0,0.6875,4.984,400000,openai/gpt-5.1-codex-mini
-2026-12-29,qwen3.6-flash,Qwen3.6 Flash,qwen,True,60.52,76.25,False,False,1,60.52,,,,,0.1875,1.125,0.4219,3.059,1000000,qwen/qwen3.6-flash
-2026-12-29,qwen3-coder-30b-a3b,Qwen3 Coder 30B A3b,qwen,True,60.4,118.77,False,False,1,,60.4,49.67,,,0.07,0.28,0.1225,0.888,262144,qwen/qwen3-coder-30b-a3b-instruct
-2026-12-29,o1,o1,openai,False,60.35,,False,False,3,,64.6,,61.7,84.6,,,,,,
-2026-12-29,grok-4.1-fast-reasoning,Grok 4.1 Fast Reasoning,x-ai,False,60.1,,False,False,1,60.1,,,,,,,,,,
-2026-12-29,deepseek-v3.2-reasoner,DeepSeek V3.2 Reasoner,deepseek,True,60.0,86.93,False,False,1,,60.0,,,,0.26,0.38,0.29,2.103,163840,deepseek/deepseek-v3.2
-2026-12-29,claude-sonnet-3.5,Claude Sonnet 3.5,anthropic,False,59.85,,False,False,3,,63.4,51.33,64.0,78.0,,,,,,
-2026-12-29,gpt-5.3-instant,GPT 5.3 Instant,openai,False,59.83,,False,False,1,59.83,,,,,,,,,,
-2026-12-29,gpt-4-turbo,GPT 4 Turbo,openai,False,58.89,,False,False,1,,,,,86.6,,,,,,
-2026-12-29,tts,Tts,qwen,True,58.8,,False,False,1,,58.8,,,,,,,,,
-2026-12-29,mimo-v2-pro,Mimo V2 Pro,other,False,58.35,,False,False,1,58.35,,,,,,,,,,
-2026-12-29,gemini-2.5-pro-highthinking,Gemini 2.5 Pro Highthinking,google,False,57.46,,False,False,1,57.46,,,,,,,,,,
-2026-12-29,glm-4.7,GLM 4.7,zhipu,True,57.31,58.96,False,False,1,57.31,,,,,0.4,1.75,0.7375,5.347,202752,z-ai/glm-4.7
-2026-12-29,devstral-small,Devstral Small,mistral,True,56.4,,False,False,1,,56.4,,,,,,,,,
-2026-12-29,a35b,A35b,qwen,True,55.4,,False,False,1,,55.4,,,,,,,,,
-2026-12-29,devstral,Devstral,mistral,True,53.8,,False,False,1,,53.8,,,,,,,,,
-2026-12-29,qwen3-235b-a22b-diff-no-think-alibaba-api,Qwen3 235B A22b Diff No Think Alibaba Api,qwen,True,53.64,,False,False,1,,,,59.6,,,,,,,
-2026-12-29,frogboss-32b-2510,Frogboss 32B 2510,other,False,53.6,,False,False,1,,53.6,,,,,,,,,
-2026-12-29,deepseek-v2.5,DeepSeek V2.5,deepseek,True,53.58,,False,False,1,,,,,78.8,,,,,,
-2026-12-29,deepseek-coder-v2,DeepSeek Coder V2,deepseek,True,53.52,,False,False,1,,,,,78.7,,,,,,
-2026-12-29,codeact-v2.1,Codeact V2.1,anthropic,False,53.0,,False,False,1,,53.0,41.67,,,,,,,,
-2026-12-29,qwen3-235b-a22b-2507,Qwen3 235B A22b 2507,qwen,True,52.9,87.08,False,False,1,52.9,,,,,0.09,0.55,0.205,1.486,262144,qwen/qwen3-235b-a22b-2507
-2026-12-29,gpt-4.1,GPT 4.1,openai,False,52.41,33.42,False,False,2,,39.58,,78.2,,2.0,8.0,3.5,25.375,1047576,openai/gpt-4.1
-2026-12-29,gemini-1.5-pro-002,Gemini 1.5 Pro 002,google,False,52.33,,False,False,1,,,,,76.95,,,,,,
-2026-12-29,gemini-2.5-flash-preview-09-2025-highthinking,Gemini 2.5 Flash Preview 09 2025 Highthinking,google,False,52.26,,False,False,1,52.26,,,,,,,,,,
-2026-12-29,claude-opus-4.1-base,Claude Opus 4.1 Base,anthropic,False,52.05,20.99,False,False,1,52.05,,,,,15.0,75.0,30.0,217.5,200000,anthropic/claude-opus-4.1
-2026-12-29,qwen3-next-80b-a3b,Qwen3 Next 80B A3b,qwen,True,50.95,69.38,False,False,1,50.95,,,,,0.09,1.1,0.3425,2.483,262144,qwen/qwen3-next-80b-a3b-instruct
-2026-12-29,nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55b,nvidia,True,50.71,58.94,False,False,1,50.71,,,,,0.3,1.2,0.525,3.806,262144,nvidia/nemotron-3-ultra-550b-a55b
-2026-12-29,opencoder-8b,Opencoder 8B,other,True,50.59,,False,False,1,,,,,74.4,,,,,,
-2026-12-29,codeqwen1.5-7b,Codeqwen1.5 7B,qwen,True,50.22,,False,False,1,,,,,73.85,,,,,,
-2026-12-29,wizardcoder-33b-v1.1,Wizardcoder 33B V1.1,other,False,49.78,,False,False,1,,,,,73.2,,,,,,
-2026-12-29,grok,Grok,x-ai,False,49.67,,False,False,1,,,,,73.05,,,,,,
-2026-12-29,deepseek-coder-33b,DeepSeek Coder 33B,deepseek,True,49.33,,False,False,1,,,,,72.55,,,,,,
-2026-12-29,quasar-alpha,Quasar Alpha,other,False,49.23,,False,False,1,,,,54.7,,,,,,,
-2026-12-29,glm-5v-turbo,GLM 5v Turbo,zhipu,True,48.78,36.89,False,False,1,48.78,,,,,1.2,4.0,1.9,13.775,202752,z-ai/glm-5v-turbo
-2026-12-29,gemini-1.5-flash-002,Gemini 1.5 Flash 002,google,False,48.65,,False,False,1,,,,,71.55,,,,,,
-2026-12-29,opencodeinterpreter-ds-33b,Opencodeinterpreter Ds 33B,other,False,48.38,,False,False,1,,,,,71.15,,,,,,
-2026-12-29,claude-sonnet-4-base,Claude Sonnet 4 Base,anthropic,False,48.37,,False,False,1,48.37,,,,,,,,,,
-2026-12-29,artigenz-coder-ds-6.7b,Artigenz Coder Ds 6.7b,other,False,48.35,,False,False,1,,,,,71.1,,,,,,
-2026-12-29,qwen3-235b-a22b-instruct-2507,Qwen3 235B A22b Instruct 2507,qwen,True,48.01,,False,False,1,48.01,,,,,,,,,,
-2026-12-29,grok-3,Grok 3,x-ai,False,47.97,,False,False,1,,,,53.3,,,,,,,
-2026-12-29,llama3-70b,Llama3 70B,meta,True,47.94,,False,False,1,,,,,70.5,,,,,,
-2026-12-29,gpt-3.5-turbo,GPT 3.5 Turbo,openai,False,47.74,,False,False,1,,,,,70.2,,,,,,
-2026-12-29,magicoder-s-ds-6.7b,Magicoder S Ds 6.7b,other,False,47.7,,False,False,1,,,,,70.15,,,,,,
-2026-12-29,optimus-alpha,Optimus Alpha,other,False,47.61,,False,False,1,,,,52.9,,,,,,,
-2026-12-29,o3-mini,o3 Mini,openai,False,47.38,,False,False,2,,42.4,32.33,60.4,,,,,,,
-2026-12-29,opencodeinterpreter-ds-6.7b,Opencodeinterpreter Ds 6.7b,other,False,47.06,,False,False,1,,,,,69.2,,,,,,
-2026-12-29,gpt-5.2-nothinking,GPT 5.2 Nothinking,openai,False,46.91,,False,False,1,46.91,,,,,,,,,,
-2026-12-29,gemini-2.5-flash-highthinking,Gemini 2.5 Flash Highthinking,google,False,46.89,,False,False,1,46.89,,,,,,,,,,
-2026-12-29,claude-haiku-3,Claude Haiku 3,anthropic,False,46.82,,False,False,1,,,,,68.85,,,,,,
-2026-12-29,devstral-small-2505,Devstral Small 2505,mistral,True,46.8,,False,False,1,,46.8,,,,,,,,,
-2026-12-29,deepseek-coder-6.7b,DeepSeek Coder 6.7b,deepseek,True,46.55,,False,False,1,,,,,68.45,,,,,,
-2026-12-29,mixtral-8x22b-instruct-v0.1,Mixtral 8x22b Instruct V0.1,mistral,True,46.34,,False,False,1,,,,,68.15,,,,,,
-2026-12-29,starchat2-15b-v0.1,Starchat2 15B V0.1,other,False,46.21,,False,False,1,,,,,67.95,,,,,,
-2026-12-29,codestral-22b-v0.1,Codestral 22B V0.1,mistral,True,46.14,,False,False,1,,,,,67.85,,,,,,
-2026-12-29,co-patcher,Co Patcher,other,True,46.0,,False,False,1,,46.0,,,,,,,,,
-2026-12-29,code-millenials-34b,Code Millenials 34B,other,False,46.0,,False,False,1,,,,,67.65,,,,,,
-2026-12-29,xwincoder-34b,Xwincoder 34B,other,False,45.66,,False,False,1,,,,,67.15,,,,,,
-2026-12-29,phind-codellama-34b-v2,Phind Codellama 34B V2,meta,True,45.63,,False,False,1,,,,,67.1,,,,,,
-2026-12-29,deepseek-coder-7b-instruct-v1.5,DeepSeek Coder 7B Instruct V1.5,deepseek,True,45.39,,False,False,1,,,,,66.75,,,,,,
-2026-12-29,speechless-codellama-34b-v2.0,Speechless Codellama 34B V2.0,meta,True,45.36,,False,False,1,,,,,66.7,,,,,,
-2026-12-29,claude-sonnet-3,Claude Sonnet 3,anthropic,False,45.32,,False,False,1,,,,,66.65,,,,,,
-2026-12-29,wavecoder-ultra-6.7b,Wavecoder Ultra 6.7b,other,False,45.22,,False,False,1,,,,,66.5,,,,,,
-2026-12-29,whiterabbitneo-33b-v1,Whiterabbitneo 33B V1,other,False,45.15,,False,False,1,,,,,66.4,,,,,,
-2026-12-29,frogmini-14b-2510,Frogmini 14B 2510,other,False,45.0,,False,False,1,,45.0,,,,,,,,,
-2026-12-29,deepseek-v3,DeepSeek V3,deepseek,True,44.99,,False,False,3,,,36.67,55.1,79.8,,,,,,
-2026-12-29,codellama-70b,Codellama 70B,meta,True,44.81,,False,False,1,,,,,65.9,,,,,,
-2026-12-29,grok-3-mini,Grok 3 Mini,x-ai,False,44.37,,False,False,1,,,,49.3,,,,,,,
-2026-12-29,speechless-coder-ds-6.7b,Speechless Coder Ds 6.7b,other,False,44.3,,False,False,1,,,,,65.15,,,,,,
-2026-12-29,grok-code-fast-1-0825,Grok Code Fast 1 0825,x-ai,False,43.65,,False,False,1,43.65,,,,,,,,,,
-2026-12-29,magicoder-s-cl-7b,Magicoder S Cl 7B,other,False,43.45,,False,False,1,,,,,63.9,,,,,,
-2026-12-29,wizardcoder-python-34b-v1.0,Wizardcoder Python 34B V1.0,other,False,43.45,,False,False,1,,,,,63.9,,,,,,
-2026-12-29,mixed-models,Mixed Models,other,False,43.0,,False,False,1,,,43.0,,,,,,,,
-2026-12-29,dbrx,Dbrx,other,False,42.81,,False,False,1,,,,,62.95,,,,,,
-2026-12-29,starcoder2-15b-instruct-v0.1,Starcoder2 15B Instruct V0.1,other,True,42.67,,False,False,1,,,,,62.75,,,,,,
-2026-12-29,speechless-starcoder2-15b,Speechless Starcoder2 15B,other,True,42.57,,False,False,1,,,,,62.6,,,,,,
-2026-12-29,amazon.nova-premier-v1,Amazon.nova Premier V1,amazon,False,42.4,,False,False,1,,42.4,,,,,,,,,
-2026-12-29,gpt-5-nano,GPT 5 Nano,openai,False,42.28,80.03,False,False,2,48.83,34.8,,,,0.05,0.4,0.1375,0.997,400000,openai/gpt-5-nano
-2026-12-29,deepswe,Deepswe,other,True,42.2,,False,False,1,,42.2,,,,,,,,,
-2026-12-29,deepseek-v3-0324,DeepSeek V3 0324,deepseek,True,42.0,52.21,False,False,1,,42.0,,,,0.25,1.0,0.4375,3.172,163840,deepseek/deepseek-chat-v3-0324
-2026-12-29,openchat-3.5-7b-0106,Openchat 3.5 7B 0106,other,False,41.55,,False,False,1,,,,,61.1,,,,,,
-2026-12-29,gemini-2.5-flash-lite-highthinking,Gemini 2.5 Flash Lite Highthinking,google,False,41.51,,False,False,1,41.51,,,,,,,,,,
-2026-12-29,gemini-pro-1.5,Gemini Pro 1.5,google,False,41.48,,False,False,1,,,,,61.0,,,,,,
-2026-12-29,gemini-2.5-flash-lite-preview-09-2025-highthinking,Gemini 2.5 Flash Lite Preview 09 2025 Highthinking,google,False,41.47,,False,False,1,41.47,,,,,,,,,,
-2026-12-29,mistral-large,Mistral Large,mistral,True,41.38,,False,False,1,,,,,60.85,,,,,,
-2026-12-29,llama3-swe-rl-70b,Llama3 Swe Rl 70B,meta,False,41.2,,False,False,1,,41.2,,,,,,,,,
-2026-12-29,qwen1.5-72b,Qwen1.5 72B,qwen,True,41.04,,False,False,1,,,,,60.35,,,,,,
-2026-12-29,command-r,Command R,cohere,True,40.87,,False,False,1,,,,,60.1,,,,,,
-2026-12-29,chatgpt-4o,Chatgpt 4o,openai,False,40.77,,False,False,1,,,,45.3,,,,,,,
-2026-12-29,code-290k-6.7b,Code 290k 6.7b,other,False,40.6,,False,False,1,,,,,59.7,,,,,,
-2026-12-29,gpt-4.5,GPT 4.5,openai,False,40.41,,False,False,1,,,,44.9,,,,,,,
-2026-12-29,llama3.1-8b,Llama3.1 8B,meta,True,40.26,,False,False,1,,,,,59.2,,,,,,
-2026-12-29,swe-agent-lm-32b,Swe Agent Lm 32B,qwen,True,40.2,,False,False,1,,40.2,,,,,,,,,
-2026-12-29,qwen3-32b,Qwen3 32B,qwen,True,40.12,77.37,False,False,2,42.7,,,40.0,,0.08,0.28,0.13,0.943,131072,qwen/qwen3-32b
-2026-12-29,gemini-pro-1.0,Gemini Pro 1.0,google,False,39.75,,False,False,1,,,,,58.45,,,,,,
-2026-12-29,gpt-5.1-nothinking,GPT 5.1 Nothinking,openai,False,39.69,,False,False,1,39.69,,,,,,,,,,
-2026-12-29,dolphin-2.6-mixtral-8x7b,Dolphin 2.6 Mixtral 8x7b,mistral,True,39.54,,False,False,1,,,,,58.15,,,,,,
-2026-12-29,deepseek-coder-1.3b,DeepSeek Coder 1.3b,deepseek,True,39.17,,False,False,1,,,,,57.6,,,,,,
-2026-12-29,glm-4.6v,GLM 4.6v,zhipu,True,38.87,47.82,False,False,1,38.87,,,,,0.3,0.9,0.45,3.263,131072,z-ai/glm-4.6v
-2026-12-29,qwen3-30b-a3b,Qwen3 30B A3b,qwen,True,38.85,62.86,False,False,1,38.85,,,,,0.12,0.5,0.215,1.559,40960,qwen/qwen3-30b-a3b
-2026-12-29,devstral-2512,Devstral 2512,mistral,True,38.83,,False,False,1,38.83,,,,,,,,,,
-2026-12-29,gemini-2.0-flash,Gemini 2.0 Flash,google,False,38.78,,False,False,2,,52.2,,22.2,,,,,,,
-2026-12-29,phi-3-mini-4k,Phi 3 Mini 4k,microsoft,True,38.52,,False,False,1,,,,,56.65,,,,,,
-2026-12-29,devstral-small-2507,Devstral Small 2507,mistral,True,38.0,,False,False,1,,38.0,,,,,,,,,
-2026-12-29,llama3-8b,Llama3 8B,meta,True,37.91,,False,False,1,,,,,55.75,,,,,,
-2026-12-29,grok-4.20-beta-0309-non-reasoning,Grok 4.20 Beta 0309 Non Reasoning,x-ai,False,37.85,,False,False,1,37.85,,,,,,,,,,
-2026-12-29,o1-mini,o1 Mini,openai,False,37.45,,False,False,2,,,,32.9,83.9,,,,,,
-2026-12-29,gemini-2.5-flash,Gemini 2.5 Flash,google,False,37.42,65.19,False,False,2,,28.73,,55.1,,0.1,0.4,0.175,1.269,1048576,google/gemini-2.5-flash-lite
-2026-12-29,gpt-oss-120b,GPT OSS 120B,openai,True,37.05,66.96,False,False,3,46.35,26.0,,41.8,,0.09,0.36,0.1575,1.142,131072,openai/gpt-oss-120b
-2026-12-29,codegemma-7b,Codegemma 7B,google,True,36.96,,False,False,1,,,,,54.35,,,,,,
-2026-12-29,speechless-starcoder2-7b,Speechless Starcoder2 7B,other,True,36.75,,False,False,1,,,,,54.05,,,,,,
-2026-12-29,elephant-alpha,Elephant Alpha,other,False,35.9,,False,False,1,35.9,,,,,,,,,,
-2026-12-29,code-13b,Code 13B,other,False,35.63,,False,False,1,,,,,52.4,,,,,,
-2026-12-29,wizardcoder-15b-v1.0,Wizardcoder 15B V1.0,other,False,35.63,,False,False,1,,,,,52.4,,,,,,
-2026-12-29,gpt-4o,GPT 4o,openai,False,34.57,20.82,False,False,3,,38.8,38.0,23.1,79.7,2.5,10.0,4.375,31.719,128000,openai/gpt-4o-2024-11-20
-2026-12-29,claude-instant-1,Claude Instant 1,anthropic,False,34.41,,False,False,1,,,,,50.6,,,,,,
-2026-12-29,speechless-coding-7b-16k-tora,Speechless Coding 7B 16k Tora,other,False,34.41,,False,False,1,,,,,50.6,,,,,,
-2026-12-29,gemini-exp-1206,Gemini Exp 1206,google,False,34.38,,False,False,1,,,,38.2,,,,,,,
-2026-12-29,claude-haiku-3.5,Claude Haiku 3.5,anthropic,False,34.18,,False,False,2,,40.6,,28.0,,,,,,,
-2026-12-29,codellama-34b,Codellama 34B,meta,True,34.07,,False,False,1,,,,,50.1,,,,,,
-2026-12-29,phi-2-2.7b,Phi 2 2.7b,microsoft,True,33.76,,False,False,1,,,,,49.65,,,,,,
-2026-12-29,code-33b,Code 33B,other,False,33.59,,False,False,1,,,,,49.4,,,,,,
-2026-12-29,deepseek-coder-6.7b-base,DeepSeek Coder 6.7b Base,deepseek,True,33.42,,False,False,1,,,,,49.15,,,,,,
-2026-12-29,qwen2.5-7b,Qwen2.5 7B,qwen,True,32.8,,False,False,1,,32.8,24.67,,,,,,,,
-2026-12-29,qwen2.5-coder-32b,Qwen2.5 Coder 32B,qwen,True,32.25,33.06,False,False,3,,38.0,,16.4,82.1,0.66,1.0,0.745,5.401,32768,qwen/qwen-2.5-coder-32b-instruct
-2026-12-29,openhermes-2.5-code-290k-13b,Openhermes 2.5 Code 290k 13B,other,False,32.16,,False,False,1,,,,,47.3,,,,,,
-2026-12-29,wizardcoder-python-7b-v1.0,Wizardcoder Python 7B V1.0,other,False,32.16,,False,False,1,,,,,47.3,,,,,,
-2026-12-29,gemini-2.0-pro,Gemini 2.0 Pro,google,False,32.04,,False,False,1,,,,35.6,,,,,,,
-2026-12-29,nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12b,nvidia,True,32.02,58.04,False,False,1,32.02,,,,,0.075,0.4,0.1562,1.132,262144,nvidia/nemotron-3-super-120b-a12b
-2026-12-29,grok-4.1-fast-non-reasoning,Grok 4.1 Fast Non Reasoning,x-ai,False,31.62,,False,False,1,31.62,,,,,,,,,,
-2026-12-29,codellama-13b,Codellama 13B,meta,True,30.94,,False,False,1,,,,,45.5,,,,,,
-2026-12-29,speechless-code-mistral-7b-v1.0,Speechless Code Mistral 7B V1.0,mistral,True,30.67,,False,False,1,,,,,45.1,,,,,,
-2026-12-29,arcee-trinity-large,Arcee Trinity Large,other,False,30.42,,False,False,1,30.42,,,,,,,,,,
-2026-12-29,mixtral-8x7b-instruct-v0.1,Mixtral 8x7b Instruct V0.1,mistral,True,30.36,,False,False,1,,,,,44.65,,,,,,
-2026-12-29,o3-mini-1.0,o3 Mini 1.0,openai,False,30.33,,False,False,1,,,30.33,,,,,,,,
-2026-12-29,deepseek-coder-33b-base,DeepSeek Coder 33B Base,deepseek,True,30.26,,False,False,1,,,,,44.5,,,,,,
-2026-12-29,mistralhermes-codepro-7b-v1,Mistralhermes Codepro 7B V1,mistral,True,30.09,,False,False,1,,,,,44.25,,,,,,
-2026-12-29,gpt-4,GPT 4,openai,False,29.41,,False,False,2,,22.4,39.67,,79.3,,,,,,
-2026-12-29,lingma-swe-gpt-72b,Lingma Swe GPT 72B,openai,False,28.8,,False,False,1,,28.8,,,,,,,,,
-2026-12-29,mistral-codealpaca-7b,Mistral Codealpaca 7B,mistral,True,28.63,,False,False,1,,,,,42.1,,,,,,
-2026-12-29,codellama-7b,Codellama 7B,meta,True,27.95,,False,False,1,,,,,41.1,,,,,,
-2026-12-29,llama3-8b-base,Llama3 8B Base,meta,True,27.51,,False,False,1,,,,,40.45,,,,,,
-2026-12-29,gemma-1.1-7b,Gemma 1.1 7B,google,True,27.34,,False,False,1,,,,,40.2,,,,,,
-2026-12-29,codeact-v1.8,Codeact V1.8,anthropic,False,26.67,,False,False,1,,,26.67,,,,,,,,
-2026-12-29,gpt-4o-claude-3-opus,GPT 4o Claude 3 Opus,anthropic,False,26.33,,False,False,1,,,26.33,,,,,,,,
-2026-12-29,gpt-4.1-mini,GPT 4.1 Mini,openai,False,26.12,27.37,False,False,2,,23.94,,32.4,,0.4,1.6,0.7,5.075,1047576,openai/gpt-4.1-mini
-2026-12-29,starcoder2-15b,Starcoder2 15B,other,True,25.7,,False,False,1,,,,,37.8,,,,,,
-2026-12-29,starcoder-15b,Starcoder 15B,other,True,25.64,,False,False,1,,,,,37.7,,,,,,
-2026-12-29,xdan-l1-chat-rl-v1-7b,Xdan L1 Chat Rl V1 7B,other,False,25.23,,False,False,1,,,,,37.1,,,,,,
-2026-12-29,codet5-16b,Codet5 16B,other,False,25.13,,False,False,1,,,,,36.95,,,,,,
-2026-12-29,codegen-16b,Codegen 16B,other,False,24.99,,False,False,1,,,,,36.75,,,,,,
-2026-12-29,deepseek-coder-1.3b-base,DeepSeek Coder 1.3b Base,deepseek,True,24.99,,False,False,1,,,,,36.75,,,,,,
-2026-12-29,solar-10.7b-instruct-v1.0,Solar 10.7b Instruct V1.0,other,False,24.96,,False,False,1,,,,,36.7,,,,,,
-2026-12-29,mistral-7b-instruct-v0.2,Mistral 7B Instruct V0.2,mistral,True,24.82,,False,False,1,,,,,36.5,,,,,,
-2026-12-29,gemma-7b,Gemma 7B,google,True,24.51,,False,False,1,,,,,36.05,,,,,,
-2026-12-29,stable-code-3b,Stable Code 3B,other,False,24.28,,False,False,1,,,,,35.7,,,,,,
-2026-12-29,claude-opus-3,Claude Opus 3,anthropic,False,23.68,,False,False,2,,15.8,11.67,,75.35,,,,,,
-2026-12-29,qwen2.5-coder,Qwen2.5 Coder,qwen,True,23.58,,False,False,1,,,,26.2,,,,,,,
-2026-12-29,codegen-6b,Codegen 6B,other,False,23.29,,False,False,1,,,,,34.25,,,,,,
-2026-12-29,mcts-refine-7b,Mcts Refine 7B,other,True,23.2,,False,False,1,,23.2,16.33,,,,,,,,
-2026-12-29,codegemma-2b,Codegemma 2B,google,True,22.88,,False,False,1,,,,,33.65,,,,,,
-2026-12-29,codet5-6b,Codet5 6B,other,False,22.41,,False,False,1,,,,,32.95,,,,,,
-2026-12-29,mistral-7b,Mistral 7B,mistral,True,22.41,,False,False,1,,,,,32.95,,,,,,
-2026-12-29,python-code-13b,Python Code 13B,other,False,20.74,,False,False,1,,,,,30.5,,,,,,
-2026-12-29,codet5-2b,Codet5 2B,other,False,20.43,,False,False,1,,,,,30.05,,,,,,
-2026-12-29,starcoder2-7b,Starcoder2 7B,other,True,20.33,,False,False,1,,,,,29.9,,,,,,
-2026-12-29,codegen-2b,Codegen 2B,other,False,19.92,,False,False,1,,,,,29.3,,,,,,
-2026-12-29,zephyr-7b,Zephyr 7B,other,False,19.69,,False,False,1,,,,,28.95,,,,,,
-2026-12-29,qwen-max,Qwen Max,qwen,True,19.62,,False,False,1,,,,21.8,,,,,,,
-2026-12-29,qwq-32b,QwQ 32B,qwen,True,18.81,,False,False,1,,,,20.9,,,,,,,
-2026-12-29,gemma-2b,Gemma 2B,google,True,18.63,,False,False,1,,,,,27.4,,,,,,
-2026-12-29,starcoder2-3b,Starcoder2 3B,other,True,18.63,,False,False,1,,,,,27.4,,,,,,
-2026-12-29,lingma-swe-gpt-7b,Lingma Swe GPT 7B,openai,False,18.2,,False,False,1,,18.2,,,,,,,,,
-2026-12-29,llama-4-maverick,Llama 4 Maverick,meta,True,18.12,21.25,False,False,2,,21.04,,15.6,,0.35,1.0,0.5125,3.716,524288,meta-llama/llama-4-maverick
-2026-12-29,gpt-4o-mini,GPT 4o Mini,openai,False,17.44,26.22,False,False,2,,,,3.6,77.85,0.15,0.6,0.2625,1.903,128000,openai/gpt-4o-mini
-2026-12-29,deepseek-chat-v2.5,DeepSeek Chat V2.5,deepseek,True,16.02,,False,False,1,,,,17.8,,,,,,,
-2026-12-29,starcoderbase-7b,Starcoderbase 7B,other,True,14.48,,False,False,1,,,,,21.3,,,,,,
-2026-12-29,gemma-1.1-2b,Gemma 1.1 2B,google,True,13.94,,False,False,1,,,,,20.5,,,,,,
-2026-12-29,claude-2,Claude 2,anthropic,False,12.73,,False,False,2,,4.4,3.0,,61.6,,,,,,
-2026-12-29,codegen2-7b,Codegen2 7B,other,False,12.04,,False,False,1,,,,,17.7,,,,,,
-2026-12-29,yi-lightning,Yi Lightning,other,True,11.61,,False,False,1,,,,12.9,,,,,,,
-2026-12-29,codegen2-16b,Codegen2 16B,other,False,11.22,,False,False,1,,,,,16.5,,,,,,
-2026-12-29,starcoderbase-3b,Starcoderbase 3B,other,True,10.81,,False,False,1,,,,,15.9,,,,,,
-2026-12-29,vicuna-13b,Vicuna 13B,other,False,10.81,,False,False,1,,,,,15.9,,,,,,
-2026-12-29,command-a-03-2025-quality,Command A 03 2025 Quality,cohere,True,10.8,,False,False,1,,,,12.0,,,,,,,
-2026-12-29,gpt-3.5,GPT 3.5,openai,False,10.36,,False,False,2,,0.4,0.33,,66.5,,,,,,
-2026-12-29,codestral-25.01,Codestral 25.01,mistral,True,9.99,,False,False,1,,,,11.1,,,,,,,
-2026-12-29,santacoder-1.1b,Santacoder 1.1b,other,False,9.52,,False,False,1,,,,,14.0,,,,,,
-2026-12-29,openhands-lm-32b-v0.1,Openhands Lm 32B V0.1,other,False,9.18,,False,False,1,,,,10.2,,,,,,,
-2026-12-29,llama-4-scout,Llama 4 Scout,meta,True,9.06,16.65,False,False,1,,9.06,,,,0.1,0.3,0.15,1.087,1310720,meta-llama/llama-4-scout
-2026-12-29,codegen2-3b,Codegen2 3B,other,False,8.7,,False,False,1,,,,,12.8,,,,,,
-2026-12-29,incoder-6.7b,Incoder 6.7b,other,False,8.3,,False,False,1,,,,,12.2,,,,,,
-2026-12-29,starcoderbase-1b,Starcoderbase 1B,other,True,8.3,,False,False,1,,,,,12.2,,,,,,
-2026-12-29,gpt-4.1-nano,GPT 4.1 Nano,openai,False,8.01,13.95,False,False,1,,,,8.9,,0.1,0.4,0.175,1.269,1047576,openai/gpt-4.1-nano
-2026-12-29,vicuna-7b,Vicuna 7B,other,False,7.89,,False,False,1,,,,,11.6,,,,,,
-2026-12-29,gpt-j-6b,GPT J 6B,openai,False,7.48,,False,False,1,,,,,11.0,,,,,,
-2026-12-29,incoder-1.3b,Incoder 1.3b,other,False,7.48,,False,False,1,,,,,11.0,,,,,,
-2026-12-29,codegen2-1b,Codegen2 1B,other,False,6.19,,False,False,1,,,,,9.1,,,,,,
-2026-12-29,gpt-neo-2.7b,GPT Neo 2.7b,openai,False,4.56,,False,False,1,,,,,6.7,,,,,,
-2026-12-29,gemma-3-27b,Gemma 3 27B,google,True,4.41,7.72,False,False,1,,,,4.9,,0.08,0.45,0.1725,1.251,131072,google/gemma-3-27b-it
-2026-12-29,polycoder-2.7b,Polycoder 2.7b,other,False,4.15,,False,False,1,,,,,6.1,,,,,,
-2026-12-29,zyte-1b,Zyte 1B,other,False,3.16,,False,False,1,,,,,4.65,,,,,,
-2026-12-29,stablelm-7b,Stablelm 7B,other,False,1.63,,False,False,1,,,,,2.4,,,,,,
-2026-12-29,swe-llama-7b,Swe Llama 7B,meta,False,1.4,,False,False,1,,1.4,1.33,,,,,,,,
-2026-12-29,swe-llama-13b,Swe Llama 13B,meta,False,1.2,,False,False,1,,1.2,1.0,,,,,,,,
+2026-12-30,gpt-5.5,GPT 5.5,openai,False,80.53,39.11,True,False,1,80.53,,,,,5.0,30.0,11.25,81.562,1050000,openai/gpt-5.5
+2026-12-30,claude-fable-5,Claude Fable 5,anthropic,False,80.13,34.76,False,False,1,80.13,,,,,10.0,50.0,20.0,145.0,1000000,anthropic/claude-fable-5
+2026-12-30,claude-opus-4.8,Claude Opus 4.8,anthropic,False,79.81,39.73,True,False,1,79.81,,,,,5.0,25.0,10.0,72.5,1000000,anthropic/claude-opus-4.8
+2026-12-30,gpt-5.4,GPT 5.4,openai,False,78.8,44.64,True,False,1,78.8,,,,,2.5,15.0,5.625,40.781,1050000,openai/gpt-5.4
+2026-12-30,doubao-seed-code,Doubao Seed Code,bytedance,False,78.8,,False,False,1,,78.8,,,,,,,,,
+2026-12-30,gemini-3.1-pro,Gemini 3.1 Pro,google,False,78.15,46.74,True,False,1,78.15,,,,,2.0,12.0,4.5,32.625,1048576,google/gemini-3.1-pro-preview
+2026-12-30,gemini-3-pro,Gemini 3 Pro,google,False,77.4,46.29,False,False,1,,77.4,,,,2.0,12.0,4.5,32.625,131072,google/gemini-3-pro-image
+2026-12-30,claude-opus-4.7,Claude Opus 4.7,anthropic,False,77.04,38.36,False,False,1,77.04,,,,,5.0,25.0,10.0,72.5,1000000,anthropic/claude-opus-4.7
+2026-12-30,o3-pro,o3 Pro,openai,False,76.41,,False,False,1,,,,84.9,,,,,,,
+2026-12-30,gpt-5,GPT 5,openai,False,76.4,48.95,True,False,2,,74.4,,88.0,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5
+2026-12-30,claude-opus-4.5,Claude Opus 4.5,anthropic,False,75.86,37.77,False,False,2,72.94,79.2,,,,5.0,25.0,10.0,72.5,200000,anthropic/claude-opus-4.5
+2026-12-30,claude-sonnet-5,Claude Sonnet 5,anthropic,False,75.51,46.52,False,False,1,75.51,,,,,2.0,10.0,4.0,29.0,1000000,anthropic/claude-sonnet-5
+2026-12-30,gemini-3.5-flash,Gemini 3.5 Flash,google,False,75.44,48.57,True,False,1,75.44,,,,,1.5,9.0,3.375,24.469,1048576,google/gemini-3.5-flash
+2026-12-30,claude-opus-4.6,Claude Opus 4.6,anthropic,False,75.35,37.51,False,False,2,75.13,75.6,,,,5.0,25.0,10.0,72.5,1000000,anthropic/claude-opus-4.6
+2026-12-30,gpt-5.1-codex-max,GPT 5.1 Codex Max,openai,False,74.36,47.64,False,False,1,74.36,,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5.1-codex-max
+2026-12-30,gemini-3-flash,Gemini 3 Flash,google,False,74.33,66.24,True,False,2,73.05,75.8,,,,0.5,3.0,1.125,8.156,1048576,google/gemini-3-flash-preview
+2026-12-30,qwen3.7-max,Qwen3.7 Max,qwen,True,74.1,53.6,False,True,1,74.1,,,,,1.475,4.425,2.2125,16.041,1000000,qwen/qwen3.7-max
+2026-12-30,gpt-5.2,GPT 5.2,openai,False,74.07,43.57,False,False,2,75.19,72.8,,,,1.75,14.0,4.8125,34.891,128000,openai/gpt-5.2-chat
+2026-12-30,gemini-3-pro-preview-11-2025,Gemini 3 Pro Preview 11 2025,google,False,73.55,,False,False,1,73.55,,,,,,,,,,
+2026-12-30,gpt-5.2-codex,GPT 5.2 Codex,openai,False,73.46,43.21,False,False,2,74.03,72.8,,,,1.75,14.0,4.8125,34.891,400000,openai/gpt-5.2-codex
+2026-12-30,claude-sonnet-4.6,Claude Sonnet 4.6,anthropic,False,73.41,40.96,False,False,1,73.41,,,,,3.0,15.0,6.0,43.5,1000000,anthropic/claude-sonnet-4.6
+2026-12-30,glm-5.2,GLM 5.2,zhipu,True,73.38,61.66,False,True,1,73.38,,,,,0.065,5.2,1.3488,9.779,1048576,z-ai/glm-5.2
+2026-12-30,gpt-5.3-codex,GPT 5.3 Codex,openai,False,73.18,43.05,False,False,1,73.18,,,,,1.75,14.0,4.8125,34.891,400000,openai/gpt-5.3-codex
+2026-12-30,deepseek-v4-pro,DeepSeek V4 Pro,deepseek,True,72.55,65.13,True,True,1,72.55,,,,,0.9,1.7,1.1,7.975,1048576,deepseek/deepseek-v4-pro
+2026-12-30,grok-4,Grok 4,x-ai,False,71.64,,False,False,1,,,,79.6,,,,,,,
+2026-12-30,gpt-5-pro,GPT 5 Pro,openai,False,71.29,45.68,False,False,1,71.29,,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5
+2026-12-30,claude-sonnet-4.5,Claude Sonnet 4.5,anthropic,False,71.13,39.68,False,False,2,67.91,74.8,,,,3.0,15.0,6.0,43.5,1000000,anthropic/claude-sonnet-4.5
+2026-12-30,kimi-k2.6,Kimi K2.6,moonshot,True,70.9,59.7,False,False,1,70.9,,,,,0.65,3.41,1.34,9.715,262144,moonshotai/kimi-k2.6
+2026-12-30,gpt-5.4-nano,GPT 5.4 Nano,openai,False,70.85,86.28,True,False,1,70.85,,,,,0.2,1.25,0.4625,3.353,400000,openai/gpt-5.4-nano
+2026-12-30,glm-5.1,GLM 5.1,zhipu,True,70.62,46.87,False,False,1,70.62,,,,,1.95,6.2,3.0125,21.841,204800,z-ai/glm-5.1
+2026-12-30,glm-5,GLM 5,zhipu,True,70.61,67.05,False,True,2,68.7,72.8,,,,0.6,1.92,0.93,6.743,204800,z-ai/glm-5
+2026-12-30,undisclosed,Undisclosed,other,False,70.6,,False,False,1,,70.6,55.0,,,,,,,,
+2026-12-30,kimi-k2.5,Kimi K2.5,moonshot,True,69.93,61.01,False,False,2,69.16,70.8,,,,0.6,3.0,1.2,8.7,262144,moonshotai/kimi-k2.5
+2026-12-30,claude-opus-4,Claude Opus 4,anthropic,False,69.7,,False,False,2,,73.2,,72.0,,,,,,,
+2026-12-30,qwen3-coder-480b-a35b,Qwen3 Coder 480B A35b,qwen,True,69.6,,False,False,1,,69.6,,,,,,,,,
+2026-12-30,gpt-5.1,GPT 5.1,openai,False,69.53,44.55,False,False,2,72.61,66.0,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5.1
+2026-12-30,qwen3.6-plus,Qwen3.6 Plus,qwen,True,68.99,71.19,False,True,1,68.99,,,,,0.325,1.95,0.7312,5.301,1000000,qwen/qwen3.6-plus
+2026-12-30,grok-4.20-beta-0309-reasoning,Grok 4.20 Beta 0309 Reasoning,x-ai,False,68.99,,False,False,1,68.99,,,,,,,,,,
+2026-12-30,kimi-k2.7-code,Kimi K2.7 Code,moonshot,True,68.76,57.8,False,False,1,68.76,,,,,0.63,3.5,1.3475,9.769,262144,moonshotai/kimi-k2.7-code
+2026-12-30,grok-build-0.1,Grok Build 0.1,x-ai,False,68.61,,False,False,1,68.61,,,,,,,,,,
+2026-12-30,gpt-5.1-codex,GPT 5.1 Codex,openai,False,67.77,43.42,False,False,2,69.31,66.0,,,,1.25,10.0,3.4375,24.922,400000,openai/gpt-5.1-codex
+2026-12-30,minimax-m3,MiniMax M3,minimax,True,67.53,78.49,False,True,1,67.53,,,,,0.3,1.2,0.525,3.806,1048576,minimax/minimax-m3
+2026-12-30,minimax-m2.5,MiniMax M2.5,minimax,True,67.52,78.48,False,False,2,60.27,75.8,,,,0.3,1.2,0.525,3.806,65536,minimax/minimax-m2.5
+2026-12-30,gpt-5.4-mini,GPT 5.4 Mini,openai,False,66.6,52.2,False,False,1,66.6,,,,,0.75,4.5,1.6875,12.234,400000,openai/gpt-5.4-mini
+2026-12-30,deepseek-v3.2,DeepSeek V3.2,deepseek,True,66.45,96.28,True,True,3,63.13,70.0,,74.2,,0.26,0.38,0.29,2.103,163840,deepseek/deepseek-v3.2
+2026-12-30,deepseek-v4-flash,DeepSeek V4 Flash,deepseek,True,66.05,133.47,True,True,1,66.05,,,,,0.09,0.18,0.1125,0.816,1048576,deepseek/deepseek-v4-flash
+2026-12-30,minimax-m2.7,MiniMax M2.7,minimax,True,65.0,62.42,False,False,1,65.0,,,,,0.6,1.8,0.9,6.525,196608,minimax/minimax-m2.7
+2026-12-30,claude-sonnet-4,Claude Sonnet 4,anthropic,False,64.9,,False,False,3,60.56,76.8,60.33,61.3,,,,,,,
+2026-12-30,o4-mini,o4 Mini,openai,False,64.68,,False,False,2,,64.6,,72.0,,,,,,,
+2026-12-30,o3,o3,openai,False,64.55,,False,False,2,,58.4,,81.3,,,,,,,
+2026-12-30,deepseek-r1,DeepSeek R1,deepseek,True,64.26,,False,False,1,,,,71.4,,,,,,,
+2026-12-30,glm-4.5,GLM 4.5,zhipu,True,64.2,80.67,False,False,1,,64.2,,,,0.2,1.1,0.425,3.081,131072,z-ai/glm-4.5-air
+2026-12-30,qwen3.6-27b,Qwen3.6 27B,qwen,True,64.18,56.98,False,False,1,64.18,,,,,0.45,3.2,1.1375,8.247,262144,qwen/qwen3.6-27b
+2026-12-30,claude-haiku-4.5,Claude Haiku 4.5,anthropic,False,63.63,47.4,False,False,2,61.04,66.6,,,,1.0,5.0,2.0,14.5,200000,anthropic/claude-haiku-4.5
+2026-12-30,gpt-5-mini,GPT 5 Mini,openai,False,63.43,66.9,False,False,2,66.6,59.8,,,,0.25,2.0,0.6875,4.984,400000,openai/gpt-5-mini
+2026-12-30,grok-4.3,Grok 4.3,x-ai,False,63.27,50.77,False,False,1,63.27,,,,,1.25,2.5,1.5625,11.328,1000000,x-ai/grok-4.3
+2026-12-30,kimi-k2,Kimi K2,moonshot,True,63.13,,False,False,3,62.28,71.2,,59.1,,,,,,,
+2026-12-30,claude-sonnet-3.7,Claude Sonnet 3.7,anthropic,False,63.07,,False,False,2,,66.4,48.0,64.9,,,,,,,
+2026-12-30,gemini-2.5-pro,Gemini 2.5 Pro,google,False,62.43,,False,False,2,,53.6,,83.1,,,,,,,
+2026-12-30,review-heavy,Review Heavy,anthropic,False,62.4,,False,False,1,,62.4,,,,,,,,,
+2026-12-30,gemma-4-31b,Gemma 4 31B,google,True,62.38,133.95,True,True,1,62.38,,,,,0.079,0.132,0.0922,0.668,262144,google/gemma-4-31b-it
+2026-12-30,swe-search,Swe Search,anthropic,False,62.2,,False,False,1,,62.2,,,,,,,,,
+2026-12-30,gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,google,False,62.11,70.4,False,False,1,62.11,,,,,0.25,1.5,0.5625,4.078,1048576,google/gemini-3.1-flash-lite
+2026-12-30,grok-4-0709,Grok 4 0709,x-ai,False,61.76,,False,False,1,61.76,,,,,,,,,,
+2026-12-30,claude-opus-4.1,Claude Opus 4.1,anthropic,False,61.36,24.74,False,False,1,61.36,,,,,15.0,75.0,30.0,217.5,200000,anthropic/claude-opus-4.1
+2026-12-30,minimax-m2,MiniMax M2,minimax,True,61.0,,False,False,1,,61.0,,,,,,,,,
+2026-12-30,glm-4.6,GLM 4.6,zhipu,True,60.98,59.12,False,False,2,54.67,68.2,,,,0.5,2.0,0.875,6.344,202752,z-ai/glm-4.6
+2026-12-30,4x-scaled,4x Scaled,other,False,60.8,,False,False,1,,60.8,,,,,,,,,
+2026-12-30,gpt-5.1-codex-mini,GPT 5.1 Codex Mini,openai,False,60.78,64.1,False,False,1,60.78,,,,,0.25,2.0,0.6875,4.984,400000,openai/gpt-5.1-codex-mini
+2026-12-30,qwen3.6-flash,Qwen3.6 Flash,qwen,True,60.52,76.25,False,False,1,60.52,,,,,0.1875,1.125,0.4219,3.059,1000000,qwen/qwen3.6-flash
+2026-12-30,qwen3-coder-30b-a3b,Qwen3 Coder 30B A3b,qwen,True,60.4,118.77,False,False,1,,60.4,49.67,,,0.07,0.28,0.1225,0.888,262144,qwen/qwen3-coder-30b-a3b-instruct
+2026-12-30,o1,o1,openai,False,60.35,,False,False,3,,64.6,,61.7,84.6,,,,,,
+2026-12-30,grok-4.1-fast-reasoning,Grok 4.1 Fast Reasoning,x-ai,False,60.1,,False,False,1,60.1,,,,,,,,,,
+2026-12-30,deepseek-v3.2-reasoner,DeepSeek V3.2 Reasoner,deepseek,True,60.0,86.93,False,False,1,,60.0,,,,0.26,0.38,0.29,2.103,163840,deepseek/deepseek-v3.2
+2026-12-30,claude-sonnet-3.5,Claude Sonnet 3.5,anthropic,False,59.85,,False,False,3,,63.4,51.33,64.0,78.0,,,,,,
+2026-12-30,gpt-5.3-instant,GPT 5.3 Instant,openai,False,59.83,,False,False,1,59.83,,,,,,,,,,
+2026-12-30,gpt-4-turbo,GPT 4 Turbo,openai,False,58.89,,False,False,1,,,,,86.6,,,,,,
+2026-12-30,tts,Tts,qwen,True,58.8,,False,False,1,,58.8,,,,,,,,,
+2026-12-30,mimo-v2-pro,Mimo V2 Pro,other,False,58.35,,False,False,1,58.35,,,,,,,,,,
+2026-12-30,gemini-2.5-pro-highthinking,Gemini 2.5 Pro Highthinking,google,False,57.46,,False,False,1,57.46,,,,,,,,,,
+2026-12-30,glm-4.7,GLM 4.7,zhipu,True,57.31,58.96,False,False,1,57.31,,,,,0.4,1.75,0.7375,5.347,202752,z-ai/glm-4.7
+2026-12-30,devstral-small,Devstral Small,mistral,True,56.4,,False,False,1,,56.4,,,,,,,,,
+2026-12-30,a35b,A35b,qwen,True,55.4,,False,False,1,,55.4,,,,,,,,,
+2026-12-30,devstral,Devstral,mistral,True,53.8,,False,False,1,,53.8,,,,,,,,,
+2026-12-30,qwen3-235b-a22b-diff-no-think-alibaba-api,Qwen3 235B A22b Diff No Think Alibaba Api,qwen,True,53.64,,False,False,1,,,,59.6,,,,,,,
+2026-12-30,frogboss-32b-2510,Frogboss 32B 2510,other,False,53.6,,False,False,1,,53.6,,,,,,,,,
+2026-12-30,deepseek-v2.5,DeepSeek V2.5,deepseek,True,53.58,,False,False,1,,,,,78.8,,,,,,
+2026-12-30,deepseek-coder-v2,DeepSeek Coder V2,deepseek,True,53.52,,False,False,1,,,,,78.7,,,,,,
+2026-12-30,codeact-v2.1,Codeact V2.1,anthropic,False,53.0,,False,False,1,,53.0,41.67,,,,,,,,
+2026-12-30,qwen3-235b-a22b-2507,Qwen3 235B A22b 2507,qwen,True,52.9,87.08,False,False,1,52.9,,,,,0.09,0.55,0.205,1.486,262144,qwen/qwen3-235b-a22b-2507
+2026-12-30,gpt-4.1,GPT 4.1,openai,False,52.41,33.42,False,False,2,,39.58,,78.2,,2.0,8.0,3.5,25.375,1047576,openai/gpt-4.1
+2026-12-30,gemini-1.5-pro-002,Gemini 1.5 Pro 002,google,False,52.33,,False,False,1,,,,,76.95,,,,,,
+2026-12-30,gemini-2.5-flash-preview-09-2025-highthinking,Gemini 2.5 Flash Preview 09 2025 Highthinking,google,False,52.26,,False,False,1,52.26,,,,,,,,,,
+2026-12-30,claude-opus-4.1-base,Claude Opus 4.1 Base,anthropic,False,52.05,20.99,False,False,1,52.05,,,,,15.0,75.0,30.0,217.5,200000,anthropic/claude-opus-4.1
+2026-12-30,qwen3-next-80b-a3b,Qwen3 Next 80B A3b,qwen,True,50.95,69.38,False,False,1,50.95,,,,,0.09,1.1,0.3425,2.483,262144,qwen/qwen3-next-80b-a3b-instruct
+2026-12-30,nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55b,nvidia,True,50.71,58.94,False,False,1,50.71,,,,,0.3,1.2,0.525,3.806,262144,nvidia/nemotron-3-ultra-550b-a55b
+2026-12-30,opencoder-8b,Opencoder 8B,other,True,50.59,,False,False,1,,,,,74.4,,,,,,
+2026-12-30,codeqwen1.5-7b,Codeqwen1.5 7B,qwen,True,50.22,,False,False,1,,,,,73.85,,,,,,
+2026-12-30,wizardcoder-33b-v1.1,Wizardcoder 33B V1.1,other,False,49.78,,False,False,1,,,,,73.2,,,,,,
+2026-12-30,grok,Grok,x-ai,False,49.67,,False,False,1,,,,,73.05,,,,,,
+2026-12-30,deepseek-coder-33b,DeepSeek Coder 33B,deepseek,True,49.33,,False,False,1,,,,,72.55,,,,,,
+2026-12-30,quasar-alpha,Quasar Alpha,other,False,49.23,,False,False,1,,,,54.7,,,,,,,
+2026-12-30,glm-5v-turbo,GLM 5v Turbo,zhipu,True,48.78,36.89,False,False,1,48.78,,,,,1.2,4.0,1.9,13.775,202752,z-ai/glm-5v-turbo
+2026-12-30,gemini-1.5-flash-002,Gemini 1.5 Flash 002,google,False,48.65,,False,False,1,,,,,71.55,,,,,,
+2026-12-30,opencodeinterpreter-ds-33b,Opencodeinterpreter Ds 33B,other,False,48.38,,False,False,1,,,,,71.15,,,,,,
+2026-12-30,claude-sonnet-4-base,Claude Sonnet 4 Base,anthropic,False,48.37,,False,False,1,48.37,,,,,,,,,,
+2026-12-30,artigenz-coder-ds-6.7b,Artigenz Coder Ds 6.7b,other,False,48.35,,False,False,1,,,,,71.1,,,,,,
+2026-12-30,qwen3-235b-a22b-instruct-2507,Qwen3 235B A22b Instruct 2507,qwen,True,48.01,,False,False,1,48.01,,,,,,,,,,
+2026-12-30,grok-3,Grok 3,x-ai,False,47.97,,False,False,1,,,,53.3,,,,,,,
+2026-12-30,llama3-70b,Llama3 70B,meta,True,47.94,,False,False,1,,,,,70.5,,,,,,
+2026-12-30,gpt-3.5-turbo,GPT 3.5 Turbo,openai,False,47.74,,False,False,1,,,,,70.2,,,,,,
+2026-12-30,magicoder-s-ds-6.7b,Magicoder S Ds 6.7b,other,False,47.7,,False,False,1,,,,,70.15,,,,,,
+2026-12-30,optimus-alpha,Optimus Alpha,other,False,47.61,,False,False,1,,,,52.9,,,,,,,
+2026-12-30,o3-mini,o3 Mini,openai,False,47.38,,False,False,2,,42.4,32.33,60.4,,,,,,,
+2026-12-30,opencodeinterpreter-ds-6.7b,Opencodeinterpreter Ds 6.7b,other,False,47.06,,False,False,1,,,,,69.2,,,,,,
+2026-12-30,gpt-5.2-nothinking,GPT 5.2 Nothinking,openai,False,46.91,,False,False,1,46.91,,,,,,,,,,
+2026-12-30,gemini-2.5-flash-highthinking,Gemini 2.5 Flash Highthinking,google,False,46.89,,False,False,1,46.89,,,,,,,,,,
+2026-12-30,claude-haiku-3,Claude Haiku 3,anthropic,False,46.82,,False,False,1,,,,,68.85,,,,,,
+2026-12-30,devstral-small-2505,Devstral Small 2505,mistral,True,46.8,,False,False,1,,46.8,,,,,,,,,
+2026-12-30,deepseek-coder-6.7b,DeepSeek Coder 6.7b,deepseek,True,46.55,,False,False,1,,,,,68.45,,,,,,
+2026-12-30,mixtral-8x22b-instruct-v0.1,Mixtral 8x22b Instruct V0.1,mistral,True,46.34,,False,False,1,,,,,68.15,,,,,,
+2026-12-30,starchat2-15b-v0.1,Starchat2 15B V0.1,other,False,46.21,,False,False,1,,,,,67.95,,,,,,
+2026-12-30,codestral-22b-v0.1,Codestral 22B V0.1,mistral,True,46.14,,False,False,1,,,,,67.85,,,,,,
+2026-12-30,co-patcher,Co Patcher,other,True,46.0,,False,False,1,,46.0,,,,,,,,,
+2026-12-30,code-millenials-34b,Code Millenials 34B,other,False,46.0,,False,False,1,,,,,67.65,,,,,,
+2026-12-30,xwincoder-34b,Xwincoder 34B,other,False,45.66,,False,False,1,,,,,67.15,,,,,,
+2026-12-30,phind-codellama-34b-v2,Phind Codellama 34B V2,meta,True,45.63,,False,False,1,,,,,67.1,,,,,,
+2026-12-30,deepseek-coder-7b-instruct-v1.5,DeepSeek Coder 7B Instruct V1.5,deepseek,True,45.39,,False,False,1,,,,,66.75,,,,,,
+2026-12-30,speechless-codellama-34b-v2.0,Speechless Codellama 34B V2.0,meta,True,45.36,,False,False,1,,,,,66.7,,,,,,
+2026-12-30,claude-sonnet-3,Claude Sonnet 3,anthropic,False,45.32,,False,False,1,,,,,66.65,,,,,,
+2026-12-30,wavecoder-ultra-6.7b,Wavecoder Ultra 6.7b,other,False,45.22,,False,False,1,,,,,66.5,,,,,,
+2026-12-30,whiterabbitneo-33b-v1,Whiterabbitneo 33B V1,other,False,45.15,,False,False,1,,,,,66.4,,,,,,
+2026-12-30,frogmini-14b-2510,Frogmini 14B 2510,other,False,45.0,,False,False,1,,45.0,,,,,,,,,
+2026-12-30,deepseek-v3,DeepSeek V3,deepseek,True,44.99,,False,False,3,,,36.67,55.1,79.8,,,,,,
+2026-12-30,codellama-70b,Codellama 70B,meta,True,44.81,,False,False,1,,,,,65.9,,,,,,
+2026-12-30,grok-3-mini,Grok 3 Mini,x-ai,False,44.37,,False,False,1,,,,49.3,,,,,,,
+2026-12-30,speechless-coder-ds-6.7b,Speechless Coder Ds 6.7b,other,False,44.3,,False,False,1,,,,,65.15,,,,,,
+2026-12-30,grok-code-fast-1-0825,Grok Code Fast 1 0825,x-ai,False,43.65,,False,False,1,43.65,,,,,,,,,,
+2026-12-30,magicoder-s-cl-7b,Magicoder S Cl 7B,other,False,43.45,,False,False,1,,,,,63.9,,,,,,
+2026-12-30,wizardcoder-python-34b-v1.0,Wizardcoder Python 34B V1.0,other,False,43.45,,False,False,1,,,,,63.9,,,,,,
+2026-12-30,mixed-models,Mixed Models,other,False,43.0,,False,False,1,,,43.0,,,,,,,,
+2026-12-30,dbrx,Dbrx,other,False,42.81,,False,False,1,,,,,62.95,,,,,,
+2026-12-30,starcoder2-15b-instruct-v0.1,Starcoder2 15B Instruct V0.1,other,True,42.67,,False,False,1,,,,,62.75,,,,,,
+2026-12-30,speechless-starcoder2-15b,Speechless Starcoder2 15B,other,True,42.57,,False,False,1,,,,,62.6,,,,,,
+2026-12-30,amazon.nova-premier-v1,Amazon.nova Premier V1,amazon,False,42.4,,False,False,1,,42.4,,,,,,,,,
+2026-12-30,gpt-5-nano,GPT 5 Nano,openai,False,42.28,80.03,False,False,2,48.83,34.8,,,,0.05,0.4,0.1375,0.997,400000,openai/gpt-5-nano
+2026-12-30,deepswe,Deepswe,other,True,42.2,,False,False,1,,42.2,,,,,,,,,
+2026-12-30,deepseek-v3-0324,DeepSeek V3 0324,deepseek,True,42.0,52.21,False,False,1,,42.0,,,,0.25,1.0,0.4375,3.172,163840,deepseek/deepseek-chat-v3-0324
+2026-12-30,openchat-3.5-7b-0106,Openchat 3.5 7B 0106,other,False,41.55,,False,False,1,,,,,61.1,,,,,,
+2026-12-30,gemini-2.5-flash-lite-highthinking,Gemini 2.5 Flash Lite Highthinking,google,False,41.51,,False,False,1,41.51,,,,,,,,,,
+2026-12-30,gemini-pro-1.5,Gemini Pro 1.5,google,False,41.48,,False,False,1,,,,,61.0,,,,,,
+2026-12-30,gemini-2.5-flash-lite-preview-09-2025-highthinking,Gemini 2.5 Flash Lite Preview 09 2025 Highthinking,google,False,41.47,,False,False,1,41.47,,,,,,,,,,
+2026-12-30,mistral-large,Mistral Large,mistral,True,41.38,,False,False,1,,,,,60.85,,,,,,
+2026-12-30,llama3-swe-rl-70b,Llama3 Swe Rl 70B,meta,False,41.2,,False,False,1,,41.2,,,,,,,,,
+2026-12-30,qwen1.5-72b,Qwen1.5 72B,qwen,True,41.04,,False,False,1,,,,,60.35,,,,,,
+2026-12-30,command-r,Command R,cohere,True,40.87,,False,False,1,,,,,60.1,,,,,,
+2026-12-30,chatgpt-4o,Chatgpt 4o,openai,False,40.77,,False,False,1,,,,45.3,,,,,,,
+2026-12-30,code-290k-6.7b,Code 290k 6.7b,other,False,40.6,,False,False,1,,,,,59.7,,,,,,
+2026-12-30,gpt-4.5,GPT 4.5,openai,False,40.41,,False,False,1,,,,44.9,,,,,,,
+2026-12-30,llama3.1-8b,Llama3.1 8B,meta,True,40.26,,False,False,1,,,,,59.2,,,,,,
+2026-12-30,swe-agent-lm-32b,Swe Agent Lm 32B,qwen,True,40.2,,False,False,1,,40.2,,,,,,,,,
+2026-12-30,qwen3-32b,Qwen3 32B,qwen,True,40.12,77.37,False,False,2,42.7,,,40.0,,0.08,0.28,0.13,0.943,131072,qwen/qwen3-32b
+2026-12-30,gemini-pro-1.0,Gemini Pro 1.0,google,False,39.75,,False,False,1,,,,,58.45,,,,,,
+2026-12-30,gpt-5.1-nothinking,GPT 5.1 Nothinking,openai,False,39.69,,False,False,1,39.69,,,,,,,,,,
+2026-12-30,dolphin-2.6-mixtral-8x7b,Dolphin 2.6 Mixtral 8x7b,mistral,True,39.54,,False,False,1,,,,,58.15,,,,,,
+2026-12-30,deepseek-coder-1.3b,DeepSeek Coder 1.3b,deepseek,True,39.17,,False,False,1,,,,,57.6,,,,,,
+2026-12-30,glm-4.6v,GLM 4.6v,zhipu,True,38.87,47.82,False,False,1,38.87,,,,,0.3,0.9,0.45,3.263,131072,z-ai/glm-4.6v
+2026-12-30,qwen3-30b-a3b,Qwen3 30B A3b,qwen,True,38.85,62.86,False,False,1,38.85,,,,,0.12,0.5,0.215,1.559,40960,qwen/qwen3-30b-a3b
+2026-12-30,devstral-2512,Devstral 2512,mistral,True,38.83,,False,False,1,38.83,,,,,,,,,,
+2026-12-30,gemini-2.0-flash,Gemini 2.0 Flash,google,False,38.78,,False,False,2,,52.2,,22.2,,,,,,,
+2026-12-30,phi-3-mini-4k,Phi 3 Mini 4k,microsoft,True,38.52,,False,False,1,,,,,56.65,,,,,,
+2026-12-30,devstral-small-2507,Devstral Small 2507,mistral,True,38.0,,False,False,1,,38.0,,,,,,,,,
+2026-12-30,llama3-8b,Llama3 8B,meta,True,37.91,,False,False,1,,,,,55.75,,,,,,
+2026-12-30,grok-4.20-beta-0309-non-reasoning,Grok 4.20 Beta 0309 Non Reasoning,x-ai,False,37.85,,False,False,1,37.85,,,,,,,,,,
+2026-12-30,o1-mini,o1 Mini,openai,False,37.45,,False,False,2,,,,32.9,83.9,,,,,,
+2026-12-30,gemini-2.5-flash,Gemini 2.5 Flash,google,False,37.42,65.19,False,False,2,,28.73,,55.1,,0.1,0.4,0.175,1.269,1048576,google/gemini-2.5-flash-lite
+2026-12-30,gpt-oss-120b,GPT OSS 120B,openai,True,37.05,66.96,False,False,3,46.35,26.0,,41.8,,0.09,0.36,0.1575,1.142,131072,openai/gpt-oss-120b
+2026-12-30,codegemma-7b,Codegemma 7B,google,True,36.96,,False,False,1,,,,,54.35,,,,,,
+2026-12-30,speechless-starcoder2-7b,Speechless Starcoder2 7B,other,True,36.75,,False,False,1,,,,,54.05,,,,,,
+2026-12-30,elephant-alpha,Elephant Alpha,other,False,35.9,,False,False,1,35.9,,,,,,,,,,
+2026-12-30,code-13b,Code 13B,other,False,35.63,,False,False,1,,,,,52.4,,,,,,
+2026-12-30,wizardcoder-15b-v1.0,Wizardcoder 15B V1.0,other,False,35.63,,False,False,1,,,,,52.4,,,,,,
+2026-12-30,gpt-4o,GPT 4o,openai,False,34.57,20.82,False,False,3,,38.8,38.0,23.1,79.7,2.5,10.0,4.375,31.719,128000,openai/gpt-4o-2024-11-20
+2026-12-30,claude-instant-1,Claude Instant 1,anthropic,False,34.41,,False,False,1,,,,,50.6,,,,,,
+2026-12-30,speechless-coding-7b-16k-tora,Speechless Coding 7B 16k Tora,other,False,34.41,,False,False,1,,,,,50.6,,,,,,
+2026-12-30,gemini-exp-1206,Gemini Exp 1206,google,False,34.38,,False,False,1,,,,38.2,,,,,,,
+2026-12-30,claude-haiku-3.5,Claude Haiku 3.5,anthropic,False,34.18,,False,False,2,,40.6,,28.0,,,,,,,
+2026-12-30,codellama-34b,Codellama 34B,meta,True,34.07,,False,False,1,,,,,50.1,,,,,,
+2026-12-30,phi-2-2.7b,Phi 2 2.7b,microsoft,True,33.76,,False,False,1,,,,,49.65,,,,,,
+2026-12-30,code-33b,Code 33B,other,False,33.59,,False,False,1,,,,,49.4,,,,,,
+2026-12-30,deepseek-coder-6.7b-base,DeepSeek Coder 6.7b Base,deepseek,True,33.42,,False,False,1,,,,,49.15,,,,,,
+2026-12-30,qwen2.5-7b,Qwen2.5 7B,qwen,True,32.8,,False,False,1,,32.8,24.67,,,,,,,,
+2026-12-30,qwen2.5-coder-32b,Qwen2.5 Coder 32B,qwen,True,32.25,33.06,False,False,3,,38.0,,16.4,82.1,0.66,1.0,0.745,5.401,32768,qwen/qwen-2.5-coder-32b-instruct
+2026-12-30,openhermes-2.5-code-290k-13b,Openhermes 2.5 Code 290k 13B,other,False,32.16,,False,False,1,,,,,47.3,,,,,,
+2026-12-30,wizardcoder-python-7b-v1.0,Wizardcoder Python 7B V1.0,other,False,32.16,,False,False,1,,,,,47.3,,,,,,
+2026-12-30,gemini-2.0-pro,Gemini 2.0 Pro,google,False,32.04,,False,False,1,,,,35.6,,,,,,,
+2026-12-30,nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12b,nvidia,True,32.02,58.04,False,False,1,32.02,,,,,0.075,0.4,0.1562,1.132,262144,nvidia/nemotron-3-super-120b-a12b
+2026-12-30,grok-4.1-fast-non-reasoning,Grok 4.1 Fast Non Reasoning,x-ai,False,31.62,,False,False,1,31.62,,,,,,,,,,
+2026-12-30,codellama-13b,Codellama 13B,meta,True,30.94,,False,False,1,,,,,45.5,,,,,,
+2026-12-30,speechless-code-mistral-7b-v1.0,Speechless Code Mistral 7B V1.0,mistral,True,30.67,,False,False,1,,,,,45.1,,,,,,
+2026-12-30,arcee-trinity-large,Arcee Trinity Large,other,False,30.42,,False,False,1,30.42,,,,,,,,,,
+2026-12-30,mixtral-8x7b-instruct-v0.1,Mixtral 8x7b Instruct V0.1,mistral,True,30.36,,False,False,1,,,,,44.65,,,,,,
+2026-12-30,o3-mini-1.0,o3 Mini 1.0,openai,False,30.33,,False,False,1,,,30.33,,,,,,,,
+2026-12-30,deepseek-coder-33b-base,DeepSeek Coder 33B Base,deepseek,True,30.26,,False,False,1,,,,,44.5,,,,,,
+2026-12-30,mistralhermes-codepro-7b-v1,Mistralhermes Codepro 7B V1,mistral,True,30.09,,False,False,1,,,,,44.25,,,,,,
+2026-12-30,gpt-4,GPT 4,openai,False,29.41,,False,False,2,,22.4,39.67,,79.3,,,,,,
+2026-12-30,lingma-swe-gpt-72b,Lingma Swe GPT 72B,openai,False,28.8,,False,False,1,,28.8,,,,,,,,,
+2026-12-30,mistral-codealpaca-7b,Mistral Codealpaca 7B,mistral,True,28.63,,False,False,1,,,,,42.1,,,,,,
+2026-12-30,codellama-7b,Codellama 7B,meta,True,27.95,,False,False,1,,,,,41.1,,,,,,
+2026-12-30,llama3-8b-base,Llama3 8B Base,meta,True,27.51,,False,False,1,,,,,40.45,,,,,,
+2026-12-30,gemma-1.1-7b,Gemma 1.1 7B,google,True,27.34,,False,False,1,,,,,40.2,,,,,,
+2026-12-30,codeact-v1.8,Codeact V1.8,anthropic,False,26.67,,False,False,1,,,26.67,,,,,,,,
+2026-12-30,gpt-4o-claude-3-opus,GPT 4o Claude 3 Opus,anthropic,False,26.33,,False,False,1,,,26.33,,,,,,,,
+2026-12-30,gpt-4.1-mini,GPT 4.1 Mini,openai,False,26.12,27.37,False,False,2,,23.94,,32.4,,0.4,1.6,0.7,5.075,1047576,openai/gpt-4.1-mini
+2026-12-30,starcoder2-15b,Starcoder2 15B,other,True,25.7,,False,False,1,,,,,37.8,,,,,,
+2026-12-30,starcoder-15b,Starcoder 15B,other,True,25.64,,False,False,1,,,,,37.7,,,,,,
+2026-12-30,xdan-l1-chat-rl-v1-7b,Xdan L1 Chat Rl V1 7B,other,False,25.23,,False,False,1,,,,,37.1,,,,,,
+2026-12-30,codet5-16b,Codet5 16B,other,False,25.13,,False,False,1,,,,,36.95,,,,,,
+2026-12-30,codegen-16b,Codegen 16B,other,False,24.99,,False,False,1,,,,,36.75,,,,,,
+2026-12-30,deepseek-coder-1.3b-base,DeepSeek Coder 1.3b Base,deepseek,True,24.99,,False,False,1,,,,,36.75,,,,,,
+2026-12-30,solar-10.7b-instruct-v1.0,Solar 10.7b Instruct V1.0,other,False,24.96,,False,False,1,,,,,36.7,,,,,,
+2026-12-30,mistral-7b-instruct-v0.2,Mistral 7B Instruct V0.2,mistral,True,24.82,,False,False,1,,,,,36.5,,,,,,
+2026-12-30,gemma-7b,Gemma 7B,google,True,24.51,,False,False,1,,,,,36.05,,,,,,
+2026-12-30,stable-code-3b,Stable Code 3B,other,False,24.28,,False,False,1,,,,,35.7,,,,,,
+2026-12-30,claude-opus-3,Claude Opus 3,anthropic,False,23.68,,False,False,2,,15.8,11.67,,75.35,,,,,,
+2026-12-30,qwen2.5-coder,Qwen2.5 Coder,qwen,True,23.58,,False,False,1,,,,26.2,,,,,,,
+2026-12-30,codegen-6b,Codegen 6B,other,False,23.29,,False,False,1,,,,,34.25,,,,,,
+2026-12-30,mcts-refine-7b,Mcts Refine 7B,other,True,23.2,,False,False,1,,23.2,16.33,,,,,,,,
+2026-12-30,codegemma-2b,Codegemma 2B,google,True,22.88,,False,False,1,,,,,33.65,,,,,,
+2026-12-30,codet5-6b,Codet5 6B,other,False,22.41,,False,False,1,,,,,32.95,,,,,,
+2026-12-30,mistral-7b,Mistral 7B,mistral,True,22.41,,False,False,1,,,,,32.95,,,,,,
+2026-12-30,python-code-13b,Python Code 13B,other,False,20.74,,False,False,1,,,,,30.5,,,,,,
+2026-12-30,codet5-2b,Codet5 2B,other,False,20.43,,False,False,1,,,,,30.05,,,,,,
+2026-12-30,starcoder2-7b,Starcoder2 7B,other,True,20.33,,False,False,1,,,,,29.9,,,,,,
+2026-12-30,codegen-2b,Codegen 2B,other,False,19.92,,False,False,1,,,,,29.3,,,,,,
+2026-12-30,zephyr-7b,Zephyr 7B,other,False,19.69,,False,False,1,,,,,28.95,,,,,,
+2026-12-30,qwen-max,Qwen Max,qwen,True,19.62,,False,False,1,,,,21.8,,,,,,,
+2026-12-30,qwq-32b,QwQ 32B,qwen,True,18.81,,False,False,1,,,,20.9,,,,,,,
+2026-12-30,gemma-2b,Gemma 2B,google,True,18.63,,False,False,1,,,,,27.4,,,,,,
+2026-12-30,starcoder2-3b,Starcoder2 3B,other,True,18.63,,False,False,1,,,,,27.4,,,,,,
+2026-12-30,lingma-swe-gpt-7b,Lingma Swe GPT 7B,openai,False,18.2,,False,False,1,,18.2,,,,,,,,,
+2026-12-30,llama-4-maverick,Llama 4 Maverick,meta,True,18.12,21.25,False,False,2,,21.04,,15.6,,0.35,1.0,0.5125,3.716,524288,meta-llama/llama-4-maverick
+2026-12-30,gpt-4o-mini,GPT 4o Mini,openai,False,17.44,26.22,False,False,2,,,,3.6,77.85,0.15,0.6,0.2625,1.903,128000,openai/gpt-4o-mini
+2026-12-30,deepseek-chat-v2.5,DeepSeek Chat V2.5,deepseek,True,16.02,,False,False,1,,,,17.8,,,,,,,
+2026-12-30,starcoderbase-7b,Starcoderbase 7B,other,True,14.48,,False,False,1,,,,,21.3,,,,,,
+2026-12-30,gemma-1.1-2b,Gemma 1.1 2B,google,True,13.94,,False,False,1,,,,,20.5,,,,,,
+2026-12-30,claude-2,Claude 2,anthropic,False,12.73,,False,False,2,,4.4,3.0,,61.6,,,,,,
+2026-12-30,codegen2-7b,Codegen2 7B,other,False,12.04,,False,False,1,,,,,17.7,,,,,,
+2026-12-30,yi-lightning,Yi Lightning,other,True,11.61,,False,False,1,,,,12.9,,,,,,,
+2026-12-30,codegen2-16b,Codegen2 16B,other,False,11.22,,False,False,1,,,,,16.5,,,,,,
+2026-12-30,starcoderbase-3b,Starcoderbase 3B,other,True,10.81,,False,False,1,,,,,15.9,,,,,,
+2026-12-30,vicuna-13b,Vicuna 13B,other,False,10.81,,False,False,1,,,,,15.9,,,,,,
+2026-12-30,command-a-03-2025-quality,Command A 03 2025 Quality,cohere,True,10.8,,False,False,1,,,,12.0,,,,,,,
+2026-12-30,gpt-3.5,GPT 3.5,openai,False,10.36,,False,False,2,,0.4,0.33,,66.5,,,,,,
+2026-12-30,codestral-25.01,Codestral 25.01,mistral,True,9.99,,False,False,1,,,,11.1,,,,,,,
+2026-12-30,santacoder-1.1b,Santacoder 1.1b,other,False,9.52,,False,False,1,,,,,14.0,,,,,,
+2026-12-30,openhands-lm-32b-v0.1,Openhands Lm 32B V0.1,other,False,9.18,,False,False,1,,,,10.2,,,,,,,
+2026-12-30,llama-4-scout,Llama 4 Scout,meta,True,9.06,16.65,False,False,1,,9.06,,,,0.1,0.3,0.15,1.087,1310720,meta-llama/llama-4-scout
+2026-12-30,codegen2-3b,Codegen2 3B,other,False,8.7,,False,False,1,,,,,12.8,,,,,,
+2026-12-30,incoder-6.7b,Incoder 6.7b,other,False,8.3,,False,False,1,,,,,12.2,,,,,,
+2026-12-30,starcoderbase-1b,Starcoderbase 1B,other,True,8.3,,False,False,1,,,,,12.2,,,,,,
+2026-12-30,gpt-4.1-nano,GPT 4.1 Nano,openai,False,8.01,13.95,False,False,1,,,,8.9,,0.1,0.4,0.175,1.269,1047576,openai/gpt-4.1-nano
+2026-12-30,vicuna-7b,Vicuna 7B,other,False,7.89,,False,False,1,,,,,11.6,,,,,,
+2026-12-30,gpt-j-6b,GPT J 6B,openai,False,7.48,,False,False,1,,,,,11.0,,,,,,
+2026-12-30,incoder-1.3b,Incoder 1.3b,other,False,7.48,,False,False,1,,,,,11.0,,,,,,
+2026-12-30,codegen2-1b,Codegen2 1B,other,False,6.19,,False,False,1,,,,,9.1,,,,,,
+2026-12-30,gpt-neo-2.7b,GPT Neo 2.7b,openai,False,4.56,,False,False,1,,,,,6.7,,,,,,
+2026-12-30,gemma-3-27b,Gemma 3 27B,google,True,4.41,7.72,False,False,1,,,,4.9,,0.08,0.45,0.1725,1.251,131072,google/gemma-3-27b-it
+2026-12-30,polycoder-2.7b,Polycoder 2.7b,other,False,4.15,,False,False,1,,,,,6.1,,,,,,
+2026-12-30,zyte-1b,Zyte 1B,other,False,3.16,,False,False,1,,,,,4.65,,,,,,
+2026-12-30,stablelm-7b,Stablelm 7B,other,False,1.63,,False,False,1,,,,,2.4,,,,,,
+2026-12-30,swe-llama-7b,Swe Llama 7B,meta,False,1.4,,False,False,1,,1.4,1.33,,,,,,,,
+2026-12-30,swe-llama-13b,Swe Llama 13B,meta,False,1.2,,False,False,1,,1.2,1.0,,,,,,,,
