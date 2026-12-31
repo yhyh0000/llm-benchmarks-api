@@ -3,7 +3,7 @@
 [![Auto Sync](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sync.yml/badge.svg)](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sync.yml)
 [![SLA Monitor](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sla.yml/badge.svg)](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sla.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Models](https://img.shields.io/badge/Benchmarked-273%20Models-0284c7.svg)](#top-35-综合跑分与性价比总榜)
+[![Models](https://img.shields.io/badge/Benchmarked-271%20Models-0284c7.svg)](#top-35-综合跑分与性价比总榜)
 [![Pricing Catalog](https://img.shields.io/badge/Live%20Pricing-326%20Models-10b981.svg)](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-6366f1.svg)](#-ai-agent--mcp-server免-api-key)
 
@@ -21,13 +21,13 @@
 
 ---
 
-## 📊 数据概览（更新时间：2026-12-30 14:58 北京时间）
+## 📊 数据概览（更新时间：2026-12-31 15:03 北京时间）
 
 | 指标 | 数值 |
 |---|---|
-| 已归一化入榜模型数（开源 / 闭源） | **273**（🟢 113 / 🔵 160） |
+| 已归一化入榜模型数（开源 / 闭源） | **271**（🟢 113 / 🔵 158） |
 | 成功匹配实时定价的模型数 | **74** |
-| 帕累托最优性价比冠军数（🏆） | **12**（综合最优）/ **9**（开源最优） |
+| 帕累托最优性价比冠军数（🏆） | **10**（综合最优）/ **9**（开源最优） |
 | 实时定价库总模型数（OpenRouter） | **326** |
 | 数据源 | LiveBench (`table_2026_06_25.csv`) · SWE-bench · Aider Polyglot · EvalPlus · OpenRouter |
 
@@ -85,7 +85,7 @@ print(df[df["is_pareto_optimal"] == True][["name", "composite_score", "blended_p
 
 ## Top 35 综合跑分与性价比总榜
 
-> 🏆 表示该模型位于 **帕累托最优前沿（Pareto Frontier）** —— 在同等或更低价格下，没有任何模型综合跑分超过它。完整 273 个模型请查看 [在线大屏](https://yhyh0000.github.io/llm-benchmarks-api/) 或 [`latest.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json)。
+> 🏆 表示该模型位于 **帕累托最优前沿（Pareto Frontier）** —— 在同等或更低价格下，没有任何模型综合跑分超过它。完整 271 个模型请查看 [在线大屏](https://yhyh0000.github.io/llm-benchmarks-api/) 或 [`latest.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json)。
 
 | # | 模型 | 厂商 | 类型 | 综合分 | LiveBench | SWE-Verified | Aider | EvalPlus | 综合价($/1M) | 上下文 |
 |---:|------|------|------|------:|---------:|------------:|------:|---------:|-----------:|------:|
@@ -101,18 +101,18 @@ print(df[df["is_pareto_optimal"] == True][["name", "composite_score", "blended_p
 | 10 | **GPT 5** 🏆 | openai | 🔵 闭源 | **76.4** | - | 74.4 | 88.0 | - | $3.44 | 400K |
 | 11 | **Claude Opus 4.5** | anthropic | 🔵 闭源 | **75.86** | 72.94 | 79.2 | - | - | $10.00 | 200K |
 | 12 | **Claude Sonnet 5** | anthropic | 🔵 闭源 | **75.51** | 75.51 | - | - | - | $4.00 | 1000K |
-| 13 | **Gemini 3.5 Flash** 🏆 | google | 🔵 闭源 | **75.44** | 75.44 | - | - | - | $3.38 | 1048K |
-| 14 | **Claude Opus 4.6** | anthropic | 🔵 闭源 | **75.35** | 75.13 | 75.6 | - | - | $10.00 | 1000K |
-| 15 | **GPT 5.1 Codex Max** | openai | 🔵 闭源 | **74.36** | 74.36 | - | - | - | $3.44 | 400K |
-| 16 | **Gemini 3 Flash** 🏆 | google | 🔵 闭源 | **74.33** | 73.05 | 75.8 | - | - | $1.12 | 1048K |
-| 17 | **Qwen3.7 Max** | qwen | 🟢 开源 | **74.1** | 74.1 | - | - | - | $2.21 | 1000K |
-| 18 | **GPT 5.2** | openai | 🔵 闭源 | **74.07** | 75.19 | 72.8 | - | - | $4.81 | 128K |
+| 13 | **Claude Opus 4.6** | anthropic | 🔵 闭源 | **75.35** | 75.13 | 75.6 | - | - | $10.00 | 1000K |
+| 14 | **GPT 5.1 Codex Max** | openai | 🔵 闭源 | **74.36** | 74.36 | - | - | - | $3.44 | 400K |
+| 15 | **Gemini 3 Flash** 🏆 | google | 🔵 闭源 | **74.33** | 73.05 | 75.8 | - | - | $1.12 | 1048K |
+| 16 | **Qwen3.7 Max** | qwen | 🟢 开源 | **74.1** | 74.1 | - | - | - | $2.21 | 1000K |
+| 17 | **GPT 5.2** | openai | 🔵 闭源 | **74.07** | 75.19 | 72.8 | - | - | $4.81 | 128K |
+| 18 | **Gemini 3.5 Flash** | google | 🔵 闭源 | **73.74** | 75.44 | 71.8 | - | - | $3.38 | 1048K |
 | 19 | **Gemini 3 Pro Preview 11 2025** | google | 🔵 闭源 | **73.55** | 73.55 | - | - | - | - | - |
 | 20 | **GPT 5.2 Codex** | openai | 🔵 闭源 | **73.46** | 74.03 | 72.8 | - | - | $4.81 | 400K |
 | 21 | **Claude Sonnet 4.6** | anthropic | 🔵 闭源 | **73.41** | 73.41 | - | - | - | $6.00 | 1000K |
 | 22 | **GLM 5.2** | zhipu | 🟢 开源 | **73.38** | 73.38 | - | - | - | $1.35 | 1048K |
 | 23 | **GPT 5.3 Codex** | openai | 🔵 闭源 | **73.18** | 73.18 | - | - | - | $4.81 | 400K |
-| 24 | **DeepSeek V4 Pro** 🏆 | deepseek | 🟢 开源 | **72.55** | 72.55 | - | - | - | $1.10 | 1048K |
+| 24 | **DeepSeek V4 Pro** | deepseek | 🟢 开源 | **72.55** | 72.55 | - | - | - | $1.62 | 1048K |
 | 25 | **Grok 4** | x-ai | 🔵 闭源 | **71.64** | - | - | 79.6 | - | - | - |
 | 26 | **GPT 5 Pro** | openai | 🔵 闭源 | **71.29** | 71.29 | - | - | - | $3.44 | 400K |
 | 27 | **Claude Sonnet 4.5** | anthropic | 🔵 闭源 | **71.13** | 67.91 | 74.8 | - | - | $6.00 | 1000K |

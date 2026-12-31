@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "gpt-5-mini",
   "slug": "gpt-5-mini",
   "name": "GPT 5 Mini",
@@ -25,7 +25,7 @@
     "livebench_reasoning": 66.42,
     "swebench_verified": 59.8,
     "swebench_lite": null,
-    "swebench_multilingual": 39.7,
+    "swebench_multilingual": 39.67,
     "aider_polyglot": null,
     "evalplus": null,
     "humaneval_plus": null,

@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "gpt-4o",
   "slug": "gpt-4o",
   "name": "GPT 4o",
@@ -24,7 +24,7 @@
     "livebench_math": null,
     "livebench_reasoning": null,
     "swebench_verified": 38.8,
-    "swebench_lite": 38.0,
+    "swebench_lite": 34.0,
     "swebench_multilingual": null,
     "aider_polyglot": 23.1,
     "evalplus": 79.7,

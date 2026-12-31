@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "gemini-3.5-flash",
   "slug": "gemini-3-5-flash",
   "name": "Gemini 3.5 Flash",
@@ -12,26 +12,27 @@
   "blended_per_1m_usd": 3.375,
   "blended_per_1m_cny": 24.469,
   "cache_read_per_1m_usd": 0.15,
-  "composite_score": 75.44,
-  "value_score": 48.57,
-  "benchmark_count": 1,
+  "composite_score": 73.74,
+  "value_score": 47.47,
+  "benchmark_count": 2,
   "has_modern_benchmark": true,
-  "is_pareto_optimal": true,
+  "is_pareto_optimal": false,
   "is_pareto_open": false,
   "benchmarks": {
     "livebench": 75.44,
     "livebench_coding": 60.67,
     "livebench_math": 88.24,
     "livebench_reasoning": 79.05,
-    "swebench_verified": null,
+    "swebench_verified": 71.8,
     "swebench_lite": null,
-    "swebench_multilingual": null,
+    "swebench_multilingual": 67.0,
     "aider_polyglot": null,
     "evalplus": null,
     "humaneval_plus": null,
     "mbpp_plus": null
   },
   "raw_aliases": [
+    "Gemini 3.5 Flash",
     "gemini-3.5-flash-high",
     "google/gemini-3.5-flash"
   ]

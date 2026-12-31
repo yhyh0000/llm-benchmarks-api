@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "minimax-m2.5",
   "slug": "minimax-m2-5",
   "name": "MiniMax M2.5",
@@ -25,7 +25,7 @@
     "livebench_reasoning": 50.39,
     "swebench_verified": 75.8,
     "swebench_lite": null,
-    "swebench_multilingual": 68.3,
+    "swebench_multilingual": 67.67,
     "aider_polyglot": null,
     "evalplus": null,
     "humaneval_plus": null,

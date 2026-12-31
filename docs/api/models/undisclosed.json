@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "undisclosed",
   "slug": "undisclosed",
   "name": "Undisclosed",
@@ -24,7 +24,7 @@
     "livebench_math": null,
     "livebench_reasoning": null,
     "swebench_verified": 70.6,
-    "swebench_lite": 55.0,
+    "swebench_lite": 49.0,
     "swebench_multilingual": null,
     "aider_polyglot": null,
     "evalplus": null,

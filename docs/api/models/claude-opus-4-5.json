@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "claude-opus-4.5",
   "slug": "claude-opus-4-5",
   "name": "Claude Opus 4.5",
@@ -25,7 +25,7 @@
     "livebench_reasoning": 84.04,
     "swebench_verified": 79.2,
     "swebench_lite": null,
-    "swebench_multilingual": 70.7,
+    "swebench_multilingual": 70.67,
     "aider_polyglot": null,
     "evalplus": null,
     "humaneval_plus": null,

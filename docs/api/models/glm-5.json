@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-30 14:58",
+  "update_time_bjt": "2026-12-31 15:03",
   "key": "glm-5",
   "slug": "glm-5",
   "name": "GLM 5",
@@ -25,7 +25,7 @@
     "livebench_reasoning": 68.94,
     "swebench_verified": 72.8,
     "swebench_lite": null,
-    "swebench_multilingual": 69.7,
+    "swebench_multilingual": 69.67,
     "aider_polyglot": null,
     "evalplus": null,
     "humaneval_plus": null,
