@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 09:33",
   "count": 417,
   "incidents": [
     {
@@ -8,10 +8,10 @@
       "provider_name": "GitHub (Copilot)",
       "title": "Run start delays for Actions runners",
       "impact": "minor",
-      "status": "investigating",
+      "status": "resolved",
       "created_at": "2026-12-30T20:05:27.813Z",
-      "resolved_at": "",
-      "duration_minutes": 227.8,
+      "resolved_at": "2026-12-31T00:19:06.319Z",
+      "duration_minutes": 253.6,
       "url": "https://stspg.io/8nth7qgx66br"
     },
     {
@@ -443,7 +443,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 18267.5,
+      "duration_minutes": 18367.4,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
