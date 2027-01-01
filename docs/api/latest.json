@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repo": "yhyh0000/llm-benchmarks-api",
-  "update_time_bjt": "2026-12-31 15:03",
+  "update_time_bjt": "2027-01-01 15:27",
   "usd_to_cny": 7.25,
   "sources": {
     "openrouter": "https://openrouter.ai/api/v1/models",
@@ -11,15 +11,89 @@
     "evalplus": "evalplus/evalplus.github.io (HumanEval+/MBPP+)"
   },
   "stats": {
-    "total_benchmarked_models": 271,
-    "open_weights_count": 113,
-    "closed_count": 158,
-    "priced_benchmarked_models": 74,
-    "pareto_optimal_count": 10,
-    "pareto_open_count": 9,
-    "pricing_catalog_count": 326
+    "total_benchmarked_models": 280,
+    "open_weights_count": 120,
+    "closed_count": 160,
+    "priced_benchmarked_models": 82,
+    "pareto_optimal_count": 8,
+    "pareto_open_count": 8,
+    "pricing_catalog_count": 324
   },
   "models": [
+    {
+      "key": "kimi-k3",
+      "slug": "kimi-k3",
+      "name": "Kimi K3",
+      "provider": "moonshot",
+      "open_weights": true,
+      "openrouter_id": "moonshotai/kimi-k3",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.192,
+      "output_per_1m_usd": 15.9,
+      "blended_per_1m_usd": 4.119,
+      "blended_per_1m_cny": 29.863,
+      "cache_read_per_1m_usd": 0.182,
+      "composite_score": 88.67,
+      "value_score": 54.22,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": true,
+      "is_pareto_open": true,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": null,
+        "swebench_lite": 88.67,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "Kimi K3",
+        "moonshotai/kimi-k3"
+      ]
+    },
+    {
+      "key": "claude-fable-5.1",
+      "slug": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "provider": "anthropic",
+      "open_weights": false,
+      "openrouter_id": "anthropic/claude-fable-5.1",
+      "context_length": 1000000,
+      "input_per_1m_usd": 10.0,
+      "output_per_1m_usd": 50.0,
+      "blended_per_1m_usd": 20.0,
+      "blended_per_1m_cny": 145.0,
+      "cache_read_per_1m_usd": 0.25,
+      "composite_score": 88.67,
+      "value_score": 38.46,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": null,
+        "swebench_lite": 88.67,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "Claude Fable 5.1",
+        "anthropic/claude-fable-5.1"
+      ]
+    },
     {
       "key": "gpt-5.5",
       "slug": "gpt-5-5",
@@ -37,7 +111,7 @@
       "value_score": 39.11,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
+      "is_pareto_optimal": false,
       "is_pareto_open": false,
       "benchmarks": {
         "livebench": 80.53,
@@ -95,43 +169,6 @@
       ]
     },
     {
-      "key": "claude-opus-4.8",
-      "slug": "claude-opus-4-8",
-      "name": "Claude Opus 4.8",
-      "provider": "anthropic",
-      "open_weights": false,
-      "openrouter_id": "anthropic/claude-opus-4.8",
-      "context_length": 1000000,
-      "input_per_1m_usd": 5.0,
-      "output_per_1m_usd": 25.0,
-      "blended_per_1m_usd": 10.0,
-      "blended_per_1m_cny": 72.5,
-      "cache_read_per_1m_usd": 0.5,
-      "composite_score": 79.81,
-      "value_score": 39.73,
-      "benchmark_count": 1,
-      "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
-      "is_pareto_open": false,
-      "benchmarks": {
-        "livebench": 79.81,
-        "livebench_coding": 65.34,
-        "livebench_math": 95.32,
-        "livebench_reasoning": 93.41,
-        "swebench_verified": null,
-        "swebench_lite": null,
-        "swebench_multilingual": null,
-        "aider_polyglot": null,
-        "evalplus": null,
-        "humaneval_plus": null,
-        "mbpp_plus": null
-      },
-      "raw_aliases": [
-        "anthropic/claude-opus-4.8",
-        "claude-opus-4-8-xhigh-effort"
-      ]
-    },
-    {
       "key": "gpt-5.4",
       "slug": "gpt-5-4",
       "name": "GPT 5.4",
@@ -148,7 +185,7 @@
       "value_score": 44.64,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
+      "is_pareto_optimal": false,
       "is_pareto_open": false,
       "benchmarks": {
         "livebench": 78.8,
@@ -221,7 +258,7 @@
       "value_score": 46.74,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
+      "is_pareto_optimal": false,
       "is_pareto_open": false,
       "benchmarks": {
         "livebench": 78.15,
@@ -239,6 +276,44 @@
       "raw_aliases": [
         "gemini-3.1-pro-preview-high",
         "google/gemini-3.1-pro-preview"
+      ]
+    },
+    {
+      "key": "claude-opus-4.8",
+      "slug": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "provider": "anthropic",
+      "open_weights": false,
+      "openrouter_id": "anthropic/claude-opus-4.8",
+      "context_length": 1000000,
+      "input_per_1m_usd": 5.0,
+      "output_per_1m_usd": 25.0,
+      "blended_per_1m_usd": 10.0,
+      "blended_per_1m_cny": 72.5,
+      "cache_read_per_1m_usd": 0.5,
+      "composite_score": 77.7,
+      "value_score": 38.68,
+      "benchmark_count": 2,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": 79.81,
+        "livebench_coding": 65.34,
+        "livebench_math": 95.32,
+        "livebench_reasoning": 93.41,
+        "swebench_verified": null,
+        "swebench_lite": 74.33,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "Claude Opus 4.8",
+        "anthropic/claude-opus-4.8",
+        "claude-opus-4-8-xhigh-effort"
       ]
     },
     {
@@ -387,6 +462,42 @@
         "GPT-5",
         "gpt-5 (high)",
         "openai/gpt-5"
+      ]
+    },
+    {
+      "key": "kat-coder",
+      "slug": "kat-coder",
+      "name": "Kat Coder",
+      "provider": "kwaipilot",
+      "open_weights": false,
+      "openrouter_id": null,
+      "context_length": 0,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "blended_per_1m_usd": null,
+      "blended_per_1m_cny": null,
+      "cache_read_per_1m_usd": null,
+      "composite_score": 76.4,
+      "value_score": null,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": 76.4,
+        "swebench_lite": null,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "KAT-Coder"
       ]
     },
     {
@@ -839,6 +950,44 @@
       ]
     },
     {
+      "key": "claude-sonnet-4.5",
+      "slug": "claude-sonnet-4-5",
+      "name": "Claude Sonnet 4.5",
+      "provider": "anthropic",
+      "open_weights": false,
+      "openrouter_id": "anthropic/claude-sonnet-4.5",
+      "context_length": 1000000,
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "blended_per_1m_usd": 6.0,
+      "blended_per_1m_cny": 43.5,
+      "cache_read_per_1m_usd": 0.3,
+      "composite_score": 73.27,
+      "value_score": 40.88,
+      "benchmark_count": 2,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": 67.91,
+        "livebench_coding": 64.14,
+        "livebench_math": 79.31,
+        "livebench_reasoning": 70.04,
+        "swebench_verified": 79.4,
+        "swebench_lite": 51.67,
+        "swebench_multilingual": 67.0,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "Claude 4.5 Sonnet",
+        "anthropic/claude-sonnet-4.5",
+        "claude-sonnet-4-5-20250929-thinking-64k"
+      ]
+    },
+    {
       "key": "gpt-5.3-codex",
       "slug": "gpt-5-3-codex",
       "name": "GPT 5.3 Codex",
@@ -910,6 +1059,43 @@
       "raw_aliases": [
         "deepseek-v4-pro",
         "deepseek/deepseek-v4-pro"
+      ]
+    },
+    {
+      "key": "deepseek-v4.1-flash",
+      "slug": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "deepseek",
+      "open_weights": true,
+      "openrouter_id": "deepseek/deepseek-v4.1-flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.13,
+      "output_per_1m_usd": 0.59,
+      "blended_per_1m_usd": 0.245,
+      "blended_per_1m_cny": 1.776,
+      "cache_read_per_1m_usd": 0.002,
+      "composite_score": 72.0,
+      "value_score": 111.05,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": true,
+      "is_pareto_open": true,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": null,
+        "swebench_lite": 72.0,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "DeepSeek V4.1 Flash",
+        "deepseek/deepseek-v4.1-flash"
       ]
     },
     {
@@ -986,44 +1172,6 @@
       ]
     },
     {
-      "key": "claude-sonnet-4.5",
-      "slug": "claude-sonnet-4-5",
-      "name": "Claude Sonnet 4.5",
-      "provider": "anthropic",
-      "open_weights": false,
-      "openrouter_id": "anthropic/claude-sonnet-4.5",
-      "context_length": 1000000,
-      "input_per_1m_usd": 3.0,
-      "output_per_1m_usd": 15.0,
-      "blended_per_1m_usd": 6.0,
-      "blended_per_1m_cny": 43.5,
-      "cache_read_per_1m_usd": 0.3,
-      "composite_score": 71.13,
-      "value_score": 39.68,
-      "benchmark_count": 2,
-      "has_modern_benchmark": true,
-      "is_pareto_optimal": false,
-      "is_pareto_open": false,
-      "benchmarks": {
-        "livebench": 67.91,
-        "livebench_coding": 64.14,
-        "livebench_math": 79.31,
-        "livebench_reasoning": 70.04,
-        "swebench_verified": 74.8,
-        "swebench_lite": null,
-        "swebench_multilingual": 67.0,
-        "aider_polyglot": null,
-        "evalplus": null,
-        "humaneval_plus": null,
-        "mbpp_plus": null
-      },
-      "raw_aliases": [
-        "Claude 4.5 Sonnet",
-        "anthropic/claude-sonnet-4.5",
-        "claude-sonnet-4-5-20250929-thinking-64k"
-      ]
-    },
-    {
       "key": "kimi-k2.6",
       "slug": "kimi-k2-6",
       "name": "Kimi K2.6",
@@ -1041,7 +1189,7 @@
       "benchmark_count": 1,
       "has_modern_benchmark": true,
       "is_pareto_optimal": false,
-      "is_pareto_open": true,
+      "is_pareto_open": false,
       "benchmarks": {
         "livebench": 70.9,
         "livebench_coding": 59.58,
@@ -1077,7 +1225,7 @@
       "value_score": 86.28,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
+      "is_pareto_optimal": false,
       "is_pareto_open": false,
       "benchmarks": {
         "livebench": 70.85,
@@ -1152,7 +1300,7 @@
       "benchmark_count": 2,
       "has_modern_benchmark": true,
       "is_pareto_optimal": false,
-      "is_pareto_open": true,
+      "is_pareto_open": false,
       "benchmarks": {
         "livebench": 68.7,
         "livebench_coding": 62.45,
@@ -1206,6 +1354,44 @@
       },
       "raw_aliases": [
         "Undisclosed"
+      ]
+    },
+    {
+      "key": "minimax-m2.5",
+      "slug": "minimax-m2-5",
+      "name": "MiniMax M2.5",
+      "provider": "minimax",
+      "open_weights": true,
+      "openrouter_id": "minimax/minimax-m2.5",
+      "context_length": 65536,
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "blended_per_1m_usd": 0.525,
+      "blended_per_1m_cny": 3.806,
+      "cache_read_per_1m_usd": 0.06,
+      "composite_score": 70.04,
+      "value_score": 81.41,
+      "benchmark_count": 2,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": 60.27,
+        "livebench_coding": 59.28,
+        "livebench_math": 77.41,
+        "livebench_reasoning": 50.39,
+        "swebench_verified": 81.2,
+        "swebench_lite": null,
+        "swebench_multilingual": 67.67,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "MiniMax M2.5",
+        "minimax-m2.5",
+        "minimax/minimax-m2.5"
       ]
     },
     {
@@ -1375,7 +1561,7 @@
       "benchmark_count": 1,
       "has_modern_benchmark": true,
       "is_pareto_optimal": false,
-      "is_pareto_open": true,
+      "is_pareto_open": false,
       "benchmarks": {
         "livebench": 68.99,
         "livebench_coding": 56.09,
@@ -1504,6 +1690,43 @@
       ]
     },
     {
+      "key": "qwen3-coder-next",
+      "slug": "qwen3-coder-next",
+      "name": "Qwen3 Coder Next",
+      "provider": "qwen",
+      "open_weights": true,
+      "openrouter_id": "qwen/qwen3-coder-next",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.12,
+      "output_per_1m_usd": 0.8,
+      "blended_per_1m_usd": 0.29,
+      "blended_per_1m_cny": 2.103,
+      "cache_read_per_1m_usd": 0.07,
+      "composite_score": 68.6,
+      "value_score": 99.39,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": 68.6,
+        "swebench_lite": null,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "Qwen3-Coder-Next",
+        "qwen/qwen3-coder-next"
+      ]
+    },
+    {
       "key": "gpt-5.1-codex",
       "slug": "gpt-5-1-codex",
       "name": "GPT 5.1 Codex",
@@ -1559,7 +1782,7 @@
       "benchmark_count": 1,
       "has_modern_benchmark": true,
       "is_pareto_optimal": false,
-      "is_pareto_open": true,
+      "is_pareto_open": false,
       "benchmarks": {
         "livebench": 67.53,
         "livebench_coding": 51.67,
@@ -1576,44 +1799,6 @@
       "raw_aliases": [
         "minimax-m3",
         "minimax/minimax-m3"
-      ]
-    },
-    {
-      "key": "minimax-m2.5",
-      "slug": "minimax-m2-5",
-      "name": "MiniMax M2.5",
-      "provider": "minimax",
-      "open_weights": true,
-      "openrouter_id": "minimax/minimax-m2.5",
-      "context_length": 65536,
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 1.2,
-      "blended_per_1m_usd": 0.525,
-      "blended_per_1m_cny": 3.806,
-      "cache_read_per_1m_usd": 0.06,
-      "composite_score": 67.52,
-      "value_score": 78.48,
-      "benchmark_count": 2,
-      "has_modern_benchmark": true,
-      "is_pareto_optimal": false,
-      "is_pareto_open": false,
-      "benchmarks": {
-        "livebench": 60.27,
-        "livebench_coding": 59.28,
-        "livebench_math": 77.41,
-        "livebench_reasoning": 50.39,
-        "swebench_verified": 75.8,
-        "swebench_lite": null,
-        "swebench_multilingual": 67.67,
-        "aider_polyglot": null,
-        "evalplus": null,
-        "humaneval_plus": null,
-        "mbpp_plus": null
-      },
-      "raw_aliases": [
-        "MiniMax M2.5",
-        "minimax-m2.5",
-        "minimax/minimax-m2.5"
       ]
     },
     {
@@ -1670,8 +1855,8 @@
       "value_score": 96.28,
       "benchmark_count": 3,
       "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
-      "is_pareto_open": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
       "benchmarks": {
         "livebench": 63.13,
         "livebench_coding": 49.85,
@@ -1693,30 +1878,30 @@
       ]
     },
     {
-      "key": "deepseek-v4-flash",
-      "slug": "deepseek-v4-flash",
-      "name": "DeepSeek V4 Flash",
-      "provider": "deepseek",
+      "key": "qwen3.5-27b",
+      "slug": "qwen3-5-27b",
+      "name": "Qwen3.5 27B",
+      "provider": "qwen",
       "open_weights": true,
-      "openrouter_id": "deepseek/deepseek-v4-flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.09,
-      "output_per_1m_usd": 0.18,
-      "blended_per_1m_usd": 0.1125,
-      "blended_per_1m_cny": 0.816,
-      "cache_read_per_1m_usd": 0.018,
-      "composite_score": 66.05,
-      "value_score": 133.47,
+      "openrouter_id": "qwen/qwen3.5-27b",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.195,
+      "output_per_1m_usd": 1.56,
+      "blended_per_1m_usd": 0.5363,
+      "blended_per_1m_cny": 3.888,
+      "cache_read_per_1m_usd": null,
+      "composite_score": 66.0,
+      "value_score": 76.12,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
-      "is_pareto_optimal": true,
-      "is_pareto_open": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
       "benchmarks": {
-        "livebench": 66.05,
-        "livebench_coding": 50.27,
-        "livebench_math": 79.65,
-        "livebench_reasoning": 71.73,
-        "swebench_verified": null,
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": 66.0,
         "swebench_lite": null,
         "swebench_multilingual": null,
         "aider_polyglot": null,
@@ -1725,8 +1910,45 @@
         "mbpp_plus": null
       },
       "raw_aliases": [
-        "deepseek-v4-flash",
-        "deepseek/deepseek-v4-flash"
+        "Qwen3.5-27B",
+        "qwen/qwen3.5-27b"
+      ]
+    },
+    {
+      "key": "glm-5.3-flash",
+      "slug": "glm-5-3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "zhipu",
+      "open_weights": true,
+      "openrouter_id": "z-ai/glm-5.3-flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.25,
+      "blended_per_1m_usd": 0.1187,
+      "blended_per_1m_cny": 0.861,
+      "cache_read_per_1m_usd": 0.015,
+      "composite_score": 65.33,
+      "value_score": 129.78,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": true,
+      "is_pareto_open": true,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": null,
+        "swebench_lite": 65.33,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "GLM-5.3-Flash",
+        "z-ai/glm-5.3-flash"
       ]
     },
     {
@@ -1791,7 +2013,7 @@
         "livebench_math": 70.5,
         "livebench_reasoning": 64.31,
         "swebench_verified": 76.8,
-        "swebench_lite": 60.33,
+        "swebench_lite": 60.67,
         "swebench_multilingual": null,
         "aider_polyglot": 61.3,
         "evalplus": null,
@@ -1959,13 +2181,13 @@
       "open_weights": true,
       "openrouter_id": "qwen/qwen3.6-27b",
       "context_length": 262144,
-      "input_per_1m_usd": 0.45,
+      "input_per_1m_usd": 0.32,
       "output_per_1m_usd": 3.2,
-      "blended_per_1m_usd": 1.1375,
-      "blended_per_1m_cny": 8.247,
-      "cache_read_per_1m_usd": 0.1,
+      "blended_per_1m_usd": 1.04,
+      "blended_per_1m_cny": 7.54,
+      "cache_read_per_1m_usd": null,
       "composite_score": 64.18,
-      "value_score": 56.98,
+      "value_score": 58.7,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
       "is_pareto_optimal": false,
@@ -2176,6 +2398,44 @@
       ]
     },
     {
+      "key": "deepseek-v4-flash",
+      "slug": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "provider": "deepseek",
+      "open_weights": true,
+      "openrouter_id": "deepseek/deepseek-v4-flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.18,
+      "blended_per_1m_usd": 0.1125,
+      "blended_per_1m_cny": 0.816,
+      "cache_read_per_1m_usd": 0.018,
+      "composite_score": 62.83,
+      "value_score": 126.97,
+      "benchmark_count": 2,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": true,
+      "is_pareto_open": true,
+      "benchmarks": {
+        "livebench": 66.05,
+        "livebench_coding": 50.27,
+        "livebench_math": 79.65,
+        "livebench_reasoning": 71.73,
+        "swebench_verified": null,
+        "swebench_lite": 57.67,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "DeepSeek V4 Flash",
+        "deepseek-v4-flash",
+        "deepseek/deepseek-v4-flash"
+      ]
+    },
+    {
       "key": "gemini-2.5-pro",
       "slug": "gemini-2-5-pro",
       "name": "Gemini 2.5 Pro",
@@ -2256,13 +2516,13 @@
       "open_weights": true,
       "openrouter_id": "google/gemma-4-31b-it",
       "context_length": 262144,
-      "input_per_1m_usd": 0.076,
-      "output_per_1m_usd": 0.127,
-      "blended_per_1m_usd": 0.0887,
-      "blended_per_1m_cny": 0.643,
-      "cache_read_per_1m_usd": 0.038,
+      "input_per_1m_usd": 0.079,
+      "output_per_1m_usd": 0.132,
+      "blended_per_1m_usd": 0.0922,
+      "blended_per_1m_cny": 0.668,
+      "cache_read_per_1m_usd": 0.039,
       "composite_score": 62.38,
-      "value_score": 135.48,
+      "value_score": 133.95,
       "benchmark_count": 1,
       "has_modern_benchmark": true,
       "is_pareto_optimal": true,
@@ -2470,6 +2730,43 @@
       ]
     },
     {
+      "key": "qwen-plus",
+      "slug": "qwen-plus",
+      "name": "Qwen Plus",
+      "provider": "qwen",
+      "open_weights": true,
+      "openrouter_id": "qwen/qwen-plus",
+      "context_length": 1000000,
+      "input_per_1m_usd": 0.26,
+      "output_per_1m_usd": 0.78,
+      "blended_per_1m_usd": 0.39,
+      "blended_per_1m_cny": 2.828,
+      "cache_read_per_1m_usd": 0.052,
+      "composite_score": 60.8,
+      "value_score": 78.87,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": false,
+      "is_pareto_open": false,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": 60.8,
+        "swebench_lite": null,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "Qwen-Plus",
+        "qwen/qwen-plus"
+      ]
+    },
+    {
       "key": "4x-scaled",
       "slug": "4x-scaled",
       "name": "4x Scaled",
@@ -2577,6 +2874,43 @@
       "raw_aliases": [
         "qwen/qwen3.6-flash",
         "qwen3.6-flash"
+      ]
+    },
+    {
+      "key": "gpt-oss-20b",
+      "slug": "gpt-oss-20b",
+      "name": "GPT OSS 20B",
+      "provider": "openai",
+      "open_weights": true,
+      "openrouter_id": "openai/gpt-oss-20b",
+      "context_length": 131072,
+      "input_per_1m_usd": 0.03,
+      "output_per_1m_usd": 0.13,
+      "blended_per_1m_usd": 0.055,
+      "blended_per_1m_cny": 0.399,
+      "cache_read_per_1m_usd": 0.03,
+      "composite_score": 60.4,
+      "value_score": 148.57,
+      "benchmark_count": 1,
+      "has_modern_benchmark": true,
+      "is_pareto_optimal": true,
+      "is_pareto_open": true,
+      "benchmarks": {
+        "livebench": null,
+        "livebench_coding": null,
+        "livebench_math": null,
+        "livebench_reasoning": null,
+        "swebench_verified": 60.4,
+        "swebench_lite": null,
+        "swebench_multilingual": null,
+        "aider_polyglot": null,
+        "evalplus": null,
+        "humaneval_plus": null,
+        "mbpp_plus": null
+      },
+      "raw_aliases": [
+        "gpt-oss-20b",
+        "openai/gpt-oss-20b"
       ]
     },
     {

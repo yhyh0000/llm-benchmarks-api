@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-31 15:03",
+  "update_time_bjt": "2027-01-01 15:27",
   "key": "claude-sonnet-4",
   "slug": "claude-sonnet-4",
   "name": "Claude Sonnet 4",
@@ -24,7 +24,7 @@
     "livebench_math": 70.5,
     "livebench_reasoning": 64.31,
     "swebench_verified": 76.8,
-    "swebench_lite": 60.33,
+    "swebench_lite": 60.67,
     "swebench_multilingual": null,
     "aider_polyglot": 61.3,
     "evalplus": null,

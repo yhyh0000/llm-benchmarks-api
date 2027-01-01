@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2027-01-01 15:27",
+  "key": "qwen-plus",
+  "slug": "qwen-plus",
+  "name": "Qwen Plus",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen-plus",
+  "context_length": 1000000,
+  "input_per_1m_usd": 0.26,
+  "output_per_1m_usd": 0.78,
+  "blended_per_1m_usd": 0.39,
+  "blended_per_1m_cny": 2.828,
+  "cache_read_per_1m_usd": 0.052,
+  "composite_score": 60.8,
+  "value_score": 78.87,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 60.8,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Qwen-Plus",
+    "qwen/qwen-plus"
+  ]
+}

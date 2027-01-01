@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2027-01-01 15:27",
+  "key": "deepseek-v4.1-flash",
+  "slug": "deepseek-v4-1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "provider": "deepseek",
+  "open_weights": true,
+  "openrouter_id": "deepseek/deepseek-v4.1-flash",
+  "context_length": 1048576,
+  "input_per_1m_usd": 0.13,
+  "output_per_1m_usd": 0.59,
+  "blended_per_1m_usd": 0.245,
+  "blended_per_1m_cny": 1.776,
+  "cache_read_per_1m_usd": 0.002,
+  "composite_score": 72.0,
+  "value_score": 111.05,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": true,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": 72.0,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "DeepSeek V4.1 Flash",
+    "deepseek/deepseek-v4.1-flash"
+  ]
+}

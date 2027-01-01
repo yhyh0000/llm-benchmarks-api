@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2027-01-01 15:27",
+  "key": "qwen3-coder-next",
+  "slug": "qwen3-coder-next",
+  "name": "Qwen3 Coder Next",
+  "provider": "qwen",
+  "open_weights": true,
+  "openrouter_id": "qwen/qwen3-coder-next",
+  "context_length": 262144,
+  "input_per_1m_usd": 0.12,
+  "output_per_1m_usd": 0.8,
+  "blended_per_1m_usd": 0.29,
+  "blended_per_1m_cny": 2.103,
+  "cache_read_per_1m_usd": 0.07,
+  "composite_score": 68.6,
+  "value_score": 99.39,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 68.6,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Qwen3-Coder-Next",
+    "qwen/qwen3-coder-next"
+  ]
+}

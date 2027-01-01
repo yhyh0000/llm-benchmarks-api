@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2027-01-01 15:27",
+  "key": "kimi-k3",
+  "slug": "kimi-k3",
+  "name": "Kimi K3",
+  "provider": "moonshot",
+  "open_weights": true,
+  "openrouter_id": "moonshotai/kimi-k3",
+  "context_length": 1048576,
+  "input_per_1m_usd": 0.192,
+  "output_per_1m_usd": 15.9,
+  "blended_per_1m_usd": 4.119,
+  "blended_per_1m_cny": 29.863,
+  "cache_read_per_1m_usd": 0.182,
+  "composite_score": 88.67,
+  "value_score": 54.22,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": true,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": null,
+    "swebench_lite": 88.67,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "Kimi K3",
+    "moonshotai/kimi-k3"
+  ]
+}

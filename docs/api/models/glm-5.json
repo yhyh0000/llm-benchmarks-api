@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-31 15:03",
+  "update_time_bjt": "2027-01-01 15:27",
   "key": "glm-5",
   "slug": "glm-5",
   "name": "GLM 5",
@@ -17,7 +17,7 @@
   "benchmark_count": 2,
   "has_modern_benchmark": true,
   "is_pareto_optimal": false,
-  "is_pareto_open": true,
+  "is_pareto_open": false,
   "benchmarks": {
     "livebench": 68.7,
     "livebench_coding": 62.45,

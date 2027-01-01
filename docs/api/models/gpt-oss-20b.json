@@ -1,0 +1,38 @@
+{
+  "update_time_bjt": "2027-01-01 15:27",
+  "key": "gpt-oss-20b",
+  "slug": "gpt-oss-20b",
+  "name": "GPT OSS 20B",
+  "provider": "openai",
+  "open_weights": true,
+  "openrouter_id": "openai/gpt-oss-20b",
+  "context_length": 131072,
+  "input_per_1m_usd": 0.03,
+  "output_per_1m_usd": 0.13,
+  "blended_per_1m_usd": 0.055,
+  "blended_per_1m_cny": 0.399,
+  "cache_read_per_1m_usd": 0.03,
+  "composite_score": 60.4,
+  "value_score": 148.57,
+  "benchmark_count": 1,
+  "has_modern_benchmark": true,
+  "is_pareto_optimal": true,
+  "is_pareto_open": true,
+  "benchmarks": {
+    "livebench": null,
+    "livebench_coding": null,
+    "livebench_math": null,
+    "livebench_reasoning": null,
+    "swebench_verified": 60.4,
+    "swebench_lite": null,
+    "swebench_multilingual": null,
+    "aider_polyglot": null,
+    "evalplus": null,
+    "humaneval_plus": null,
+    "mbpp_plus": null
+  },
+  "raw_aliases": [
+    "gpt-oss-20b",
+    "openai/gpt-oss-20b"
+  ]
+}

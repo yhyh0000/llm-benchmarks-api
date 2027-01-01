@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-31 15:03",
+  "update_time_bjt": "2027-01-01 15:27",
   "key": "deepseek-v3.2",
   "slug": "deepseek-v3-2",
   "name": "DeepSeek V3.2",
@@ -16,8 +16,8 @@
   "value_score": 96.28,
   "benchmark_count": 3,
   "has_modern_benchmark": true,
-  "is_pareto_optimal": true,
-  "is_pareto_open": true,
+  "is_pareto_optimal": false,
+  "is_pareto_open": false,
   "benchmarks": {
     "livebench": 63.13,
     "livebench_coding": 49.85,

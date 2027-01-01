@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-31 15:03",
+  "update_time_bjt": "2027-01-01 15:27",
   "key": "deepseek-v4-flash",
   "slug": "deepseek-v4-flash",
   "name": "DeepSeek V4 Flash",
@@ -12,9 +12,9 @@
   "blended_per_1m_usd": 0.1125,
   "blended_per_1m_cny": 0.816,
   "cache_read_per_1m_usd": 0.018,
-  "composite_score": 66.05,
-  "value_score": 133.47,
-  "benchmark_count": 1,
+  "composite_score": 62.83,
+  "value_score": 126.97,
+  "benchmark_count": 2,
   "has_modern_benchmark": true,
   "is_pareto_optimal": true,
   "is_pareto_open": true,
@@ -24,7 +24,7 @@
     "livebench_math": 79.65,
     "livebench_reasoning": 71.73,
     "swebench_verified": null,
-    "swebench_lite": null,
+    "swebench_lite": 57.67,
     "swebench_multilingual": null,
     "aider_polyglot": null,
     "evalplus": null,
@@ -32,6 +32,7 @@
     "mbpp_plus": null
   },
   "raw_aliases": [
+    "DeepSeek V4 Flash",
     "deepseek-v4-flash",
     "deepseek/deepseek-v4-flash"
   ]
