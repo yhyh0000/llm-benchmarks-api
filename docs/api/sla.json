@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2027-01-01 10:59",
+  "update_time_bjt": "2027-01-01 18:50",
   "summary": {
     "total_providers": 11,
-    "operational_count": 9,
-    "degraded_count": 2,
-    "avg_sla_30d_pct": 96.791,
+    "operational_count": 10,
+    "degraded_count": 1,
+    "avg_sla_30d_pct": 96.797,
     "total_archived_incidents": 420
   },
   "providers": [
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 189,
+      "probe_ms": 239,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 22,
       "incidents_90d": 26,
@@ -215,37 +215,19 @@
       "name": "Anthropic (Claude)",
       "category": "LLM Provider",
       "status_url": "https://status.anthropic.com",
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "total_components": 10,
-      "degraded_components": [
-        {
-          "name": "claude.ai",
-          "status": "degraded_performance"
-        }
-      ],
-      "active_incidents": [
-        {
-          "id": "anthropic-69zc2j27fhhf",
-          "provider_id": "anthropic",
-          "provider_name": "Anthropic (Claude)",
-          "title": "Some purchases in the Claude iOS app failed or were delayed",
-          "impact": "minor",
-          "status": "monitoring",
-          "created_at": "2026-12-31T17:31:41.659Z",
-          "resolved_at": "",
-          "duration_minutes": 568.2,
-          "url": "https://stspg.io/zl2sv0ql20c3"
-        }
-      ],
-      "probe_ms": 147,
+      "degraded_components": [],
+      "active_incidents": [],
+      "probe_ms": 105,
       "badge_svg": "badges/sla-anthropic.svg",
-      "incidents_30d": 8,
+      "incidents_30d": 7,
       "incidents_90d": 41,
-      "downtime_min_30d": 1235.6,
-      "downtime_min_90d": 9214.2,
-      "sla_30d_pct": 97.14,
-      "sla_90d_pct": 92.89,
+      "downtime_min_30d": 1208.5,
+      "downtime_min_90d": 9223.8,
+      "sla_30d_pct": 97.203,
+      "sla_90d_pct": 92.883,
       "daily_30d": [
         {
           "date": "2026-12-03",
@@ -419,7 +401,7 @@
           "date": "2026-12-31",
           "impact": "minor",
           "incidents": 1,
-          "downtime_min": 568.2
+          "downtime_min": 587.4
         },
         {
           "date": "2027-01-01",
@@ -439,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 72,
+      "probe_ms": 42,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -640,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 488,
+      "probe_ms": 400,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -841,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 205,
+      "probe_ms": 249,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1042,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 209,
+      "probe_ms": 220,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1243,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 250,
+      "probe_ms": 238,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1444,7 +1426,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 179,
+      "probe_ms": 185,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 15,
       "incidents_90d": 53,
@@ -1645,7 +1627,7 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 112,
+      "probe_ms": 81,
       "badge_svg": "badges/sla-github.svg",
       "incidents_30d": 16,
       "incidents_90d": 52,
@@ -1936,11 +1918,11 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 19894.1,
+          "duration_minutes": 20365.1,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 74,
+      "probe_ms": 44,
       "badge_svg": "badges/sla-cloudflare.svg",
       "incidents_30d": 54,
       "incidents_90d": 54,
@@ -2141,7 +2123,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 116,
+      "probe_ms": 75,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 5,
       "incidents_90d": 15,
@@ -2352,10 +2334,10 @@
       "provider_name": "Anthropic (Claude)",
       "title": "Some purchases in the Claude iOS app failed or were delayed",
       "impact": "minor",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-31T17:31:41.659Z",
-      "resolved_at": "",
-      "duration_minutes": 568.2,
+      "resolved_at": "2027-01-01T03:19:08.496Z",
+      "duration_minutes": 587.4,
       "url": "https://stspg.io/zl2sv0ql20c3"
     },
     {
@@ -2811,7 +2793,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 19894.1,
+      "duration_minutes": 20365.1,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
