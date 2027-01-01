@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2027-01-01 06:26",
+  "update_time_bjt": "2027-01-01 10:59",
   "summary": {
     "total_providers": 11,
     "operational_count": 9,
     "degraded_count": 2,
-    "avg_sla_30d_pct": 96.815,
-    "total_archived_incidents": 419
+    "avg_sla_30d_pct": 96.791,
+    "total_archived_incidents": 420
   },
   "providers": [
     {
@@ -19,21 +19,15 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 200,
+      "probe_ms": 189,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 22,
-      "incidents_90d": 25,
-      "downtime_min_30d": 3991.0,
-      "downtime_min_90d": 4035.9,
-      "sla_30d_pct": 90.762,
-      "sla_90d_pct": 96.886,
+      "incidents_90d": 26,
+      "downtime_min_30d": 3968.2,
+      "downtime_min_90d": 4050.9,
+      "sla_30d_pct": 90.814,
+      "sla_90d_pct": 96.874,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "minor",
-          "incidents": 1,
-          "downtime_min": 75.7
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -207,6 +201,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 30.0
         }
       ]
     },
@@ -234,25 +234,19 @@
           "status": "monitoring",
           "created_at": "2026-12-31T17:31:41.659Z",
           "resolved_at": "",
-          "duration_minutes": 295.0,
+          "duration_minutes": 568.2,
           "url": "https://stspg.io/zl2sv0ql20c3"
         }
       ],
-      "probe_ms": 78,
+      "probe_ms": 147,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 8,
       "incidents_90d": 41,
-      "downtime_min_30d": 1099.0,
-      "downtime_min_90d": 9077.6,
-      "sla_30d_pct": 97.456,
-      "sla_90d_pct": 92.996,
+      "downtime_min_30d": 1235.6,
+      "downtime_min_90d": 9214.2,
+      "sla_30d_pct": 97.14,
+      "sla_90d_pct": 92.89,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "minor",
-          "incidents": 1,
-          "downtime_min": 73.4
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -425,7 +419,13 @@
           "date": "2026-12-31",
           "impact": "minor",
           "incidents": 1,
-          "downtime_min": 295.0
+          "downtime_min": 568.2
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -439,7 +439,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 111,
+      "probe_ms": 72,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -448,12 +448,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 98.605,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -627,6 +621,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -640,7 +640,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 501,
+      "probe_ms": 488,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -649,12 +649,6 @@
       "sla_30d_pct": 93.832,
       "sla_90d_pct": 96.195,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -828,6 +822,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -841,7 +841,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 236,
+      "probe_ms": 205,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -850,12 +850,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 99.836,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -1026,6 +1020,12 @@
         },
         {
           "date": "2026-12-31",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
@@ -1042,7 +1042,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 232,
+      "probe_ms": 209,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1051,12 +1051,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 100.0,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -1230,6 +1224,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1243,7 +1243,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 215,
+      "probe_ms": 250,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1252,12 +1252,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 99.986,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -1431,6 +1425,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1444,7 +1444,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 125,
+      "probe_ms": 179,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 15,
       "incidents_90d": 53,
@@ -1453,12 +1453,6 @@
       "sla_30d_pct": 98.149,
       "sla_90d_pct": 97.222,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -1632,6 +1626,12 @@
           "impact": "major",
           "incidents": 1,
           "downtime_min": 41.1
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1645,7 +1645,7 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 23,
+      "probe_ms": 112,
       "badge_svg": "badges/sla-github.svg",
       "incidents_30d": 16,
       "incidents_90d": 52,
@@ -1654,12 +1654,6 @@
       "sla_30d_pct": 98.169,
       "sla_90d_pct": 97.904,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "critical",
-          "incidents": 3,
-          "downtime_min": 323.3
-        },
         {
           "date": "2026-12-03",
           "impact": "critical",
@@ -1833,6 +1827,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1936,11 +1936,11 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 19620.8,
+          "duration_minutes": 19894.1,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 286,
+      "probe_ms": 74,
       "badge_svg": "badges/sla-cloudflare.svg",
       "incidents_30d": 54,
       "incidents_90d": 54,
@@ -1949,12 +1949,6 @@
       "sla_30d_pct": 87.354,
       "sla_90d_pct": 95.785,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -2128,6 +2122,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -2141,7 +2141,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 136,
+      "probe_ms": 116,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 5,
       "incidents_90d": 15,
@@ -2150,12 +2150,6 @@
       "sla_30d_pct": 99.242,
       "sla_90d_pct": 99.178,
       "daily_30d": [
-        {
-          "date": "2026-12-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-03",
           "impact": "none",
@@ -2329,11 +2323,29 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     }
   ],
   "recent_incidents": [
+    {
+      "id": "openai-01MB7AAGHASVXSPJ2ZP2PPWX8S",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "title": "Elevated errors with ChatGPT Work and Projects",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2027-01-01T00:27:46Z",
+      "resolved_at": "2026-12-31T20:09:00Z",
+      "duration_minutes": null,
+      "url": "https://status.openai.com"
+    },
     {
       "id": "anthropic-69zc2j27fhhf",
       "provider_id": "anthropic",
@@ -2343,7 +2355,7 @@
       "status": "monitoring",
       "created_at": "2026-12-31T17:31:41.659Z",
       "resolved_at": "",
-      "duration_minutes": 295.0,
+      "duration_minutes": 568.2,
       "url": "https://stspg.io/zl2sv0ql20c3"
     },
     {
@@ -2799,7 +2811,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 19620.8,
+      "duration_minutes": 19894.1,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
@@ -3281,18 +3293,6 @@
       "resolved_at": "2026-12-11T01:06:19.875Z",
       "duration_minutes": 608.9,
       "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
-    },
-    {
-      "id": "cursor-ps_ff669d22e205588a",
-      "provider_id": "cursor",
-      "provider_name": "Cursor",
-      "title": "Elevated error rates affecting Grok Bot",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-10T12:54:30.000Z",
-      "resolved_at": "2026-12-10T14:36:53.000Z",
-      "duration_minutes": 102.4,
-      "url": "https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a"
     }
   ]
 }
