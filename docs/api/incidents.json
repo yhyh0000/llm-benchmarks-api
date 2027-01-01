@@ -1,7 +1,19 @@
 {
-  "update_time_bjt": "2027-01-01 18:50",
-  "count": 420,
+  "update_time_bjt": "2027-01-02 02:40",
+  "count": 421,
   "incidents": [
+    {
+      "id": "cloudflare-j3evxpmhjttq",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Elevated R2 Latency",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2027-01-01T17:12:57.440Z",
+      "resolved_at": "",
+      "duration_minutes": 87.8,
+      "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
+    },
     {
       "id": "openai-01MB7AAGHASVXSPJ2ZP2PPWX8S",
       "provider_id": "openai",
@@ -479,7 +491,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 20365.1,
+      "duration_minutes": 20834.9,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
