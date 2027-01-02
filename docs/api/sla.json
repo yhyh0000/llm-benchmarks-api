@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2027-01-02 02:40",
+  "update_time_bjt": "2027-01-02 08:24",
   "summary": {
     "total_providers": 11,
     "operational_count": 10,
     "degraded_count": 1,
-    "avg_sla_30d_pct": 96.845,
+    "avg_sla_30d_pct": 96.816,
     "total_archived_incidents": 421
   },
   "providers": [
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 293,
+      "probe_ms": 247,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 22,
       "incidents_90d": 26,
@@ -28,12 +28,6 @@
       "sla_30d_pct": 90.814,
       "sla_90d_pct": 96.874,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "major",
@@ -207,6 +201,12 @@
           "impact": "minor",
           "incidents": 1,
           "downtime_min": 30.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -220,7 +220,7 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 212,
+      "probe_ms": 162,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
       "incidents_90d": 41,
@@ -229,12 +229,6 @@
       "sla_30d_pct": 97.203,
       "sla_90d_pct": 92.883,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "none",
@@ -408,6 +402,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 143,
+      "probe_ms": 115,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -430,12 +430,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 98.605,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "none",
@@ -609,6 +603,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -622,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 705,
+      "probe_ms": 545,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -631,12 +631,6 @@
       "sla_30d_pct": 93.832,
       "sla_90d_pct": 96.195,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "minor",
@@ -810,6 +804,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 375,
+      "probe_ms": 295,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -832,12 +832,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 99.836,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "none",
@@ -1008,6 +1002,12 @@
         },
         {
           "date": "2027-01-01",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 397,
+      "probe_ms": 354,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1033,12 +1033,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 100.0,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "none",
@@ -1212,6 +1206,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 472,
+      "probe_ms": 355,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1234,12 +1234,6 @@
       "sla_30d_pct": 100.0,
       "sla_90d_pct": 99.986,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "none",
@@ -1413,6 +1407,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1426,7 +1426,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 230,
+      "probe_ms": 200,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 15,
       "incidents_90d": 53,
@@ -1435,12 +1435,6 @@
       "sla_30d_pct": 98.149,
       "sla_90d_pct": 97.222,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "critical",
@@ -1614,6 +1608,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1627,21 +1627,15 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 109,
+      "probe_ms": 70,
       "badge_svg": "badges/sla-github.svg",
-      "incidents_30d": 14,
+      "incidents_30d": 13,
       "incidents_90d": 52,
-      "downtime_min_30d": 517.8,
+      "downtime_min_30d": 496.7,
       "downtime_min_90d": 2716.9,
-      "sla_30d_pct": 98.801,
+      "sla_30d_pct": 98.85,
       "sla_90d_pct": 97.904,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "critical",
-          "incidents": 1,
-          "downtime_min": 28.3
-        },
         {
           "date": "2026-12-04",
           "impact": "minor",
@@ -1815,6 +1809,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -1856,10 +1856,6 @@
           "status": "partial_outage"
         },
         {
-          "name": "Brasilia, Brazil - (BSB)",
-          "status": "under_maintenance"
-        },
-        {
           "name": "Sydney, Australia - (SYD)",
           "status": "under_maintenance"
         },
@@ -1876,11 +1872,11 @@
           "status": "under_maintenance"
         },
         {
-          "name": "Colombo, Sri Lanka - (CMB)",
+          "name": "Lagos, Nigeria - (LOS)",
           "status": "under_maintenance"
         },
         {
-          "name": "Lagos, Nigeria - (LOS)",
+          "name": "Dhaka, Bangladesh - (DAC)",
           "status": "under_maintenance"
         },
         {
@@ -1906,21 +1902,13 @@
         {
           "name": "Latin America & the Caribbean",
           "status": "partial_outage"
+        },
+        {
+          "name": "Asia",
+          "status": "partial_outage"
         }
       ],
       "active_incidents": [
-        {
-          "id": "cloudflare-j3evxpmhjttq",
-          "provider_id": "cloudflare",
-          "provider_name": "Cloudflare",
-          "title": "Elevated R2 Latency",
-          "impact": "minor",
-          "status": "investigating",
-          "created_at": "2027-01-01T17:12:57.440Z",
-          "resolved_at": "",
-          "duration_minutes": 87.8,
-          "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
-        },
         {
           "id": "cloudflare-qknwl1v68721",
           "provider_id": "cloudflare",
@@ -1930,25 +1918,19 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 20834.9,
+          "duration_minutes": 21178.4,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 393,
+      "probe_ms": 215,
       "badge_svg": "badges/sla-cloudflare.svg",
       "incidents_30d": 55,
       "incidents_90d": 55,
-      "downtime_min_30d": 5507.0,
-      "downtime_min_90d": 5507.0,
-      "sla_30d_pct": 87.252,
-      "sla_90d_pct": 95.751,
+      "downtime_min_30d": 5667.4,
+      "downtime_min_90d": 5667.4,
+      "sla_30d_pct": 86.881,
+      "sla_90d_pct": 95.627,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "minor",
@@ -2121,7 +2103,13 @@
           "date": "2027-01-01",
           "impact": "minor",
           "incidents": 1,
-          "downtime_min": 87.8
+          "downtime_min": 408.5
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     },
@@ -2135,7 +2123,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 172,
+      "probe_ms": 163,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 5,
       "incidents_90d": 15,
@@ -2144,12 +2132,6 @@
       "sla_30d_pct": 99.242,
       "sla_90d_pct": 99.178,
       "daily_30d": [
-        {
-          "date": "2026-12-03",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
-        },
         {
           "date": "2026-12-04",
           "impact": "none",
@@ -2323,6 +2305,12 @@
           "impact": "none",
           "incidents": 0,
           "downtime_min": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "impact": "none",
+          "incidents": 0,
+          "downtime_min": 0.0
         }
       ]
     }
@@ -2334,10 +2322,10 @@
       "provider_name": "Cloudflare",
       "title": "Elevated R2 Latency",
       "impact": "minor",
-      "status": "investigating",
+      "status": "resolved",
       "created_at": "2027-01-01T17:12:57.440Z",
-      "resolved_at": "",
-      "duration_minutes": 87.8,
+      "resolved_at": "2027-01-02T00:01:28.648Z",
+      "duration_minutes": 408.5,
       "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
     },
     {
@@ -2817,7 +2805,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 20834.9,
+      "duration_minutes": 21178.4,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
