@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "update_time_bjt": "2027-01-02 22:12",
+  "update_time_bjt": "2027-01-03 03:34",
   "summary": {
     "total_providers": 11,
     "operational_count": 10,
     "degraded_count": 1,
-    "avg_sla_30d_pct": 96.822,
-    "total_archived_incidents": 421
+    "avg_sla_30d_pct": 96.818,
+    "total_archived_incidents": 422
   },
   "providers": [
     {
@@ -19,7 +19,7 @@
       "total_components": 36,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 340,
+      "probe_ms": 201,
       "badge_svg": "badges/sla-openai.svg",
       "incidents_30d": 22,
       "incidents_90d": 26,
@@ -220,7 +220,7 @@
       "total_components": 10,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 244,
+      "probe_ms": 247,
       "badge_svg": "badges/sla-anthropic.svg",
       "incidents_30d": 7,
       "incidents_90d": 41,
@@ -421,7 +421,7 @@
       "total_components": 0,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 168,
+      "probe_ms": 113,
       "badge_svg": "badges/sla-google.svg",
       "incidents_30d": 0,
       "incidents_90d": 2,
@@ -622,7 +622,7 @@
       "total_components": 16,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 641,
+      "probe_ms": 504,
       "badge_svg": "badges/sla-mistral.svg",
       "incidents_30d": 8,
       "incidents_90d": 22,
@@ -823,7 +823,7 @@
       "total_components": 15,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 396,
+      "probe_ms": 244,
       "badge_svg": "badges/sla-groq.svg",
       "incidents_30d": 0,
       "incidents_90d": 3,
@@ -1024,7 +1024,7 @@
       "total_components": 32,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 369,
+      "probe_ms": 256,
       "badge_svg": "badges/sla-cohere.svg",
       "incidents_30d": 0,
       "incidents_90d": 0,
@@ -1225,7 +1225,7 @@
       "total_components": 4,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 426,
+      "probe_ms": 210,
       "badge_svg": "badges/sla-perplexity.svg",
       "incidents_30d": 2,
       "incidents_90d": 3,
@@ -1426,7 +1426,7 @@
       "total_components": 11,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 281,
+      "probe_ms": 146,
       "badge_svg": "badges/sla-cursor.svg",
       "incidents_30d": 15,
       "incidents_90d": 53,
@@ -1627,7 +1627,7 @@
       "total_components": 12,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 162,
+      "probe_ms": 46,
       "badge_svg": "badges/sla-github.svg",
       "incidents_30d": 12,
       "incidents_90d": 52,
@@ -1840,8 +1840,16 @@
           "status": "partial_outage"
         },
         {
+          "name": "Baghdad, Iraq - (BGW)",
+          "status": "under_maintenance"
+        },
+        {
           "name": "Annaba, Algeria - (AAE)",
           "status": "partial_outage"
+        },
+        {
+          "name": "Baku, Azerbaijan - (GYD)",
+          "status": "under_maintenance"
         },
         {
           "name": "Bangkok, Thailand - (BKK)",
@@ -1849,6 +1857,10 @@
         },
         {
           "name": "Belo Horizonte, Brazil - (CNF)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Austin, United States - (AUS)",
           "status": "under_maintenance"
         },
         {
@@ -1888,23 +1900,11 @@
           "status": "under_maintenance"
         },
         {
+          "name": "Nasiriyah, Iraq - (XNH)",
+          "status": "partial_outage"
+        },
+        {
           "name": "North America",
-          "status": "partial_outage"
-        },
-        {
-          "name": "Fuzhou, China - (FOC)",
-          "status": "under_maintenance"
-        },
-        {
-          "name": "Europe",
-          "status": "partial_outage"
-        },
-        {
-          "name": "Istanbul, Turkey - (IST)",
-          "status": "under_maintenance"
-        },
-        {
-          "name": "Latin America & the Caribbean",
           "status": "partial_outage"
         }
       ],
@@ -1918,18 +1918,18 @@
           "status": "investigating",
           "created_at": "2026-12-18T07:25:49.797Z",
           "resolved_at": "",
-          "duration_minutes": 22006.6,
+          "duration_minutes": 22328.2,
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         }
       ],
-      "probe_ms": 397,
+      "probe_ms": 134,
       "badge_svg": "badges/sla-cloudflare.svg",
-      "incidents_30d": 55,
-      "incidents_90d": 55,
-      "downtime_min_30d": 5667.4,
-      "downtime_min_90d": 5667.4,
-      "sla_30d_pct": 86.881,
-      "sla_90d_pct": 95.627,
+      "incidents_30d": 56,
+      "incidents_90d": 56,
+      "downtime_min_30d": 5682.4,
+      "downtime_min_90d": 5682.4,
+      "sla_30d_pct": 86.846,
+      "sla_90d_pct": 95.615,
       "daily_30d": [
         {
           "date": "2026-12-04",
@@ -2107,9 +2107,9 @@
         },
         {
           "date": "2027-01-02",
-          "impact": "none",
-          "incidents": 0,
-          "downtime_min": 0.0
+          "impact": "minor",
+          "incidents": 1,
+          "downtime_min": 30.0
         }
       ]
     },
@@ -2123,7 +2123,7 @@
       "total_components": 67,
       "degraded_components": [],
       "active_incidents": [],
-      "probe_ms": 190,
+      "probe_ms": 92,
       "badge_svg": "badges/sla-vercel.svg",
       "incidents_30d": 5,
       "incidents_90d": 15,
@@ -2316,6 +2316,18 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "cloudflare-uajmxuh1am3g",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "title": "Network Performance issues in Barcelona",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2027-01-02T18:39:18.780Z",
+      "resolved_at": "2027-01-02T18:21:00.000Z",
+      "duration_minutes": null,
+      "url": "https://www.cloudflarestatus.com/incidents/uajmxuh1am3g"
+    },
     {
       "id": "cloudflare-j3evxpmhjttq",
       "provider_id": "cloudflare",
@@ -2805,7 +2817,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49.797Z",
       "resolved_at": "",
-      "duration_minutes": 22006.6,
+      "duration_minutes": 22328.2,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     },
     {
@@ -3263,18 +3275,6 @@
       "resolved_at": "2026-12-10T17:32:26.784Z",
       "duration_minutes": 15.5,
       "url": "https://stspg.io/63dlnl09zxzw"
-    },
-    {
-      "id": "github-b88q5hs9vljn",
-      "provider_id": "github",
-      "provider_name": "GitHub (Copilot)",
-      "title": "Incident with Multiple GitHub Services",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-12-10T16:00:00.000Z",
-      "resolved_at": "2026-12-10T16:00:00.000Z",
-      "duration_minutes": 0.0,
-      "url": "https://stspg.io/hq5y3z9g58bs"
     }
   ]
 }
