@@ -4,7 +4,7 @@
 [![SLA Monitor](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sla.yml/badge.svg)](https://github.com/yhyh0000/llm-benchmarks-api/actions/workflows/sla.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Models](https://img.shields.io/badge/Benchmarked-280%20Models-0284c7.svg)](#top-35-综合跑分与性价比总榜)
-[![Pricing Catalog](https://img.shields.io/badge/Live%20Pricing-324%20Models-10b981.svg)](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
+[![Pricing Catalog](https://img.shields.io/badge/Live%20Pricing-326%20Models-10b981.svg)](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-6366f1.svg)](#-ai-agent--mcp-server免-api-key)
 
 > **开源 & 闭源大模型跑分榜 + 实时定价 + 11 大 AI 平台实时可用率 & 永久宕机档案（性能 · 价格 · 稳定性三位一体）**
@@ -15,20 +15,20 @@
 - 📡 **全量统一跑分 + 定价 JSON API（免 Token）**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/latest.json)
 - 🏆 **帕累托最优性价比模型 API**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/pareto.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/pareto.json)
 - ⚡ **11 大 AI 平台实时状态 & 30/90 天 SLA API**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/sla.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/sla.json) · [`incidents.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/incidents.json)
-- 💰 **全网 324 模型实时定价 JSON**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
+- 💰 **全网 326 模型实时定价 JSON**：[`https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json`](https://yhyh0000.github.io/llm-benchmarks-api/api/pricing.json)
 - 📂 **CSV 开源数据集（跑分 + 永久宕机档案 + 每 30 分钟巡检日志）**：[`data/latest.csv`](https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/data/latest.csv) · [`data/sla/incidents.csv`](https://cdn.jsdelivr.net/gh/yhyh0000/llm-benchmarks-api@main/data/sla/incidents.csv) · [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
 - 🤖 **AI / LLM 友好接口**：[`llms.txt`](https://yhyh0000.github.io/llm-benchmarks-api/llms.txt) · [`openapi.json`](https://yhyh0000.github.io/llm-benchmarks-api/openapi.json) · [`mcp_server.py`](mcp_server.py)
 
 ---
 
-## 📊 数据概览（更新时间：2027-01-01 15:27 北京时间）
+## 📊 数据概览（更新时间：2027-01-02 14:55 北京时间）
 
 | 指标 | 数值 |
 |---|---|
 | 已归一化入榜模型数（开源 / 闭源） | **280**（🟢 120 / 🔵 160） |
 | 成功匹配实时定价的模型数 | **82** |
 | 帕累托最优性价比冠军数（🏆） | **8**（综合最优）/ **8**（开源最优） |
-| 实时定价库总模型数（OpenRouter） | **324** |
+| 实时定价库总模型数（OpenRouter） | **326** |
 | 数据源 | LiveBench (`table_2026_06_25.csv`) · SWE-bench · Aider Polyglot · EvalPlus · OpenRouter |
 
 ---
@@ -122,7 +122,7 @@ print(df[df["is_pareto_optimal"] == True][["name", "composite_score", "blended_p
 | 31 | **GPT 5 Pro** | openai | 🔵 闭源 | **71.29** | 71.29 | - | - | - | $3.44 | 400K |
 | 32 | **Kimi K2.6** | moonshot | 🟢 开源 | **70.9** | 70.9 | - | - | - | $1.34 | 262K |
 | 33 | **GPT 5.4 Nano** | openai | 🔵 闭源 | **70.85** | 70.85 | - | - | - | $0.46 | 400K |
-| 34 | **GLM 5.1** | zhipu | 🟢 开源 | **70.62** | 70.62 | - | - | - | $3.01 | 204K |
+| 34 | **GLM 5.1** | zhipu | 🟢 开源 | **70.62** | 70.62 | - | - | - | $1.83 | 204K |
 | 35 | **GLM 5** | zhipu | 🟢 开源 | **70.61** | 68.7 | 72.8 | - | - | $0.93 | 204K |
 
 ---
